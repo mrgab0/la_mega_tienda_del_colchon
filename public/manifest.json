@@ -1,11 +1,11 @@
 {
-  "name": "Bonbon Flowers Houston | Boutique Floristería",
-  "short_name": "Bonbon Flowers",
-  "description": "Boutique digital de alta floristería en Houston, TX. Arreglos florales exclusivos y detalles de lujo a domicilio.",
+  "name": "La Mega Tienda del Colchón",
+  "short_name": "Mega Colchón",
+  "description": "Tienda de colchones ortopédicos, somieres y descanso en Barinas, Avenida Sucre.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#be185d",
+  "background_color": "#0F172A",
+  "theme_color": "#1E40AF",
   "orientation": "portrait",
   "icons": [
     {

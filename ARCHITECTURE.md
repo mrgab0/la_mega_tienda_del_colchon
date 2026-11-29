@@ -1,100 +1,71 @@
-# Arquitectura Técnica - Floristería Fullstack
+# Arquitectura Técnica - La Mega Tienda del Colchón
 
-## 3. Sistema de Diseño: Magenta Flora Modern
-Basado en una estética de "lujo editorial" y boutique moderna.
+## 1. Identidad de Marca y Sistema de Diseño
+- **Nombre Comercial:** La Mega Tienda del Colchón
+- **Dominio:** `https://lamegatiendadelcolchon.com/`
+- **Ubicación:** Avenida Sucre, Barinas, Venezuela (VE)
+- **WhatsApp:** `0414-1584360` / `+58 414 1584360` (`https://wa.me/584141584360`)
+- **Instagram:** `@lamegatiendadelcolchon` (`https://www.instagram.com/lamegatiendadelcolchon/reels/`)
+- **Streaming de Radio Integrado:** Radio Colchón (`https://radiocolchon.com`)
 
 ### Paleta de Colores
-- **Primario:** `#D81B60` (Magenta Vibrante) - Para acciones y branding.
-- **Superficie:** `#F9F9F9` (Gris Ultra Claro) - Para fondos limpios.
-- **Texto:** `#1A1C1C` (Carbono) - Máxima legibilidad.
-- **Acento Neutral:** `#FDF2F7` (Rosa Lavado) - Para capas sutiles.
-
-### Tipografía
-- **Headings:** `Manrope` (Geométrico y profesional).
-- **Body:** `Plus Jakarta Sans` (Suave y legible).
-
-### Identidad Visual
-- **Bordes:** Redondeado estándar de `0.5rem` (8px).
-- **Elevación:** Sombras suaves y difusas (`0px 4px 20px rgba(0,0,0,0.04)`).
-- **Espaciado:** Basado en una escala de `8px`.
-
-
-### Tabla: `Product` (Arreglos Florales)
-| Campo | Tipo | Descripción |
-| :--- | :--- | :--- |
-| `id` | UUID | Identificador único. |
-| `name` | String | Nombre del arreglo (ej: "Ramo de Rosas Rojas"). |
-| `slug` | String | URL amigable (SEO). |
-| `description`| Text | Descripción detallada. |
-| `price` | Decimal | Precio actual. |
-| `images` | String[] | URLs de imágenes en Cloudinary/S3. |
-| `stock` | Int | Cantidad disponible. |
-| `categoryId` | UUID | Relación con categorías. |
-| `occasionId` | UUID | Relación con ocasiones (San Valentín, Aniversario, etc). |
-| `seoTitle` | String | Meta título específico. |
-| `seoDesc` | String | Meta descripción específica. |
-| `createdAt` | DateTime | Fecha de creación. |
-
-### Tabla: `Post` (Blog)
-| Campo | Tipo | Descripción |
-| :--- | :--- | :--- |
-| `id` | UUID | Identificador único. |
-| `title` | String | Título del artículo. |
-| `slug` | String | URL amigable. |
-| `content` | HTML/Markdown | Contenido del post. |
-| `excerpt` | Text | Resumen para listados (SEO). |
-| `mainImage` | String | Imagen destacada. |
-| `authorId` | UUID | Relación con tabla User. |
-| `published` | Boolean | Estado de publicación. |
-| `createdAt` | DateTime | Fecha de creación. |
+- **Primario / Navy:** `#0F172A` (Azul Noche Oscuro)
+- **Acento Confort:** `#1E40AF` / `#2563EB` (Azul Royal)
+- **Acento Cálido:** `#F59E0B` (Ámbar / Dorado)
+- **Superficie:** `#F8FAFC` (Blanco Nube Suave)
 
 ---
 
-## 2. Estructura de Directorios (Next.js App Router)
+## 2. Modelo de Datos: Colchones & Descanso (MongoDB / Mongoose)
 
+### Esquema: `Product`
+| Campo | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `name` | String | Nombre del producto (ej: "Colchón Ortopédico Matrimonial Luxury"). |
+| `slug` | String | URL amigable única para SEO. |
+| `price` | Number | Precio en USD. |
+| `images` | String[] | URLs de imágenes optimizadas (ImageKit / Unsplash). |
+| `category` | String | Categoría ('Colchones', 'Almohadas', 'Bases y Somieres', 'Combos Descanso'). |
+| `mattressSize` | String | Tamaño ('Individual', 'Matrimonial', 'Queen Size', 'King Size'). |
+| `firmness` | String | Firmeza ('Suave', 'Media', 'Firme', 'Ortopédico', 'Extra Firme'). |
+| `structureType` | String | Tipo de estructura ('Resortes Pocket', 'Bonnell', 'Espuma HD', 'Híbrido'). |
+| `warrantyYears` | Number | Años de garantía de fábrica. |
+| `pillowTop` | String | Tipo de acolchado ('Euro Top', 'Doble Pillow Top', 'Sin Pillow Top'). |
+| `stock` | Number | Cantidad disponible para despacho inmediato. |
+| `badge` | String | Etiqueta destacada ('Más Vendido', 'Oferta', 'Premium'). |
+| `features` | Array | Viñetas técnicas de soporte y tela. |
+
+---
+
+## 3. Integración Exclusiva: Radio Colchón Live Stream
+Componente cliente interactivo `RadioColchonPlayer.tsx` que permite a los visitantes:
+- Reproducir audio en streaming en vivo con frecuencias relajantes y música para dormir.
+- Ajustar volumen, mutear y minimizar el reproductor mientras navegan por la tienda.
+- Acceder directamente al portal principal de la emisora en [radiocolchon.com](https://radiocolchon.com).
+
+---
+
+## 4. Estructura del Proyecto (Next.js App Router)
 ```text
-/flowers
-├── app/                    # App Router (SSR/SSG por defecto)
-│   ├── (shop)/             # Grupo de rutas para la tienda
-│   │   ├── catalog/        # /catalog/[category]
-│   │   ├── product/        # /product/[slug] (SSG dinámico)
-│   │   ├── cart/           # Página de checkout
-│   │   └── page.tsx        # Home Page
-│   ├── (cms)/admin         # Panel de administración protegido
-│   │   ├── products/       # Gestión de arreglos
-│   │   └── blog/           # Gestión de posts
-│   ├── api/                # Endpoints de API (Backend logic)
-│   └── layout.tsx          # Layout global (Metadata base)
-├── components/             # Componentes reutilizables
-│   ├── ui/                 # Componentes básicos (Button, Input)
-│   ├── shop/               # Componentes específicos de e-commerce
-│   │   ├── Cart/           # Carrito interactivo
-│   │   └── WhatsAppButton/ # Botón de conversión
-│   ├── admin/              # Componentes del CMS
-│   └── shared/             # Header, Footer, Menu
-├── lib/                    # Utilidades y configuración
-│   ├── prisma.ts           # Cliente de DB
-│   ├── seo-utils.ts        # Helpers para JSON-LD
-│   └── store/              # Estado global (Zustand/Context)
-├── types/                  # Definiciones de TypeScript
-└── public/                 # Activos estáticos
+/colchon
+├── app/                        # App Router de Next.js
+│   ├── admin/                  # Panel CMS Administrativo (/admin)
+│   ├── api/                    # Endpoints (Chatbot IA, Checkout, etc.)
+│   ├── checkout/               # Carrito y pasarela de pago (Pago Móvil, Zelle, Efectivo)
+│   ├── productos/              # Catálogo con filtros por medida y firmeza
+│   ├── rastreo/                # Seguimiento de pedidos en Barinas y nacional
+│   ├── globals.css             # Estilos globales y temas
+│   ├── layout.tsx              # Root layout con metadata y PWA
+│   └── page.tsx                # Landing Page de La Mega Tienda del Colchón
+├── components/                 # Componentes React
+│   ├── admin/                  # Componentes de gestión CMS
+│   ├── shop/                   # Componentes de tienda (ProductCard, RadioColchonPlayer, etc.)
+│   └── pwa/                    # Prompt de instalación PWA
+├── lib/                        # Lógica de negocio y modelos
+│   ├── actions/                # Server Actions para productos, sliders, pagos y config
+│   ├── models/                 # Modelos Mongoose (Product, Order, SiteConfig, etc.)
+│   ├── db.ts                   # Conexión optimizada a MongoDB
+│   └── seed.ts                 # Poblador de datos de colchones y banners
+├── messages/                   # Diccionarios de internacionalización (es.json, en.json)
+└── public/                     # Manifiesto PWA, logos y recursos estáticos
 ```
-
----
-
-## 4. Arquitectura de Navegación y UI
-
-El sitio sigue un patrón de e-commerce moderno con enfoque en conversión.
-
-### Estructura de Navegación Principal (Menu)
-1.  **Catálogo:** Acceso a todos los arreglos con filtros por tipo de flor (Rosas, Girasoles, Orquídeas).
-2.  **Ocasiones:** Rutas dinámicas optimizadas para búsqueda (ej: `/ocasiones/san-valentin`, `/ocasiones/aniversarios`).
-3.  **Blog:** Centro de contenido para marketing de atracción (ej: "Cómo cuidar tus rosas").
-4.  **Contacto:** Formulario y acceso directo a WhatsApp/Google Maps.
-
-### Landing Page (Home) - Componentes Clave
--   **Hero Section:** Propuesta de valor clara + Call to Action (CTA) al catálogo.
--   **Featured Categories:** Acceso rápido a las ocasiones más populares.
--   **Best Sellers Grid:** Productos con SSR para carga inmediata.
--   **Trust Signals:** Testimonios, sellos de seguridad y tiempos de entrega.
--   **SEO Footer:** Enlaces a categorías y regiones de entrega para mejorar el interlinking.
