@@ -1,5 +1,5 @@
 {
-  "name": "flowers-magenta-modern",
+  "name": "la-mega-tienda-del-colchon",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,14 +10,12 @@
   },
   "dependencies": {
     "@auth/mongodb-adapter": "^3.11.2",
-    "@imagekit/react": "^5.0.2",
     "@sentry/nextjs": "^10.72.0",
     "@simplewebauthn/browser": "^9.0.1",
     "@simplewebauthn/server": "^9.0.3",
     "@types/nodemailer": "^8.0.1",
+    "@vercel/blob": "^0.27.1",
     "clsx": "^2.1.0",
-    "imagekit": "^6.0.0",
-    "imagekitio-react": "^4.3.0",
     "lucide-react": "^0.344.0",
     "mongodb": "^6.21.0",
     "mongoose": "^8.2.0",
