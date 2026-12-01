@@ -1,7 +1,5 @@
 import dynamic from 'next/dynamic';
-import { StitchMobileHeaderAndHero } from "@/components/shop/StitchMobileHeaderAndHero";
-import { SealyCollectionsShowcase } from "@/components/shop/SealyCollectionsShowcase";
-import { PillarsOfExcellence } from "@/components/shop/PillarsOfExcellence";
+import { SealyHomeReplica } from "@/components/shop/SealyHomeReplica";
 import { HomeProductShowcase } from "@/components/shop/HomeProductShowcase";
 import { HoustonDeliveryBanner } from "@/components/shop/HoustonDeliveryBanner";
 import { StoreLocationSection } from "@/components/shop/StoreLocationSection";
@@ -65,11 +63,7 @@ export default async function Home() {
 
   return (
     <main className="min-h-screen bg-white dark:bg-[#0D0115] text-stone-800 dark:text-gray-100 transition-colors duration-300 relative overflow-x-hidden">
-      <StitchMobileHeaderAndHero siteConfig={siteConfig} heroProducts={heroProducts} locale="es" />
-
-      <SealyCollectionsShowcase />
-
-      <PillarsOfExcellence />
+      <SealyHomeReplica siteConfig={siteConfig} products={products} locale="es" />
 
       {siteConfig?.enableCustomIframe && (
         <CustomIframeSection
