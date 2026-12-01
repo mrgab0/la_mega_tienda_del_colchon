@@ -146,31 +146,31 @@ export function SealyHomeReplica({
         </div>
       </div>
 
-      {/* 2. CLEAN WHITE NAVBAR ESTILO SEALY */}
-      <header className="sticky top-0 z-40 w-full bg-white/95 dark:bg-[#12021E]/95 backdrop-blur-md border-b border-purple-100 dark:border-purple-900/50 shadow-xs">
+      {/* 2. NAVBAR MORADO #8B09CD COMO MEGA.JFIF */}
+      <header className="sticky top-0 z-40 w-full bg-[#8B09CD] dark:bg-[#12021E] text-white backdrop-blur-md border-b border-purple-400/30 dark:border-purple-900/50 shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
           {/* Logo cuadrado morado + links */}
-          <div className="flex items-center gap-6 lg:gap-8">
+          <div className="flex items-center gap-6 lg:gap-8 h-full">
             <Link href={prefix || "/"} className="flex items-center gap-2.5 group shrink-0">
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg overflow-hidden bg-[#8B09CD] border border-purple-300 shadow-sm group-hover:scale-105 transition-transform">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg overflow-hidden bg-[#8B09CD] border-2 border-white/80 shadow-sm group-hover:scale-105 transition-transform">
                 <img
                   src="/images/logo-mega.jpg"
                   alt="La Mega Tienda del Colchón"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <span className="hidden sm:block font-serif font-black text-base lg:text-lg text-[#12021E] dark:text-white leading-tight">
+              <span className="hidden sm:block font-serif font-black text-base lg:text-lg text-white leading-tight">
                 La Mega Tienda{" "}
-                <span className="text-[#8B09CD] dark:text-[#D8B4FE]">del Colchón</span>
+                <span className="text-amber-300">del Colchón</span>
               </span>
             </Link>
 
-            <nav className="hidden lg:flex items-center gap-6 text-xs font-bold text-stone-700 dark:text-purple-100">
+            <nav className="hidden lg:flex items-stretch h-full text-xs font-bold text-white">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="hover:text-[#8B09CD] dark:hover:text-[#D8B4FE] transition-colors whitespace-nowrap"
+                  className="h-full flex items-center px-4 border-r border-white/35 first:border-l first:border-white/35 border-y-0 rounded-none hover:bg-white/15 hover:text-amber-300 transition-colors whitespace-nowrap"
                 >
                   {link.label}
                 </Link>
@@ -183,7 +183,7 @@ export function SealyHomeReplica({
             <button
               type="button"
               onClick={() => setIsBioModalOpen(true)}
-              className="hidden sm:flex items-center justify-center w-9 h-9 rounded-full bg-[#FAF2FF] dark:bg-[#1A032A] text-[#8B09CD] dark:text-purple-200 border border-purple-200 dark:border-purple-800 hover:bg-purple-100 transition-colors"
+              className="hidden sm:flex items-center justify-center w-9 h-9 rounded-full bg-white/15 text-white border border-white/30 hover:bg-white/25 transition-colors"
               title="Acceso Biométrico"
             >
               <Fingerprint size={16} />
@@ -194,7 +194,7 @@ export function SealyHomeReplica({
 
             <Link
               href={`${prefix}/checkout`}
-              className="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#8B09CD] hover:bg-[#7405AD] text-white text-xs font-bold shadow-sm transition-colors"
+              className="relative inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white hover:bg-purple-50 text-[#8B09CD] text-xs font-black shadow-sm transition-colors"
             >
               <ShoppingCart size={16} />
               <span>{totalCount}</span>
@@ -203,7 +203,7 @@ export function SealyHomeReplica({
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 rounded-lg bg-[#FAF2FF] dark:bg-[#1A032A] text-[#8B09CD] dark:text-white border border-purple-200 dark:border-purple-800"
+              className="lg:hidden p-2 rounded-lg bg-white/15 text-white border border-white/30"
               aria-label="Menú"
             >
               {isMobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
@@ -213,13 +213,13 @@ export function SealyHomeReplica({
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden border-t border-purple-100 dark:border-purple-900/50 bg-white dark:bg-[#12021E] px-4 py-3 space-y-1.5">
+          <div className="lg:hidden border-t border-white/20 bg-[#7405AD] dark:bg-[#12021E] px-4 py-3 space-y-1.5">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="block px-3 py-2 rounded-lg text-xs font-bold text-[#12021E] dark:text-white hover:bg-[#FAF2FF] dark:hover:bg-purple-950/60"
+                className="block px-3 py-2 rounded-lg text-xs font-bold text-white hover:bg-white/15"
               >
                 {link.label}
               </Link>

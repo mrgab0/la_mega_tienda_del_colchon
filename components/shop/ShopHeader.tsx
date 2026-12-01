@@ -33,11 +33,7 @@ export const ShopHeader = () => {
   return (
     <>
       <header
-        className="sticky top-0 z-40 backdrop-blur-md border-b border-purple-100 dark:border-purple-900/40 shadow-sm transition-all"
-        style={{
-          backgroundColor: "var(--theme-header-bg, rgba(255, 255, 255, 0.96))",
-          color: "var(--theme-header-text, inherit)",
-        }}
+        className="sticky top-0 z-40 bg-[#8B09CD] dark:bg-[#12021E] text-white backdrop-blur-md border-b border-purple-400/30 dark:border-purple-900/40 shadow-md transition-all"
       >
         <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4 xl:gap-6 relative">
           {/* Logo Presionable hacia el Home */}
@@ -50,23 +46,23 @@ export const ShopHeader = () => {
               />
             </div>
             <div className="hidden xl:block flex-shrink-0">
-              <span className="text-base font-serif font-black text-stone-900 dark:text-white tracking-tight group-hover:text-[#8B09CD] dark:group-hover:text-purple-300 transition-colors block leading-tight">
+              <span className="text-base font-serif font-black text-white tracking-tight group-hover:text-amber-300 transition-colors block leading-tight">
                 La Mega Tienda{" "}
-                <span className="text-[#8B09CD] dark:text-[#D8B4FE]">del Colchón</span>
+                <span className="text-amber-300">del Colchón</span>
               </span>
-              <span className="text-[9px] uppercase tracking-widest text-purple-700/80 dark:text-purple-300 font-bold block">
+              <span className="text-[9px] uppercase tracking-widest text-purple-100 font-bold block">
                 Av. Sucre • Barinas, VE
               </span>
             </div>
           </Link>
 
           {/* Navegación Central (Escritorio) */}
-          <nav className="hidden lg:flex flex-1 min-w-0 items-center justify-center overflow-x-auto whitespace-nowrap [&::-webkit-scrollbar]:hidden font-bold text-[11px] xl:text-xs uppercase tracking-wider 2xl:tracking-[0.14em] px-2 gap-1.5 xl:gap-2 2xl:gap-3 py-2 relative z-0">
+          <nav className="hidden lg:flex flex-1 min-w-0 items-stretch justify-center h-full overflow-x-auto whitespace-nowrap [&::-webkit-scrollbar]:hidden font-bold text-[11px] xl:text-xs uppercase tracking-wider 2xl:tracking-[0.14em] px-2 relative z-0">
             {navLinks.map((link, idx) => (
               <Link
                 key={idx}
                 href={link.href}
-                className="px-3 xl:px-4 py-2 rounded-full bg-[#FAF2FF]/80 dark:bg-[#1A032A] text-stone-900 dark:text-white shadow-xs hover:shadow-md hover:bg-[#8B09CD] hover:text-white dark:hover:bg-[#A507FA] dark:hover:text-white hover:-translate-y-0.5 active:scale-95 transition-all duration-200 border border-purple-200/70 dark:border-purple-800/60"
+                className="h-full flex items-center px-3.5 xl:px-5 rounded-none border-y-0 border-r border-white/35 first:border-l first:border-white/35 text-white hover:bg-white/15 hover:text-amber-300 transition-colors duration-200"
               >
                 {link.label}
               </Link>
