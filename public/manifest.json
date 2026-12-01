@@ -4,8 +4,8 @@
   "description": "Tienda de colchones ortopédicos, somieres y descanso en Barinas, Avenida Sucre.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0F172A",
-  "theme_color": "#1E40AF",
+  "background_color": "#12021E",
+  "theme_color": "#8B09CD",
   "orientation": "portrait",
   "icons": [
     {

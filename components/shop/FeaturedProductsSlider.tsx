@@ -101,7 +101,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
           <div>
             <div className="flex items-center gap-2 mb-1 justify-center md:justify-start">
               <Sparkles size={14} className="text-[#C5A059] dark:text-[#E6C98B]" />
-              <span className="text-[#163422] dark:text-[#E6C98B] text-xs font-black uppercase tracking-[0.2em]">
+              <span className="text-[#8B09CD] dark:text-[#E6C98B] text-xs font-black uppercase tracking-[0.2em]">
                 Selección de Temporada
               </span>
             </div>
@@ -118,7 +118,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300 ${
                   activeTab === tab.id
-                    ? "bg-[#163422] text-white shadow-md scale-105"
+                    ? "bg-[#8B09CD] text-white shadow-md scale-105"
                     : "bg-white/70 dark:bg-stone-900/80 text-slate-700 dark:text-gray-300 hover:bg-white dark:hover:bg-stone-800 border border-gray-200/60 dark:border-stone-700"
                 }`}
               >
@@ -131,14 +131,14 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
           <div className="hidden lg:flex items-center gap-2">
             <button
               onClick={() => handleScroll("left")}
-              className="p-2.5 rounded-full bg-white dark:bg-stone-900 text-stone-900 dark:text-white hover:bg-[#163422] hover:text-white dark:hover:bg-[#163422] shadow-md border border-gray-100 dark:border-stone-700 transition-all active:scale-95"
+              className="p-2.5 rounded-full bg-white dark:bg-stone-900 text-stone-900 dark:text-white hover:bg-[#8B09CD] hover:text-white dark:hover:bg-[#8B09CD] shadow-md border border-gray-100 dark:border-stone-700 transition-all active:scale-95"
               aria-label="Anterior"
             >
               <ChevronLeft size={18} />
             </button>
             <button
               onClick={() => handleScroll("right")}
-              className="p-2.5 rounded-full bg-white dark:bg-stone-900 text-stone-900 dark:text-white hover:bg-[#163422] hover:text-white dark:hover:bg-[#163422] shadow-md border border-gray-100 dark:border-stone-700 transition-all active:scale-95"
+              className="p-2.5 rounded-full bg-white dark:bg-stone-900 text-stone-900 dark:text-white hover:bg-[#8B09CD] hover:text-white dark:hover:bg-[#8B09CD] shadow-md border border-gray-100 dark:border-stone-700 transition-all active:scale-95"
               aria-label="Siguiente"
             >
               <ChevronRight size={18} />
@@ -201,7 +201,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
                   
                   {/* Badge de Categoría */}
                   <div className="absolute top-3 left-3 z-10 pointer-events-none">
-                    <span className="bg-white/95 dark:bg-stone-900/95 backdrop-blur-xs text-[#163422] dark:text-[#E6C98B] text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-stone-300 dark:border-stone-700 max-w-[130px] sm:max-w-[150px] truncate block">
+                    <span className="bg-white/95 dark:bg-stone-900/95 backdrop-blur-xs text-[#8B09CD] dark:text-[#E6C98B] text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-stone-300 dark:border-stone-700 max-w-[130px] sm:max-w-[150px] truncate block">
                       {product.category || "Boutique"}
                     </span>
                   </div>
@@ -209,7 +209,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
                   {/* Badge Destacado */}
                   {product.badge && (
                     <div className="absolute bottom-3 right-3 z-10 pointer-events-none">
-                      <span className="bg-[#163422]/95 dark:bg-[#163422]/95 backdrop-blur-xs text-white text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-[#D4AF37] flex items-center gap-1 max-w-[140px] truncate">
+                      <span className="bg-[#8B09CD]/95 dark:bg-[#8B09CD]/95 backdrop-blur-xs text-white text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-[#D4AF37] flex items-center gap-1 max-w-[140px] truncate">
                         <Flame size={10} className="text-amber-300 shrink-0" />
                         <span className="truncate">{product.badge}</span>
                       </span>
@@ -232,7 +232,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
                       draggable={false}
                       onDragStart={(e) => e.preventDefault()}
                     >
-                      <h3 className="font-serif font-bold text-base text-stone-900 dark:text-white line-clamp-1 group-hover:text-[#163422] dark:group-hover:text-[#E6C98B] transition-colors select-none">
+                      <h3 className="font-serif font-bold text-base text-stone-900 dark:text-white line-clamp-1 group-hover:text-[#8B09CD] dark:group-hover:text-[#E6C98B] transition-colors select-none">
                         {product.name}
                       </h3>
                     </Link>
@@ -254,7 +254,7 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
                         price: product.price,
                         image: image
                       })}
-                      className="inline-flex items-center gap-1.5 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1F452E] text-white dark:text-white border border-transparent dark:border-[#C5A059]/40 px-3.5 py-2 rounded-xl text-xs font-bold shadow-md hover:shadow-lg active:scale-95 transition-all"
+                      className="inline-flex items-center gap-1.5 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1F452E] text-white dark:text-white border border-transparent dark:border-[#C5A059]/40 px-3.5 py-2 rounded-xl text-xs font-bold shadow-md hover:shadow-lg active:scale-95 transition-all"
                     >
                       <ShoppingBag size={14} />
                       <span>{t("addToCart") || "Agregar"}</span>

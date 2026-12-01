@@ -70,28 +70,28 @@ const EMAIL_TEMPLATES = [
   {
     id: "confirmacion_orden",
     name: "🌸 Confirmación de Orden & Factura",
-    subject: "Confirmación de tu Pedido en Bonbon Flowers Houston",
-    body: `<p>Nos complace confirmar que tu pedido ha sido recibido y nuestro equipo de floristas artesanos ya se encuentra preparando tu arreglo floral con la máxima frescura.</p>
+    subject: "Confirmación de tu Pedido en La Mega Tienda del Colchón",
+    body: `<p>Nos complace confirmar que tu pedido ha sido recibido y nuestro equipo de floristas artesanos ya se encuentra preparando tu colchón con la máxima frescura.</p>
 <p>Te notificaremos en cuanto el bouquet esté listo y sea asignado a nuestro mensajero para entrega en el área metropolitana de Houston.</p>`,
   },
   {
     id: "actualizacion_entrega",
     name: "🚚 Pedido en Ruta de Entrega",
-    subject: "¡Tu arreglo floral va en camino! 🚚 Bonbon Flowers",
-    body: `<p>¡Buenas noticias! Tu arreglo floral exclusivo ha salido de nuestra boutique matriz y se encuentra en ruta de entrega en este momento.</p>
+    subject: "¡Tu colchón va en camino! 🚚 La Mega Tienda del Colchón",
+    body: `<p>¡Buenas noticias! Tu colchón exclusivo ha salido de nuestra boutique matriz y se encuentra en ruta de entrega en este momento.</p>
 <p>Nuestro mensajero cuidará cada detalle para asegurar que llegue en condiciones impecables a la dirección indicada.</p>`,
   },
   {
     id: "agradecimiento_vip",
     name: "✨ Agradecimiento & Cupón VIP",
-    subject: "Un detalle especial para ti de Bonbon Flowers",
-    body: `<p>Queremos agradecerte por confiar en <strong>Bonbon Flowers</strong> para tus momentos más especiales.</p>
-<p>Como cliente selecto, te obsequiamos este cupón de <strong>15% de descuento</strong> para tu próxima orden: <strong style="color: #163422; font-size: 16px;">VIP15</strong>.</p>`,
+    subject: "Un detalle especial para ti de La Mega Tienda del Colchón",
+    body: `<p>Queremos agradecerte por confiar en <strong>La Mega Tienda del Colchón</strong> para tus momentos más especiales.</p>
+<p>Como cliente selecto, te obsequiamos este cupón de <strong>15% de descuento</strong> para tu próxima orden: <strong style="color: #8B09CD; font-size: 16px;">VIP15</strong>.</p>`,
   },
   {
     id: "cotizacion_especial",
     name: "💼 Cotización para Eventos / Bodas",
-    subject: "Propuesta de Diseño Floral Exclusivo • Bonbon Flowers",
+    subject: "Propuesta de Diseño Floral Exclusivo • La Mega Tienda del Colchón",
     body: `<p>Adjuntamos la propuesta personalizada para tu evento especial, elaborada con nuestras especies florales más selectas y floreros de diseño.</p>
 <p>Quedamos a tu completa disposición para afinar cualquier detalle que desees.</p>`,
   },
@@ -102,8 +102,8 @@ const COPILOT_LEAD_PRESETS = [
     id: "welcome",
     name: "🌸 Bienvenida Signature",
     template: "champagne_pill" as const,
-    title: "¡Bienvenido a Bonbon Flowers! 🌸",
-    subtitle: "Suscríbete y disfruta un 10% de cortesía en tu primer arreglo floral de lujo.",
+    title: "¡Bienvenido a La Mega Tienda del Colchón! 🌸",
+    subtitle: "Suscríbete y disfruta un 10% de cortesía en tu primer colchón de lujo.",
     coupon: "BIENVENIDO10",
     delay: 7,
   },
@@ -174,7 +174,7 @@ export function EmailCenterClient({
     name: "",
     email: "",
     role: "Ventas",
-    color: "#163422",
+    color: "#8B09CD",
     signature: "",
     isDefault: false,
   });
@@ -226,12 +226,12 @@ export function EmailCenterClient({
   // Estado de Campañas Masivas
   const [campaignForm, setCampaignForm] = useState({
     audience: "all_contacts" as MarketingAudience,
-    subject: "✨ Colección Especial de Temporada • Bonbon Flowers Houston",
+    subject: "✨ Colección Especial de Temporada • La Mega Tienda del Colchón",
     preheader: "Descubre nuestros nuevos arreglos de lujo con entrega express en Houston.",
-    bodyHtml: `<p>Te invitamos a descubrir los nuevos lanzamientos florales en <strong>Bonbon Flowers</strong>.</p>
+    bodyHtml: `<p>Te invitamos a descubrir los nuevos lanzamientos florales en <strong>La Mega Tienda del Colchón</strong>.</p>
 <p>Arreglos exclusivos de rosas eternas, orquídeas importadas y detalles diseñados para enamorar.</p>`,
     ctaText: "Ver Colección Exclusiva",
-    ctaUrl: "https://bonbonflowerhouston.com/productos",
+    ctaUrl: "https://lamegatiendadelcolchon.com/productos",
   });
   const [testEmailAddress, setTestEmailAddress] = useState("");
 
@@ -306,7 +306,7 @@ export function EmailCenterClient({
       email: cleanEmail,
       name: newAccountForm.name.trim() || cleanEmail.split("@")[0],
       role: newAccountForm.role.trim() || "Ventas",
-      color: newAccountForm.color || "#163422",
+      color: newAccountForm.color || "#8B09CD",
       signature: newAccountForm.signature.trim(),
       isDefault: newAccountForm.isDefault,
     };
@@ -327,7 +327,7 @@ export function EmailCenterClient({
           name: "",
           email: "",
           role: "Ventas",
-          color: "#163422",
+          color: "#8B09CD",
           signature: "",
           isDefault: false,
         });
@@ -593,7 +593,7 @@ export function EmailCenterClient({
     });
     setFeedbackMsg({
       type: "success",
-      text: `✨ Estrategia "${preset.name}" aplicada por Flor Co-Pilot. Recuerda hacer clic en "Guardar Configuración" para activarla.`,
+      text: `✨ Estrategia "${preset.name}" aplicada por Sofía Co-Pilot. Recuerda hacer clic en "Guardar Configuración" para activarla.`,
     });
   };
 
@@ -601,8 +601,8 @@ export function EmailCenterClient({
     setIsGeneratingWithAI(true);
     try {
       const topicInstruction = customTopic && customTopic.trim()
-        ? `Crea una propuesta creativa para el widget flotante de captación de clientes de Bonbon Flowers Houston sobre: "${customTopic.trim()}".`
-        : `Crea una propuesta creativa de bienvenida de lujo para el widget flotante de captación de leads en Bonbon Flowers Houston.`;
+        ? `Crea una propuesta creativa para el widget flotante de captación de clientes de La Mega Tienda del Colchón sobre: "${customTopic.trim()}".`
+        : `Crea una propuesta creativa de bienvenida de lujo para el widget flotante de captación de leads en La Mega Tienda del Colchón.`;
 
       const promptText = `${topicInstruction}
 IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni explicaciones, siguiendo exactamente esta estructura:
@@ -642,7 +642,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           });
           setFeedbackMsg({
             type: "success",
-            text: "✨ ¡Flor Co-Pilot ha redactado la plantilla y actualizado el formulario! Revisa la previsualización a la derecha y guarda.",
+            text: "✨ ¡Sofía Co-Pilot ha redactado la plantilla y actualizado el formulario! Revisa la previsualización a la derecha y guarda.",
           });
           setShowAiCustomBox(false);
           setAiPromptInput("");
@@ -653,7 +653,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           });
         }
       } else {
-        setFeedbackMsg({ type: "error", text: "No se pudo comunicar con Flor Co-Pilot." });
+        setFeedbackMsg({ type: "error", text: "No se pudo comunicar con Sofía Co-Pilot." });
       }
     } catch (err: any) {
       setFeedbackMsg({ type: "error", text: err.message || "Error al generar con IA." });
@@ -702,7 +702,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
         <div
           className={`fixed top-4 right-4 z-[999] max-w-md p-4 rounded-2xl shadow-xl flex items-center gap-3 transition-all animate-in slide-in-from-top-4 ${
             feedbackMsg.type === "success"
-              ? "bg-[#163422] text-white border border-[#C5A059]"
+              ? "bg-[#8B09CD] text-white border border-[#C5A059]"
               : "bg-red-900 text-white border border-red-500"
           }`}
         >
@@ -718,15 +718,15 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center pb-6 border-b border-gray-200 dark:border-gray-800 gap-4">
         <div>
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-2xl bg-[#163422] dark:bg-[#5EEAD4] text-white dark:text-stone-950 flex items-center justify-center shadow-md">
+            <div className="w-10 h-10 rounded-2xl bg-[#8B09CD] dark:bg-[#5EEAD4] text-white dark:text-stone-950 flex items-center justify-center shadow-md">
               <Mail size={20} />
             </div>
             <div>
-              <h1 className="text-2xl sm:text-3xl font-serif font-black tracking-tight text-[#163422] dark:text-[#E6F7F0]">
+              <h1 className="text-2xl sm:text-3xl font-serif font-black tracking-tight text-[#8B09CD] dark:text-[#E6F7F0]">
                 Centro de Correos & Webmail
               </h1>
               <p style={{ margin: 0 }} className="text-xs text-stone-500 dark:text-[#76C7B2] font-semibold">
-                Art Floral • Houston, Texas
+                Art Floral • Barinas, Venezuela
               </p>
             </div>
           </div>
@@ -736,7 +736,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
         <div className="flex items-center gap-3 w-full md:w-auto">
           <button
             onClick={handleOpenComposer}
-            className="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-6 py-3 rounded-full text-xs font-extrabold uppercase tracking-widest shadow-lg hover:scale-105 active:scale-95 transition-all cursor-pointer"
+            className="flex-1 md:flex-initial inline-flex items-center justify-center gap-2 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-6 py-3 rounded-full text-xs font-extrabold uppercase tracking-widest shadow-lg hover:scale-105 active:scale-95 transition-all cursor-pointer"
           >
             <PenSquare size={16} />
             <span>Redactar</span>
@@ -757,13 +757,13 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
             >
               <div className="flex items-center gap-2.5 min-w-0">
                 {selectedAccount === "all" ? (
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#163422] to-[#1F452E] text-white flex items-center justify-center font-bold text-xs shadow-xs flex-shrink-0">
+                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#8B09CD] to-[#1F452E] text-white flex items-center justify-center font-bold text-xs shadow-xs flex-shrink-0">
                     <Globe size={18} className="text-[#E6C98B]" />
                   </div>
                 ) : (
                   <div
                     className="w-9 h-9 rounded-xl text-white flex items-center justify-center font-serif font-black text-xs shadow-xs flex-shrink-0"
-                    style={{ backgroundColor: activeAccountObj?.color || "#163422" }}
+                    style={{ backgroundColor: activeAccountObj?.color || "#8B09CD" }}
                   >
                     {activeAccountObj?.name?.charAt(0)?.toUpperCase() || "B"}
                   </div>
@@ -827,7 +827,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                         </div>
                       </div>
                       {unreadCount > 0 && (
-                        <span className="px-1.5 py-0.5 rounded-full text-[10px] font-black bg-[#163422] dark:bg-[#5EEAD4] text-white dark:text-stone-950">
+                        <span className="px-1.5 py-0.5 rounded-full text-[10px] font-black bg-[#8B09CD] dark:bg-[#5EEAD4] text-white dark:text-stone-950">
                           {unreadCount}
                         </span>
                       )}
@@ -850,7 +850,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                         <div className="flex items-center gap-2.5 min-w-0">
                           <div
                             className="w-7 h-7 rounded-lg text-white flex items-center justify-center font-bold text-xs flex-shrink-0"
-                            style={{ backgroundColor: acc.color || "#163422" }}
+                            style={{ backgroundColor: acc.color || "#8B09CD" }}
                           >
                             {acc.name?.charAt(0)?.toUpperCase()}
                           </div>
@@ -895,7 +895,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("inbox")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "inbox"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -908,7 +908,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
                     activeTab === "inbox"
                       ? "bg-[#D4AF37] text-stone-950"
-                      : "bg-[#163422] text-white dark:bg-[#5EEAD4] dark:text-stone-950"
+                      : "bg-[#8B09CD] text-white dark:bg-[#5EEAD4] dark:text-stone-950"
                   }`}
                 >
                   {unreadCount}
@@ -920,7 +920,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("sent")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "sent"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -935,7 +935,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("abandoned")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "abandoned"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -952,7 +952,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("leads")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "leads"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -967,7 +967,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("campaigns")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "campaigns"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -982,7 +982,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               onClick={() => handleSelectTab("settings")}
               className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-xs font-bold transition-all ${
                 activeTab === "settings"
-                  ? "bg-[#163422] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
+                  ? "bg-[#8B09CD] text-white shadow-md dark:bg-[#5EEAD4] dark:text-stone-950"
                   : "text-stone-700 dark:text-[#B9E6D3] hover:bg-stone-100 dark:hover:bg-gray-800/60"
               }`}
             >
@@ -1001,7 +1001,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
             </span>
             <div className="flex justify-between items-center">
               <span className="text-stone-600 dark:text-stone-400">Motor de Envío:</span>
-              <span className="font-bold text-[#163422] dark:text-[#5EEAD4] flex items-center gap-1">
+              <span className="font-bold text-[#8B09CD] dark:text-[#5EEAD4] flex items-center gap-1">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Resend API
               </span>
             </div>
@@ -1073,7 +1073,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                     onChange={(e) => setSearchQuery(e.target.value)}
                     onKeyDown={(e) => e.key === "Enter" && refreshEmails()}
                     placeholder="Buscar por cliente, correo o asunto..."
-                    className="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-[#163422] dark:focus:ring-[#5EEAD4]"
+                    className="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-[#8B09CD] dark:focus:ring-[#5EEAD4]"
                   />
                 </div>
               </div>
@@ -1084,14 +1084,14 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   <div className="flex items-center justify-between pb-4 border-b border-gray-200 dark:border-gray-800">
                     <button
                       onClick={() => setViewingEmail(null)}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-stone-600 dark:text-[#76C7B2] hover:text-[#163422] dark:hover:text-[#5EEAD4]"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-stone-600 dark:text-[#76C7B2] hover:text-[#8B09CD] dark:hover:text-[#5EEAD4]"
                     >
                       ← Volver a la lista
                     </button>
                     <div className="flex items-center gap-2">
                       <button
                         onClick={handleReplyToCurrentEmail}
-                        className="inline-flex items-center gap-1.5 bg-[#163422] dark:bg-[#5EEAD4] text-white dark:text-stone-950 px-3 py-1.5 rounded-lg text-xs font-bold shadow-xs hover:scale-102"
+                        className="inline-flex items-center gap-1.5 bg-[#8B09CD] dark:bg-[#5EEAD4] text-white dark:text-stone-950 px-3 py-1.5 rounded-lg text-xs font-bold shadow-xs hover:scale-102"
                       >
                         <Reply size={14} /> Responder
                       </button>
@@ -1099,7 +1099,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   </div>
 
                   <div>
-                    <h2 className="text-xl font-bold font-serif text-[#163422] dark:text-[#E6F7F0] mb-2">
+                    <h2 className="text-xl font-bold font-serif text-[#8B09CD] dark:text-[#E6F7F0] mb-2">
                       {viewingEmail.subject}
                     </h2>
                     <div className="flex flex-wrap items-center justify-between text-xs text-stone-500 dark:text-stone-400 gap-2 pb-4 border-b border-gray-100 dark:border-gray-800">
@@ -1136,7 +1136,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                         key={email._id}
                         className={`flex items-center gap-3 px-4 py-3 hover:bg-stone-50 dark:hover:bg-stone-900/50 cursor-pointer transition-colors ${
                           !email.isRead && email.direction === "inbound"
-                            ? "bg-[#163422]/5 dark:bg-[#5EEAD4]/5 font-bold"
+                            ? "bg-[#8B09CD]/5 dark:bg-[#5EEAD4]/5 font-bold"
                             : "font-normal text-stone-600 dark:text-stone-300"
                         }`}
                       >
@@ -1145,13 +1145,13 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                           checked={selectedEmailIds.includes(email._id)}
                           onChange={() => handleToggleSelectEmail(email._id)}
                           onClick={(e) => e.stopPropagation()}
-                          className="rounded border-gray-300 dark:border-gray-700 text-[#163422] focus:ring-0"
+                          className="rounded border-gray-300 dark:border-gray-700 text-[#8B09CD] focus:ring-0"
                         />
 
                         {/* Remitente / Destinatario */}
                         <div
                           onClick={() => handleOpenEmail(email)}
-                          className="w-40 sm:w-48 truncate text-xs text-[#163422] dark:text-[#E6F7F0] font-bold"
+                          className="w-40 sm:w-48 truncate text-xs text-[#8B09CD] dark:text-[#E6F7F0] font-bold"
                         >
                           {email.customerName || (email.direction === "inbound" ? email.from : email.to[0])}
                         </div>
@@ -1188,7 +1188,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   <span className="text-[10px] uppercase font-bold text-stone-400 dark:text-[#76C7B2] block">
                     Carritos en Riesgo
                   </span>
-                  <span className="text-2xl font-black text-[#163422] dark:text-[#E6F7F0]">
+                  <span className="text-2xl font-black text-[#8B09CD] dark:text-[#E6F7F0]">
                     {cartStats?.activeCount || 0}
                   </span>
                 </div>
@@ -1221,7 +1221,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               {/* Tabla de Carritos Caídos */}
               <div className="bg-white dark:bg-[#12131A] rounded-2xl border border-gray-200 dark:border-gray-800 shadow-xs overflow-hidden">
                 <div className="p-4 border-b border-gray-200 dark:border-gray-800 flex justify-between items-center bg-stone-50/50 dark:bg-stone-900/30">
-                  <h3 className="font-bold text-sm text-[#163422] dark:text-[#E6F7F0]">
+                  <h3 className="font-bold text-sm text-[#8B09CD] dark:text-[#E6F7F0]">
                     Clientes que dejaron su carrito pendiente
                   </h3>
                   <span className="text-xs text-stone-400 font-medium">
@@ -1240,7 +1240,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                       <div key={cart._id} className="p-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 hover:bg-stone-50/60 dark:hover:bg-stone-900/30">
                         <div className="space-y-1">
                           <div className="flex items-center gap-2">
-                            <span className="font-bold text-sm text-[#163422] dark:text-[#E6F7F0]">
+                            <span className="font-bold text-sm text-[#8B09CD] dark:text-[#E6F7F0]">
                               {cart.customerName || "Cliente Anónimo"}
                             </span>
                             <span className="text-xs text-stone-500">({cart.customerEmail})</span>
@@ -1275,7 +1275,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                           <button
                             onClick={() => handleSendCartRecovery(cart._id, cart.customerEmail)}
                             disabled={recoveringCartId === cart._id || isPending}
-                            className="inline-flex items-center gap-1.5 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all shadow-xs hover:scale-102 disabled:opacity-50"
+                            className="inline-flex items-center gap-1.5 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all shadow-xs hover:scale-102 disabled:opacity-50"
                           >
                             {recoveringCartId === cart._id ? (
                               <Loader2 size={13} className="animate-spin" />
@@ -1299,7 +1299,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               {/* Formulario de Configuración del Popup */}
               <div className="md:col-span-7 bg-white dark:bg-[#12131A] p-6 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-xs space-y-5">
                 <div className="border-b border-gray-100 dark:border-gray-800 pb-3">
-                  <h3 className="font-bold text-base text-[#163422] dark:text-[#E6F7F0] flex items-center gap-2">
+                  <h3 className="font-bold text-base text-[#8B09CD] dark:text-[#E6F7F0] flex items-center gap-2">
                     <Gift size={18} className="text-[#C5A059]" />
                     Configuración del Captador Flotante (Popup)
                   </h3>
@@ -1309,7 +1309,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                 </div>
 
                 {/* Tarjeta de Co-Pilot: Estrategias & Generador Asistido por IA */}
-                <div className="p-4 rounded-2xl bg-gradient-to-br from-[#163422] to-[#1F452E] text-white border border-[#C5A059]/40 shadow-sm space-y-3">
+                <div className="p-4 rounded-2xl bg-gradient-to-br from-[#8B09CD] to-[#1F452E] text-white border border-[#C5A059]/40 shadow-sm space-y-3">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5">
                       <div className="w-7 h-7 rounded-full bg-[#C5A059] text-stone-950 flex items-center justify-center font-bold flex-shrink-0">
@@ -1317,7 +1317,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                       </div>
                       <div>
                         <h4 className="font-bold text-xs text-[#E6C98B] uppercase tracking-wider flex items-center gap-1.5">
-                          Flor Co-Pilot • Generador de Plantillas IA
+                          Sofía Co-Pilot • Generador de Plantillas IA
                         </h4>
                         <p className="text-[11px] text-[#E6F7F0] opacity-85">
                           Aplica una estrategia de temporada con 1 clic o genera un gancho exclusivo con IA.
@@ -1396,7 +1396,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                       type="checkbox"
                       checked={popupConfig.leadCaptureActive}
                       onChange={(e) => setPopupConfig({ ...popupConfig, leadCaptureActive: e.target.checked })}
-                      className="w-5 h-5 rounded text-[#163422] focus:ring-0 cursor-pointer"
+                      className="w-5 h-5 rounded text-[#8B09CD] focus:ring-0 cursor-pointer"
                     />
                   </div>
 
@@ -1462,7 +1462,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   <button
                     onClick={handleSavePopupConfig}
                     disabled={isPending}
-                    className="w-full py-3 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-bold transition-all shadow-md active:scale-98"
+                    className="w-full py-3 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-bold transition-all shadow-md active:scale-98"
                   >
                     Guardar Configuración del Captador
                   </button>
@@ -1478,7 +1478,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
 
                   {/* Template 1: Champagne Pill */}
                   {popupConfig.leadCaptureTemplate === "champagne_pill" && (
-                    <div className="p-4 rounded-2xl bg-gradient-to-r from-[#163422] to-[#1B2E22] text-white border-2 border-[#C5A059] shadow-xl space-y-3">
+                    <div className="p-4 rounded-2xl bg-gradient-to-r from-[#8B09CD] to-[#1B2E22] text-white border-2 border-[#C5A059] shadow-xl space-y-3">
                       <div className="flex items-center gap-2">
                         <Gift size={20} className="text-[#E6C98B] animate-bounce" />
                         <span className="text-xs font-bold font-serif">{popupConfig.leadCaptureTitle}</span>
@@ -1503,10 +1503,10 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   {/* Template 2: Velvet Modal */}
                   {popupConfig.leadCaptureTemplate === "velvet_modal" && (
                     <div className="p-5 rounded-3xl bg-[#0F1210] text-white border border-[#C5A059]/40 shadow-2xl text-center space-y-3">
-                      <img src="https://bonbonflowershouston.com/logo.png" alt="Logo" className="w-12 h-12 rounded-full mx-auto border-2 border-[#C5A059]" />
+                      <img src="/images/logo-mega.jpg" alt="Logo" className="w-12 h-12 rounded-full mx-auto border-2 border-[#C5A059]" />
                       <h4 className="font-serif font-black text-base text-[#E6C98B]">{popupConfig.leadCaptureTitle}</h4>
                       <p className="text-xs text-stone-300">{popupConfig.leadCaptureSubtitle}</p>
-                      <button className="w-full py-2.5 bg-[#163422] text-white border border-[#C5A059] rounded-xl text-xs font-bold uppercase tracking-wider">
+                      <button className="w-full py-2.5 bg-[#8B09CD] text-white border border-[#C5A059] rounded-xl text-xs font-bold uppercase tracking-wider">
                         Reclamar Mi Cupón ({popupConfig.leadCaptureCouponCode})
                       </button>
                     </div>
@@ -1516,14 +1516,14 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   {popupConfig.leadCaptureTemplate === "corner_toast" && (
                     <div className="p-4 rounded-2xl bg-white dark:bg-stone-900 border border-gray-200 dark:border-gray-700 shadow-xl space-y-2 text-stone-900 dark:text-white">
                       <div className="flex justify-between items-start">
-                        <span className="text-[10px] font-black uppercase tracking-wider text-[#163422] dark:text-[#5EEAD4]">
+                        <span className="text-[10px] font-black uppercase tracking-wider text-[#8B09CD] dark:text-[#5EEAD4]">
                           ✨ Regalo de Bienvenida
                         </span>
                         <X size={14} className="text-gray-400" />
                       </div>
                       <h5 className="font-bold text-xs">{popupConfig.leadCaptureTitle}</h5>
                       <p className="text-[11px] text-gray-500">{popupConfig.leadCaptureSubtitle}</p>
-                      <button className="w-full py-2 bg-[#163422] text-white rounded-lg text-xs font-bold">
+                      <button className="w-full py-2 bg-[#8B09CD] text-white rounded-lg text-xs font-bold">
                         Suscribirme & Recibir Cupón
                       </button>
                     </div>
@@ -1541,7 +1541,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           {activeTab === "campaigns" && (
             <div className="bg-white dark:bg-[#12131A] p-6 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-xs space-y-6">
               <div className="border-b border-gray-100 dark:border-gray-800 pb-3">
-                <h3 className="font-bold text-base text-[#163422] dark:text-[#E6F7F0] flex items-center gap-2">
+                <h3 className="font-bold text-base text-[#8B09CD] dark:text-[#E6F7F0] flex items-center gap-2">
                   <Megaphone size={18} className="text-[#C5A059]" />
                   Despachador de Campañas Masivas (Batch Marketing)
                 </h3>
@@ -1633,7 +1633,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                       }
                     }}
                     disabled={isPending}
-                    className="w-full sm:w-auto px-8 py-3 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-extrabold uppercase tracking-wider transition-all shadow-md"
+                    className="w-full sm:w-auto px-8 py-3 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-extrabold uppercase tracking-wider transition-all shadow-md"
                   >
                     🚀 Despachar Campaña Masiva
                   </button>
@@ -1646,7 +1646,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           {activeTab === "settings" && (
             <div className="bg-white dark:bg-[#12131A] p-6 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-xs space-y-5">
               <div className="border-b border-gray-100 dark:border-gray-800 pb-3">
-                <h3 className="font-bold text-base text-[#163422] dark:text-[#E6F7F0] flex items-center gap-2">
+                <h3 className="font-bold text-base text-[#8B09CD] dark:text-[#E6F7F0] flex items-center gap-2">
                   <Settings size={18} className="text-[#C5A059]" />
                   Ajustes de Remitente & Credenciales Resend
                 </h3>
@@ -1702,7 +1702,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                 <button
                   onClick={handleSaveSenderConfig}
                   disabled={isPending}
-                  className="px-6 py-2.5 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-bold transition-all cursor-pointer"
+                  className="px-6 py-2.5 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 rounded-xl font-bold transition-all cursor-pointer"
                 >
                   Guardar Ajustes
                 </button>
@@ -1712,7 +1712,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
               <div className="pt-6 border-t border-gray-200 dark:border-gray-800 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div>
-                    <h4 className="font-bold text-sm text-[#163422] dark:text-[#E6F7F0] flex items-center gap-2">
+                    <h4 className="font-bold text-sm text-[#8B09CD] dark:text-[#E6F7F0] flex items-center gap-2">
                       <AtSign size={16} className="text-[#C5A059]" />
                       Buzones & Cuentas Corporativas ({accounts.length})
                     </h4>
@@ -1723,7 +1723,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   <button
                     type="button"
                     onClick={() => setIsAddAccountModalOpen(true)}
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-[#163422] text-white dark:bg-[#5EEAD4] dark:text-stone-950 rounded-xl text-xs font-bold hover:opacity-90 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-[#8B09CD] text-white dark:bg-[#5EEAD4] dark:text-stone-950 rounded-xl text-xs font-bold hover:opacity-90 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                   >
                     <Plus size={14} />
                     <span>Añadir Nueva Cuenta</span>
@@ -1740,7 +1740,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                         <div className="flex items-center gap-2.5 min-w-0">
                           <div
                             className="w-9 h-9 rounded-xl text-white flex items-center justify-center font-serif font-black text-xs shadow-xs flex-shrink-0"
-                            style={{ backgroundColor: acc.color || "#163422" }}
+                            style={{ backgroundColor: acc.color || "#8B09CD" }}
                           >
                             {acc.name?.charAt(0)?.toUpperCase()}
                           </div>
@@ -1774,7 +1774,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                             <button
                               type="button"
                               onClick={() => handleSetDefaultAccount(acc.email)}
-                              className="text-[10px] text-[#163422] dark:text-[#5EEAD4] hover:underline font-bold cursor-pointer"
+                              className="text-[10px] text-[#8B09CD] dark:text-[#5EEAD4] hover:underline font-bold cursor-pointer"
                             >
                               Hacer Default
                             </button>
@@ -1810,7 +1810,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           }`}
         >
           {/* Cabecera del Redactor */}
-          <div className="p-3 bg-[#163422] text-white flex items-center justify-between cursor-pointer">
+          <div className="p-3 bg-[#8B09CD] text-white flex items-center justify-between cursor-pointer">
             <span className="text-xs font-bold font-serif flex items-center gap-2">
               <PenSquare size={14} className="text-[#C5A059]" /> Mensaje Nuevo
             </span>
@@ -1850,7 +1850,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                 <select
                   value={composerForm.from}
                   onChange={(e) => setComposerForm({ ...composerForm, from: e.target.value })}
-                  className="flex-1 p-1.5 rounded-lg border border-gray-200 dark:border-gray-700 text-xs bg-stone-50 dark:bg-stone-900 font-bold text-[#163422] dark:text-[#5EEAD4]"
+                  className="flex-1 p-1.5 rounded-lg border border-gray-200 dark:border-gray-700 text-xs bg-stone-50 dark:bg-stone-900 font-bold text-[#8B09CD] dark:text-[#5EEAD4]"
                 >
                   {accounts.map((acc) => (
                     <option key={acc.id || acc.email} value={`${acc.name} <${acc.email}>`}>
@@ -1892,7 +1892,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                 <button
                   onClick={handleSendCustomEmail}
                   disabled={isPending}
-                  className="inline-flex items-center gap-2 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-6 py-2.5 rounded-full text-xs font-bold shadow-md active:scale-95 transition-all cursor-pointer"
+                  className="inline-flex items-center gap-2 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 px-6 py-2.5 rounded-full text-xs font-bold shadow-md active:scale-95 transition-all cursor-pointer"
                 >
                   {isPending ? <Loader2 size={14} className="animate-spin" /> : <Send size={14} />}
                   <span>Enviar</span>
@@ -1913,7 +1913,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
           <div className="bg-white dark:bg-[#181922] w-full max-w-md rounded-3xl border border-gray-200 dark:border-gray-700 shadow-2xl p-6 space-y-4">
             <div className="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 pb-3">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-xl bg-[#163422] text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-xl bg-[#8B09CD] text-white flex items-center justify-center">
                   <AtSign size={16} className="text-[#C5A059]" />
                 </div>
                 <h3 className="font-bold text-sm text-stone-900 dark:text-white">
@@ -1938,7 +1938,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   type="email"
                   value={newAccountForm.email}
                   onChange={(e) => setNewAccountForm({ ...newAccountForm, email: e.target.value.toLowerCase() })}
-                  placeholder="ej: sales@bonbonflowershouston.com"
+                  placeholder="ej: sales@lamegatiendadelcolchon.com"
                   className="w-full p-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-stone-50 dark:bg-stone-900 font-mono text-stone-900 dark:text-white"
                 />
               </div>
@@ -1974,7 +1974,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                     Color Distintivo:
                   </label>
                   <div className="flex items-center gap-1.5 pt-1">
-                    {["#163422", "#C5A059", "#0F1210", "#2563EB", "#8B5CF6", "#FF97A4", "#0D9488"].map((c) => (
+                    {["#8B09CD", "#C5A059", "#0F1210", "#2563EB", "#8B5CF6", "#A507FA", "#0D9488"].map((c) => (
                       <button
                         key={c}
                         type="button"
@@ -1997,7 +1997,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   type="text"
                   value={newAccountForm.signature}
                   onChange={(e) => setNewAccountForm({ ...newAccountForm, signature: e.target.value })}
-                  placeholder="ej: Equipo de Ventas VIP • Bonbon Flowers Houston"
+                  placeholder="ej: Equipo de Ventas VIP • La Mega Tienda del Colchón"
                   className="w-full p-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-stone-50 dark:bg-stone-900 text-stone-900 dark:text-white"
                 />
               </div>
@@ -2007,7 +2007,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   type="checkbox"
                   checked={newAccountForm.isDefault}
                   onChange={(e) => setNewAccountForm({ ...newAccountForm, isDefault: e.target.checked })}
-                  className="w-4 h-4 rounded text-[#163422]"
+                  className="w-4 h-4 rounded text-[#8B09CD]"
                 />
                 <span className="font-medium text-stone-600 dark:text-stone-300">
                   Establecer como cuenta predeterminada para envíos
@@ -2026,7 +2026,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                   type="button"
                   onClick={handleCreateAccount}
                   disabled={isPending}
-                  className="flex-1 py-2.5 rounded-xl bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 font-bold transition-all shadow-md active:scale-95 cursor-pointer"
+                  className="flex-1 py-2.5 rounded-xl bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 font-bold transition-all shadow-md active:scale-95 cursor-pointer"
                 >
                   Crear Cuenta
                 </button>

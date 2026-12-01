@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Heart, Sparkles, Gift, Flame, ArrowRight, Star, Clock, Gem } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { BedDouble, Layers, ShieldCheck, Sparkles, ArrowRight, Ruler, Crown, Package } from "lucide-react";
 
 interface MegaMenuDropdownProps {
   isOpen: boolean;
@@ -10,62 +9,59 @@ interface MegaMenuDropdownProps {
 }
 
 export function MegaMenuDropdown({ isOpen, onClose }: MegaMenuDropdownProps) {
-  const t = useTranslations("nav");
-
   if (!isOpen) return null;
 
-  const occasions = [
-    { name: "Amor & Aniversario", href: "/productos?cat=amor", icon: Heart, badge: "Popular" },
-    { name: "Cumpleaños Felices", href: "/productos?cat=cumpleanos", icon: Sparkles },
-    { name: "Agradecimiento & Amistad", href: "/productos?cat=agradecimiento", icon: Star },
-    { name: "Condolencias & Respeto", href: "/productos?cat=condolencias", icon: Clock },
+  const sizes = [
+    { name: "Colchón Individual (1.00 x 1.90m)", href: "/productos?search=Individual", icon: Ruler, badge: "1 Plaza" },
+    { name: "Colchón Matrimonial (1.40 x 1.90m)", href: "/productos?search=Matrimonial", icon: BedDouble, badge: "Popular" },
+    { name: "Colchón Queen Size (1.60 x 1.90m)", href: "/productos?search=Queen", icon: Crown },
+    { name: "Colchón King Size (2.00 x 2.00m)", href: "/productos?search=King", icon: Sparkles, badge: "VIP" },
   ];
 
-  const styles = [
-    { name: "Rosas Premium Ecuatorianas", href: "/productos?cat=rosas", icon: Gem, badge: "Top" },
-    { name: "Cajas Velvet de Lujo", href: "/productos?cat=cajas", icon: Gift },
-    { name: "Bouquets Silvestres Mixtos", href: "/productos?cat=bouquets", icon: Sparkles },
-    { name: "Arreglos Gigantes VIP", href: "/productos?cat=vip", icon: Flame, badge: "HOT" },
+  const technologies = [
+    { name: "Colchones Ortopédicos", href: "/productos?search=Ortopédico", icon: ShieldCheck, badge: "Top" },
+    { name: "Resortes Pocket Encapsulados", href: "/productos?search=Pocket", icon: Layers },
+    { name: "Espuma Memory Foam & Gel", href: "/productos?search=Memory", icon: Sparkles },
+    { name: "Línea Hotelera Doble Pillow Top", href: "/productos?search=Pillow", icon: Crown, badge: "Confort" },
   ];
 
-  const addOns = [
-    { name: "Chocolates Gourmet", href: "/productos?cat=chocolates", tag: "Dulce" },
-    { name: "Globos con Helio Personalizados", href: "/productos?cat=globos", tag: "Nuevo" },
-    { name: "Peluches Gigantes", href: "/productos?cat=peluches" },
-    { name: "Todos los Adicionales", href: "/productos/adicionales", tag: "Ver Todos" },
+  const accessories = [
+    { name: "Almohadas Cervicales & Gel", href: "/productos?cat=Almohadas", tag: "Descanso" },
+    { name: "Bases y Somieres Reforzados", href: "/productos?cat=Bases", tag: "Madera" },
+    { name: "Protectores Impermeables", href: "/productos?cat=adicionales", tag: "Nuevo" },
+    { name: "Combos Colchón + Base + Almohadas", href: "/productos?cat=Combos", tag: "Ahorro" },
   ];
 
   return (
-    <div 
-      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[92vw] max-w-5xl bg-white/95 dark:bg-[#12131A]/95 backdrop-blur-2xl rounded-3xl border border-[#D4AF37]/30 dark:border-gray-800 shadow-[0_20px_50px_rgba(42,0,2,0.2)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.8)] p-6 sm:p-8 z-50 transition-all duration-300 animate-in fade-in slide-in-from-top-3"
+    <div
+      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[92vw] max-w-5xl bg-white/98 dark:bg-[#12021E]/98 backdrop-blur-2xl rounded-3xl border border-purple-200 dark:border-purple-800/60 shadow-[0_20px_50px_rgba(139,9,205,0.18)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.85)] p-6 sm:p-8 z-50 transition-all duration-300 animate-in fade-in slide-in-from-top-3"
       onMouseLeave={onClose}
     >
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-        
-        {/* Columna 1: Ocasiones */}
+        {/* Columna 1: Por Medida */}
         <div className="space-y-4">
-          <div className="flex items-center gap-2 border-b border-[#D4AF37]/20 pb-2">
-            <Heart size={16} className="text-[#163422] dark:text-[#C5A059]" />
+          <div className="flex items-center gap-2 border-b border-purple-100 dark:border-purple-800/50 pb-2">
+            <Ruler size={16} className="text-[#8B09CD] dark:text-[#D8B4FE]" />
             <h4 className="font-serif font-bold text-sm tracking-wider uppercase text-stone-900 dark:text-white">
-              Por Ocasión
+              Por Medida
             </h4>
           </div>
           <ul className="space-y-2.5">
-            {occasions.map((item, idx) => {
+            {sizes.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <li key={idx}>
-                  <Link 
+                  <Link
                     href={item.href}
                     onClick={onClose}
-                    className="group flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#163422] dark:hover:text-[#C5A059] p-1.5 rounded-xl hover:bg-stone-100 dark:hover:bg-gray-800/60 transition-all"
+                    className="group flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#8B09CD] dark:hover:text-[#D8B4FE] p-1.5 rounded-xl hover:bg-[#FAF2FF] dark:hover:bg-purple-950/60 transition-all"
                   >
                     <span className="flex items-center gap-2">
-                      <Icon size={14} className="text-[#163422]/70 dark:text-emerald-400 group-hover:scale-110 transition-transform" />
+                      <Icon size={14} className="text-[#8B09CD]/80 dark:text-[#D8B4FE] group-hover:scale-110 transition-transform" />
                       {item.name}
                     </span>
                     {item.badge && (
-                      <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-stone-100 dark:bg-stone-800 text-[#163422] dark:text-emerald-300 border border-stone-200 dark:border-stone-700">
+                      <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-[#FAF2FF] dark:bg-purple-900/60 text-[#8B09CD] dark:text-purple-200 border border-purple-200 dark:border-purple-700">
                         {item.badge}
                       </span>
                     )}
@@ -76,30 +72,30 @@ export function MegaMenuDropdown({ isOpen, onClose }: MegaMenuDropdownProps) {
           </ul>
         </div>
 
-        {/* Columna 2: Estilos & Ramos */}
+        {/* Columna 2: Tecnología & Firmeza */}
         <div className="space-y-4">
-          <div className="flex items-center gap-2 border-b border-[#D4AF37]/20 pb-2">
-            <Gem size={16} className="text-[#163422] dark:text-[#C5A059]" />
+          <div className="flex items-center gap-2 border-b border-purple-100 dark:border-purple-800/50 pb-2">
+            <Layers size={16} className="text-[#8B09CD] dark:text-[#D8B4FE]" />
             <h4 className="font-serif font-bold text-sm tracking-wider uppercase text-stone-900 dark:text-white">
-              Estilo Floral
+              Firmeza & Estructura
             </h4>
           </div>
           <ul className="space-y-2.5">
-            {styles.map((item, idx) => {
+            {technologies.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <li key={idx}>
-                  <Link 
+                  <Link
                     href={item.href}
                     onClick={onClose}
-                    className="group flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#163422] dark:hover:text-[#C5A059] p-1.5 rounded-xl hover:bg-stone-100 dark:hover:bg-gray-800/60 transition-all"
+                    className="group flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#8B09CD] dark:hover:text-[#D8B4FE] p-1.5 rounded-xl hover:bg-[#FAF2FF] dark:hover:bg-purple-950/60 transition-all"
                   >
                     <span className="flex items-center gap-2">
-                      <Icon size={14} className="text-[#163422]/70 dark:text-emerald-400 group-hover:scale-110 transition-transform" />
+                      <Icon size={14} className="text-[#8B09CD]/80 dark:text-[#D8B4FE] group-hover:scale-110 transition-transform" />
                       {item.name}
                     </span>
                     {item.badge && (
-                      <span className={`text-[9px] font-extrabold px-2 py-0.5 rounded-full ${item.badge === "HOT" ? "bg-amber-600 text-white" : "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"}`}>
+                      <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">
                         {item.badge}
                       </span>
                     )}
@@ -110,25 +106,25 @@ export function MegaMenuDropdown({ isOpen, onClose }: MegaMenuDropdownProps) {
           </ul>
         </div>
 
-        {/* Columna 3: Adicionales & Extras */}
+        {/* Columna 3: Complementos & Combos */}
         <div className="space-y-4">
-          <div className="flex items-center gap-2 border-b border-[#D4AF37]/20 pb-2">
-            <Gift size={16} className="text-[#163422] dark:text-[#C5A059]" />
+          <div className="flex items-center gap-2 border-b border-purple-100 dark:border-purple-800/50 pb-2">
+            <Package size={16} className="text-[#8B09CD] dark:text-[#D8B4FE]" />
             <h4 className="font-serif font-bold text-sm tracking-wider uppercase text-stone-900 dark:text-white">
               Complementos
             </h4>
           </div>
           <ul className="space-y-2.5">
-            {addOns.map((item, idx) => (
+            {accessories.map((item, idx) => (
               <li key={idx}>
-                <Link 
+                <Link
                   href={item.href}
                   onClick={onClose}
-                  className="flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#163422] dark:hover:text-[#C5A059] p-1.5 rounded-xl hover:bg-stone-100 dark:hover:bg-gray-800/60 transition-all"
+                  className="flex items-center justify-between text-xs font-semibold text-stone-700 dark:text-gray-300 hover:text-[#8B09CD] dark:hover:text-[#D8B4FE] p-1.5 rounded-xl hover:bg-[#FAF2FF] dark:hover:bg-purple-950/60 transition-all"
                 >
-                  <span>🌸 {item.name}</span>
+                  <span>🛏️ {item.name}</span>
                   {item.tag && (
-                    <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60">
+                    <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-md bg-purple-50 dark:bg-purple-950/80 text-[#8B09CD] dark:text-purple-200 border border-purple-200 dark:border-purple-800/60">
                       {item.tag}
                     </span>
                   )}
@@ -138,30 +134,28 @@ export function MegaMenuDropdown({ isOpen, onClose }: MegaMenuDropdownProps) {
           </ul>
         </div>
 
-        {/* Columna 4: Banner Visual de Oferta / Destacado */}
-        <div className="relative rounded-2xl overflow-hidden group bg-gradient-to-br from-[#163422] to-[#1B2E22] p-5 text-white flex flex-col justify-between shadow-lg border border-[#D4AF37]/30">
+        {/* Columna 4: Banner Visual Promocional */}
+        <div className="relative rounded-2xl overflow-hidden group bg-gradient-to-br from-[#8B09CD] via-[#7405AD] to-[#12021E] p-5 text-white flex flex-col justify-between shadow-lg border border-purple-400/30">
           <div className="relative z-10 space-y-2">
-            <span className="inline-block bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-widest text-[#C5A059]">
-              ✨ Edición Especial
+            <span className="inline-block bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-widest text-amber-300">
+              ✨ Garantía de Fábrica
             </span>
-            <h5 className="font-serif font-bold text-base leading-snug">
-              Ramos de 100 Rosas Rojas de Lujo
+            <h5 className="font-serif font-bold text-base leading-snug text-white">
+              Colchones Ortopédicos & Pocket VIP
             </h5>
-            <p className="text-[11px] text-stone-200 font-medium">
-              Entrega express el mismo día en todo Houston.
+            <p className="text-[11px] text-purple-100 font-medium">
+              Despacho inmediato en Barinas y envíos a toda Venezuela. Hasta 10 años de garantía.
             </p>
           </div>
-
           <Link
             href="/productos"
             onClick={onClose}
-            className="mt-4 relative z-10 inline-flex items-center justify-center gap-2 bg-white text-stone-900 px-4 py-2.5 rounded-xl text-xs font-black hover:bg-[#163422] hover:text-white transition-all shadow-md active:scale-95"
+            className="mt-4 inline-flex items-center justify-center gap-2 bg-white text-[#8B09CD] hover:bg-purple-50 font-black text-xs px-4 py-2.5 rounded-xl shadow-md transition-all group-hover:scale-105"
           >
-            <span>Ver Catálogo Completo</span>
-            <ArrowRight size={13} />
+            <span>Ver Catálogo</span>
+            <ArrowRight size={14} />
           </Link>
         </div>
-
       </div>
     </div>
   );

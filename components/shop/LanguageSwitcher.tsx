@@ -1,35 +1,32 @@
 "use client";
 
 import { usePathname, useRouter } from "next/navigation";
-import { Globe } from "lucide-react";
 
 export function LanguageSwitcher() {
   const pathname = usePathname();
   const router = useRouter();
 
-  const isSpanish = pathname.startsWith("/es");
-  const isEnglish = !isSpanish;
+  const isEnglish = pathname?.startsWith("/en");
 
   const toggleLanguage = (targetLocale: "es" | "en") => {
     try {
-      localStorage.setItem("bonbon_preferred_lang", targetLocale);
-      document.cookie = `bonbon_lang=${targetLocale}; path=/; max-age=31536000; SameSite=Lax`;
+      localStorage.setItem("megacolchon_preferred_lang", targetLocale);
+      document.cookie = `megacolchon_lang=${targetLocale}; path=/; max-age=31536000; SameSite=Lax`;
     } catch (_) {}
 
-    let newPath = pathname;
+    let newPath = pathname || "/";
 
     if (targetLocale === "es") {
-      if (pathname.startsWith("/en")) {
-        newPath = pathname.replace(/^\/en/, "/es");
-      } else if (!pathname.startsWith("/es")) {
-        newPath = pathname === "/" ? "/es" : `/es${pathname}`;
+      if (newPath.startsWith("/en")) {
+        newPath = newPath.replace(/^\/en/, "") || "/";
+      } else if (newPath.startsWith("/es")) {
+        newPath = newPath.replace(/^\/es/, "") || "/";
       }
     } else {
-      // Target English: navigate to clean root path
-      if (pathname.startsWith("/es")) {
-        newPath = pathname.replace(/^\/es/, "") || "/";
-      } else if (pathname.startsWith("/en")) {
-        newPath = pathname.replace(/^\/en/, "") || "/";
+      if (newPath.startsWith("/es")) {
+        newPath = newPath.replace(/^\/es/, "/en");
+      } else if (!newPath.startsWith("/en")) {
+        newPath = newPath === "/" ? "/en" : `/en${newPath}`;
       }
     }
 
@@ -37,18 +34,18 @@ export function LanguageSwitcher() {
   };
 
   return (
-    <div className="flex items-center bg-stone-100 dark:bg-stone-900/90 p-1 rounded-full border border-stone-200 dark:border-stone-800 text-[11px] font-extrabold text-stone-700 dark:text-stone-300 shadow-inner">
+    <div className="flex items-center bg-[#FAF2FF] dark:bg-[#1A032A] p-1 rounded-full border border-purple-200 dark:border-purple-800/60 text-[11px] font-extrabold text-stone-700 dark:text-purple-200 shadow-inner">
       <button
         type="button"
         onClick={() => toggleLanguage("es")}
         className={`px-2.5 py-1 rounded-full transition-all flex items-center gap-1 ${
           !isEnglish
-            ? "bg-white dark:bg-[#163422] text-stone-900 dark:text-[#E6C98B] shadow-sm font-black border border-transparent dark:border-[#E6C98B]/50"
-            : "text-stone-700 dark:text-stone-400 hover:text-[#163422] dark:hover:text-[#E6C98B] font-bold"
+            ? "bg-[#8B09CD] dark:bg-[#A507FA] text-white shadow-sm font-black"
+            : "text-stone-700 dark:text-purple-300 hover:text-[#8B09CD] dark:hover:text-white font-bold"
         }`}
         title="Cambiar a Español"
       >
-        <span>🇲🇽</span>
+        <span>🇻🇪</span>
         <span>ES</span>
       </button>
       <button
@@ -56,8 +53,8 @@ export function LanguageSwitcher() {
         onClick={() => toggleLanguage("en")}
         className={`px-2.5 py-1 rounded-full transition-all flex items-center gap-1 ${
           isEnglish
-            ? "bg-white dark:bg-[#163422] text-stone-900 dark:text-[#E6C98B] shadow-sm font-black border border-transparent dark:border-[#E6C98B]/50"
-            : "text-stone-700 dark:text-stone-400 hover:text-[#163422] dark:hover:text-[#E6C98B] font-bold"
+            ? "bg-[#8B09CD] dark:bg-[#A507FA] text-white shadow-sm font-black"
+            : "text-stone-700 dark:text-purple-300 hover:text-[#8B09CD] dark:hover:text-white font-bold"
         }`}
         title="Switch to English"
       >

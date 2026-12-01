@@ -1,8 +1,8 @@
 import { ContactFormClient } from "@/components/shop/ContactFormClient";
 
 export const metadata = {
-  title: "Contacto | Bonbon Flowers Houston",
-  description: "Ponte en contacto con nuestro equipo de boutique floral para consultas o asesoría personalizada en Houston, TX.",
+  title: "Contacto | La Mega Tienda del Colchón",
+  description: "Ponte en contacto con nuestro equipo de tienda de colchones para consultas o asesoría personalizada en Barinas, Venezuela.",
 };
 
 export default function ContactoPage() {

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { CartProvider } from "@/components/shop/Cart/CartContext";
 import { NextIntlClientProvider } from 'next-intl';
-import enMessages from '@/messages/en.json';
+import esMessages from '@/messages/es.json';
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { InstallPrompt } from "@/components/pwa/InstallPrompt";
 import { AnalyticsTracker } from "@/components/analytics/AnalyticsTracker";
@@ -17,6 +17,7 @@ const ShoppingCartComponent = dynamic(() => import("@/components/shop/Cart/Shopp
 const ChatbotModal = dynamic(() => import("@/components/shop/Chatbot/ChatbotModal").then((m) => m.ChatbotModal));
 const LeadCaptureFloatingWidget = dynamic(() => import("@/components/shop/LeadCaptureFloatingWidget").then((m) => m.LeadCaptureFloatingWidget));
 const WebsiteLaunchCelebration = dynamic(() => import("@/components/shop/WebsiteLaunchCelebration").then((m) => m.WebsiteLaunchCelebration));
+const RadioColchonPlayer = dynamic(() => import("@/components/shop/RadioColchonPlayer").then((m) => m.RadioColchonPlayer));
 
 import { Playfair_Display, Montserrat, Plus_Jakarta_Sans, Manrope, Great_Vibes } from "next/font/google";
 
@@ -52,17 +53,17 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Bonbon Flowers Houston",
-  description: "Luxury floral boutique in Houston, TX with same-day hand delivery",
+  title: "La Mega Tienda del Colchón | Barinas, Venezuela",
+  description: "Colchones ortopédicos, pillow top, memory foam, almohadas y bases de lujo en Avenida Sucre, Barinas. Envíos a toda Venezuela y Radio Colchón en vivo.",
   manifest: "/manifest.json",
   icons: {
-    icon: "https://bonbonflowershouston.com/logo.png",
-    apple: "https://bonbonflowershouston.com/logo.png",
+    icon: "/logo.png",
+    apple: "/logo.png",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FFFFFF",
+  themeColor: "#8B09CD",
 };
 
 export default async function RootLayout({
@@ -78,16 +79,13 @@ export default async function RootLayout({
   const doordashConfig = doorDashRes.config;
 
   return (
-    <html lang="en" className={`${playfair.variable} ${montserrat.variable} ${plusJakarta.variable} ${manrope.variable} ${greatVibes.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`${playfair.variable} ${montserrat.variable} ${plusJakarta.variable} ${manrope.variable} ${greatVibes.variable}`} suppressHydrationWarning>
       <head>
-        <link rel="icon" href="https://bonbonflowershouston.com/logo.png" />
-        <link rel="preconnect" href="https://ik.imagekit.io" crossOrigin="anonymous" />
+        <link rel="icon" href="/logo.png" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://ik.imagekit.io" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-        <meta name="trustpilot-one-time-domain-verification-id" content="e993157a-ecc6-48b6-985d-bca8eebb5fb2" />
 
         {/* Anti-FOUC Theme Initializer */}
         <script
@@ -111,90 +109,90 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={{
             __html: `
               :root, html:not(.dark) {
-                --theme-announcement-bg: ${theme.announcementBg || "#33cccc"};
-                --theme-announcement-text: ${theme.announcementText || "#1c1917"};
+                --theme-announcement-bg: ${theme.announcementBg || "#8B09CD"};
+                --theme-announcement-text: ${theme.announcementText || "#ffffff"};
                 --theme-header-bg: ${theme.headerBg || "#ffffff"};
-                --theme-header-text: ${theme.headerText || "#163422"};
-                --theme-btn-primary-bg: ${theme.buttonPrimaryBg || "#163422"};
+                --theme-header-text: ${theme.headerText || "#12021E"};
+                --theme-btn-primary-bg: ${theme.buttonPrimaryBg || "#8B09CD"};
                 --theme-btn-primary-text: ${theme.buttonPrimaryText || "#ffffff"};
-                --theme-btn-primary-hover: ${theme.buttonPrimaryHoverBg || "#1F452E"};
-                --theme-btn-secondary-bg: ${theme.buttonSecondaryBg || "#FF97A4"};
+                --theme-btn-primary-hover: ${theme.buttonPrimaryHoverBg || "#7405AD"};
+                --theme-btn-secondary-bg: ${theme.buttonSecondaryBg || "#A507FA"};
                 --theme-btn-secondary-text: ${theme.buttonSecondaryText || "#ffffff"};
-                --theme-accent: ${theme.accentColor || "#C5A059"};
-                --theme-heading: ${theme.headingColor || "#163422"};
-                --theme-body: ${theme.bodyTextColor || "#4A5568"};
-                --theme-script: ${theme.scriptTextColor || "#163422"};
+                --theme-accent: ${theme.accentColor || "#F59E0B"};
+                --theme-heading: ${theme.headingColor || "#12021E"};
+                --theme-body: ${theme.bodyTextColor || "#4A4453"};
+                --theme-script: ${theme.scriptTextColor || "#8B09CD"};
                 --theme-footer-bg: ${theme.footerBg || "#ffffff"};
-                --theme-footer-text: ${theme.footerText || "#1c1917"};
-                --theme-footer-accent: ${theme.footerAccent || "#163422"};
-                --theme-page-bg: ${theme.pageBg || "#FDFBF7"};
+                --theme-footer-text: ${theme.footerText || "#12021E"};
+                --theme-footer-accent: ${theme.footerAccent || "#8B09CD"};
+                --theme-page-bg: ${theme.pageBg || "#FAF2FF"};
                 --theme-card-bg: ${theme.cardBg || "#ffffff"};
-                --theme-card-border: ${theme.cardBorder || "#f3f4f6"};
-                --theme-price-color: ${theme.priceColor || "#163422"};
-                --theme-badge-bg: ${theme.badgeBg || "#FF97A4"};
+                --theme-card-border: ${theme.cardBorder || "#E9D5FF"};
+                --theme-price-color: ${theme.priceColor || "#8B09CD"};
+                --theme-badge-bg: ${theme.badgeBg || "#A507FA"};
                 --theme-badge-text: ${theme.badgeText || "#ffffff"};
               }
 
-              /* MODO OSCURO: Paleta Nocturna de Alta Costura Floral & Contraste WCAG AAA */
+              /* MODO OSCURO: Paleta Nocturna Morado Eléctrico & Contraste WCAG AAA */
               html.dark {
-                --theme-announcement-bg: #141E17;
+                --theme-announcement-bg: #5B21B6;
                 --theme-announcement-text: #FFFFFF;
-                --theme-header-bg: rgba(14, 20, 16, 0.95);
+                --theme-header-bg: rgba(18, 2, 30, 0.95);
                 --theme-header-text: #FFFFFF;
-                --theme-btn-primary-bg: #163422;
+                --theme-btn-primary-bg: #8B09CD;
                 --theme-btn-primary-text: #FFFFFF;
-                --theme-btn-primary-hover: #1F452E;
-                --theme-btn-secondary-bg: #FF97A4;
+                --theme-btn-primary-hover: #A507FA;
+                --theme-btn-secondary-bg: #A507FA;
                 --theme-btn-secondary-text: #FFFFFF;
-                --theme-accent: #E6C98B;
+                --theme-accent: #F59E0B;
                 --theme-heading: #FFFFFF;
                 --theme-body: #E2E8F0;
-                --theme-script: #E6C98B;
-                --theme-footer-bg: #0A0D0B;
-                --theme-footer-text: #E2E8F0;
-                --theme-footer-accent: #E6C98B;
-                --theme-page-bg: #0D110F;
-                --theme-card-bg: #141A16;
-                --theme-card-border: rgba(255, 255, 255, 0.08);
-                --theme-price-color: #E6C98B;
-                --theme-badge-bg: #FF97A4;
+                --theme-script: #D8B4FE;
+                --theme-footer-bg: #0D0115;
+                --theme-footer-text: #F3E0FF;
+                --theme-footer-accent: #D8B4FE;
+                --theme-page-bg: #0D0115;
+                --theme-card-bg: #1A032A;
+                --theme-card-border: rgba(165, 7, 250, 0.25);
+                --theme-price-color: #E9D5FF;
+                --theme-badge-bg: #A507FA;
                 --theme-badge-text: #FFFFFF;
               }
 
-              /* Tipografía Cursiva en Home y Hero: Modo Claro (#163422) vs Modo Oscuro (#E6C98B Champagne) */
+              /* Tipografía Cursiva en Home y Hero */
               html:not(.dark) .font-script-custom:not(.preserve-color) {
-                color: var(--theme-script, #163422) !important;
+                color: var(--theme-script, #8B09CD) !important;
               }
               html.dark .font-script-custom:not(.preserve-color) {
-                color: #E6C98B !important;
-                text-shadow: 0 0 20px rgba(230, 201, 139, 0.35);
+                color: #D8B4FE !important;
+                text-shadow: 0 0 20px rgba(165, 7, 250, 0.45);
               }
 
               /* Botones Primarios de Conversión en modo claro */
               html:not(.dark) .theme-btn-primary,
-              html:not(.dark) button.bg-\\[\\#163422\\],
-              html:not(.dark) a.bg-\\[\\#163422\\] {
-                background-color: var(--theme-btn-primary-bg, #163422) !important;
+              html:not(.dark) button.bg-\\[\\#8B09CD\\],
+              html:not(.dark) a.bg-\\[\\#8B09CD\\] {
+                background-color: var(--theme-btn-primary-bg, #8B09CD) !important;
                 color: var(--theme-btn-primary-text, #ffffff) !important;
               }
-              html:not(.dark) button.bg-\\[\\#163422\\]:hover,
-              html:not(.dark) a.bg-\\[\\#163422\\]:hover {
-                background-color: var(--theme-btn-primary-hover, #1F452E) !important;
+              html:not(.dark) button.bg-\\[\\#8B09CD\\]:hover,
+              html:not(.dark) a.bg-\\[\\#8B09CD\\]:hover {
+                background-color: var(--theme-btn-primary-hover, #7405AD) !important;
               }
 
               /* Botones Primarios en modo oscuro */
               html.dark .theme-btn-primary {
-                background-color: #163422 !important;
+                background-color: #8B09CD !important;
                 color: #FFFFFF !important;
-                border: 1px solid rgba(230, 201, 139, 0.3) !important;
+                border: 1px solid rgba(216, 180, 254, 0.35) !important;
               }
 
               /* Botones e Insignias Secundarias */
               html:not(.dark) .theme-btn-secondary,
-              html:not(.dark) button.bg-\\[\\#FF97A4\\],
-              html:not(.dark) a.bg-\\[\\#FF97A4\\],
-              html:not(.dark) span.bg-\\[\\#FF97A4\\] {
-                background-color: var(--theme-btn-secondary-bg, #FF97A4) !important;
+              html:not(.dark) button.bg-\\[\\#A507FA\\],
+              html:not(.dark) a.bg-\\[\\#A507FA\\],
+              html:not(.dark) span.bg-\\[\\#A507FA\\] {
+                background-color: var(--theme-btn-secondary-bg, #A507FA) !important;
                 color: var(--theme-btn-secondary-text, #ffffff) !important;
               }
             `,
@@ -217,13 +215,14 @@ export default async function RootLayout({
       </head>
       <body className="font-sans antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <NextIntlClientProvider locale="en" messages={enMessages}>
+          <NextIntlClientProvider locale="es" messages={esMessages}>
             <CartProvider>
               <WebsiteLaunchCelebration />
               <PedidoFlotante />
               <ShoppingCartComponent />
               <LeadCaptureFloatingWidget />
               {children}
+              <RadioColchonPlayer />
               <ChatbotModal />
               <CookieConsent />
               <AnalyticsTracker />

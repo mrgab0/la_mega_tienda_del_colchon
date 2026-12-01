@@ -11,11 +11,11 @@ export async function generateMetadata({
 
   return {
     title: isEn
-      ? "Track My Order | Bonbon Flowers Houston"
-      : "Rastrear Mi Envío | Bonbon Flowers Houston",
+      ? "Track My Order | La Mega Tienda del Colchón"
+      : "Rastrear Mi Envío | La Mega Tienda del Colchón",
     description: isEn
-      ? "Check the live preparation and delivery status of your luxury floral bouquet in Houston, TX."
-      : "Consulta el estado en vivo de tu arreglo floral con tu ID de orden o teléfono.",
+      ? "Check the live preparation and delivery status of your luxury floral bouquet in Barinas, Venezuela."
+      : "Consulta el estado en vivo de tu colchón con tu ID de orden o teléfono.",
   };
 }
 

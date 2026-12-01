@@ -205,7 +205,7 @@ export default function CheckoutPage() {
                       value={name} 
                       onChange={(e) => setName(e.target.value)} 
                       placeholder="Nombre y Apellido Completo *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                     <input 
@@ -213,7 +213,7 @@ export default function CheckoutPage() {
                       value={phone} 
                       onChange={(e) => setPhone(e.target.value)} 
                       placeholder="Teléfono / WhatsApp de Contacto *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                     <textarea 
@@ -221,7 +221,7 @@ export default function CheckoutPage() {
                       value={address} 
                       onChange={(e) => setAddress(e.target.value)} 
                       placeholder="Dirección Exacta de Entrega (o escribir 'Retiro en Tienda') *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl h-20 focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl h-20 focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                   </div>
@@ -232,7 +232,7 @@ export default function CheckoutPage() {
                     <h2 className="text-sm font-bold uppercase tracking-wider text-gray-500">
                       2. Opción y Horario de Entrega
                     </h2>
-                    <span className="text-xs font-bold text-[#FF97A4]">{deliveryOptionsList.length} opciones disponibles</span>
+                    <span className="text-xs font-bold text-[#A507FA]">{deliveryOptionsList.length} opciones disponibles</span>
                   </div>
 
                   <div className="grid grid-cols-1 gap-2.5 max-h-[380px] overflow-y-auto pr-1">
@@ -247,19 +247,19 @@ export default function CheckoutPage() {
                           onClick={() => setSelectedDelivery(option)}
                           className={`relative flex items-center justify-between p-4 border-2 rounded-2xl cursor-pointer transition-all ${
                             isSelected
-                              ? "border-[#FF97A4] bg-[#FF97A4]/5 shadow-sm"
+                              ? "border-[#A507FA] bg-[#A507FA]/5 shadow-sm"
                               : "border-gray-100 dark:border-stone-800 hover:border-gray-200 dark:hover:border-stone-700 bg-white dark:bg-[#181922]"
                           }`}
                         >
                           <div className="flex items-center gap-3.5">
-                            <div className={`p-2.5 rounded-xl ${isSelected ? "bg-[#FF97A4] text-white" : "bg-gray-100 dark:bg-stone-800 text-gray-500 dark:text-stone-300"}`}>
+                            <div className={`p-2.5 rounded-xl ${isSelected ? "bg-[#A507FA] text-white" : "bg-gray-100 dark:bg-stone-800 text-gray-500 dark:text-stone-300"}`}>
                               <IconComponent size={20} />
                             </div>
                             <div>
                               <div className="flex items-center gap-2">
                                 <span className="font-bold text-sm text-[#1A1C1C] dark:text-white">{option.title}</span>
                                 {option.badge && (
-                                  <span className="bg-[#163422] text-white text-[9px] font-black px-2.5 py-0.5 rounded-full uppercase shadow-sm border border-[#D4AF37]/50">
+                                  <span className="bg-[#8B09CD] text-white text-[9px] font-black px-2.5 py-0.5 rounded-full uppercase shadow-sm border border-[#D4AF37]/50">
                                     {option.badge}
                                   </span>
                                 )}
@@ -279,7 +279,7 @@ export default function CheckoutPage() {
                           </div>
 
                           <div className="text-right flex-shrink-0 ml-3">
-                            <span className={`text-sm font-extrabold block ${optionPrice > 0 ? "text-[#FF97A4]" : "text-green-600"}`}>
+                            <span className={`text-sm font-extrabold block ${optionPrice > 0 ? "text-[#A507FA]" : "text-green-600"}`}>
                               {option.id === "pickup"
                                 ? "Gratis"
                                 : optionPrice > 0
@@ -287,7 +287,7 @@ export default function CheckoutPage() {
                                   : "$0.00 USD"}
                             </span>
                             {isSelected && (
-                              <CheckCircle2 size={18} className="text-[#FF97A4] ml-auto mt-1" />
+                              <CheckCircle2 size={18} className="text-[#A507FA] ml-auto mt-1" />
                             )}
                           </div>
                         </label>
@@ -307,7 +307,7 @@ export default function CheckoutPage() {
                         key={method.id} 
                         className={`relative flex flex-col items-center p-3.5 border-2 rounded-2xl cursor-pointer transition-all ${
                           selectedPayment === method.id
-                            ? 'border-[#FF97A4] bg-[#FF97A4]/5 shadow-sm'
+                            ? 'border-[#A507FA] bg-[#A507FA]/5 shadow-sm'
                             : 'border-gray-100 dark:border-stone-800 hover:border-gray-200 dark:hover:border-stone-700 bg-white dark:bg-[#181922]'
                         }`}
                       >
@@ -351,7 +351,7 @@ export default function CheckoutPage() {
                                 <button
                                   type="button"
                                   onClick={() => handleCopyText(detailToCopy)}
-                                  className="bg-white dark:bg-stone-800 border dark:border-stone-700 text-gray-700 dark:text-stone-200 hover:text-[#FF97A4] hover:border-[#FF97A4] px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
+                                  className="bg-white dark:bg-stone-800 border dark:border-stone-700 text-gray-700 dark:text-stone-200 hover:text-[#A507FA] hover:border-[#A507FA] px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
                                 >
                                   <Copy size={13} />
                                   <span>{copiedText === detailToCopy ? "¡Copiado! ✓" : "Copiar Datos"}</span>
@@ -374,7 +374,7 @@ export default function CheckoutPage() {
                                   href={cfg.linkUrl}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-2 bg-[#1A1C1C] dark:bg-[#5EEAD4] text-white dark:text-stone-950 px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#FF97A4] dark:hover:bg-[#2DD4BF] transition-colors shadow-sm"
+                                  className="inline-flex items-center gap-2 bg-[#1A1C1C] dark:bg-[#5EEAD4] text-white dark:text-stone-950 px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#A507FA] dark:hover:bg-[#2DD4BF] transition-colors shadow-sm"
                                 >
                                   <span>Pagar vía {cfg.title}</span>
                                   <ExternalLink size={14} />
@@ -410,7 +410,7 @@ export default function CheckoutPage() {
                   <input 
                     name="paymentRef" 
                     placeholder={selectedPayment === 'efectivo' ? "No requerido para pago en efectivo" : "Número o Código de Referencia de Pago *"} 
-                    className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                    className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                     disabled={selectedPayment === 'efectivo'}
                     required={selectedPayment !== 'efectivo'}
                   />
@@ -419,7 +419,7 @@ export default function CheckoutPage() {
                 <button 
                   type="submit" 
                   disabled={loading || cartItems.length === 0} 
-                  className="w-full bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 py-4 rounded-full font-bold transition-all shadow-lg shadow-[#163422]/20 dark:shadow-[#5EEAD4]/20 disabled:bg-gray-300 dark:disabled:bg-gray-800 disabled:text-gray-500 text-base flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99]"
+                  className="w-full bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#5EEAD4] dark:hover:bg-[#2DD4BF] text-white dark:text-stone-950 py-4 rounded-full font-bold transition-all shadow-lg shadow-[#8B09CD]/20 dark:shadow-[#5EEAD4]/20 disabled:bg-gray-300 dark:disabled:bg-gray-800 disabled:text-gray-500 text-base flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99]"
                 >
                   {loading ? "Procesando Orden..." : `Confirmar Pedido - $${finalTotal.toFixed(2)} USD`}
                 </button>
@@ -448,7 +448,7 @@ export default function CheckoutPage() {
 
               <div className="pt-4 border-t border-gray-100 dark:border-stone-800 space-y-3">
                 <label className="text-xs font-bold text-gray-500 uppercase tracking-wider flex items-center gap-1.5">
-                  <Ticket size={14} className="text-[#FF97A4]" /> ¿Tienes un Cupón de Descuento?
+                  <Ticket size={14} className="text-[#A507FA]" /> ¿Tienes un Cupón de Descuento?
                 </label>
 
                 {couponSuccess && (
@@ -471,12 +471,12 @@ export default function CheckoutPage() {
                     value={couponInput}
                     onChange={(e) => setCouponInput(e.target.value)}
                     placeholder="Ej: INAUGURACION, BIENVENIDA"
-                    className="flex-1 p-2.5 border border-gray-300 dark:border-gray-700 rounded-xl text-xs uppercase font-bold focus:outline-none focus:ring-2 focus:ring-[#FF97A4] text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400"
+                    className="flex-1 p-2.5 border border-gray-300 dark:border-gray-700 rounded-xl text-xs uppercase font-bold focus:outline-none focus:ring-2 focus:ring-[#A507FA] text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400"
                   />
                   <button
                     type="button"
                     onClick={handleApplyCoupon}
-                    className="bg-[#1A1C1C] dark:bg-stone-800 text-white px-4 py-2.5 rounded-xl text-xs font-bold hover:bg-[#FF97A4] dark:hover:bg-[#FF97A4] transition-colors"
+                    className="bg-[#1A1C1C] dark:bg-stone-800 text-white px-4 py-2.5 rounded-xl text-xs font-bold hover:bg-[#A507FA] dark:hover:bg-[#A507FA] transition-colors"
                   >
                     Aplicar
                   </button>
@@ -507,14 +507,14 @@ export default function CheckoutPage() {
                 
                 <div className="flex justify-between text-gray-600 dark:text-stone-300 font-medium">
                   <span>Entrega ({selectedDelivery.title})</span>
-                  <span className="font-bold text-[#FF97A4]">
+                  <span className="font-bold text-[#A507FA]">
                     {deliveryFee > 0 ? `+$${deliveryFee.toFixed(2)}` : "GRATIS"}
                   </span>
                 </div>
 
                 <div className="border-t border-gray-200 dark:border-stone-800 pt-3 flex justify-between font-extrabold text-xl text-[#1A1C1C] dark:text-white">
                   <span>Total Final</span>
-                  <span className="text-[#FF97A4]">${finalTotal.toFixed(2)} USD</span>
+                  <span className="text-[#A507FA]">${finalTotal.toFixed(2)} USD</span>
                 </div>
               </div>
             </div>

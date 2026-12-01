@@ -13,7 +13,7 @@ const EXACT_PHRASE_TRANSLATIONS: Record<string, string> = {
   "rosas rosadas": "Pink roses",
   "rosas blancas": "White roses",
   "rosas amarillas": "Yellow roses",
-  "rosas ecuatorianas seleccionadas a mano": "Hand-selected Ecuadorian roses",
+  "resortes pocket y espuma HD seleccionadas a mano": "Hand-selected Ecuadorian roses",
   "flores 100% naturales de corte fresco": "100% natural fresh-cut flowers",
   "flores 100% frescas de corte diario": "100% fresh flowers with daily cut",
   "diseño exclusivo de alta costura": "Exclusive haute couture design",

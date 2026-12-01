@@ -10,16 +10,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
   return {
     title: isEn
-      ? "About Us & Floral Blog | Bonbon Flowers Houston"
-      : "Nosotros & Blog Floral | Bonbon Flowers Houston",
+      ? "About Us & Floral Blog | La Mega Tienda del Colchón"
+      : "Nosotros & Blog Floral | La Mega Tienda del Colchón",
     description: isEn
-      ? "Discover the story of Bonbon Flowers in Houston, TX. Luxury rose bouquets, flower care guides, and romantic anniversary arrangements."
-      : "Conoce la historia de Bonbon Flowers en Houston, TX. Arreglos florales de lujo, guías de cuidado de rosas y ramos para aniversarios.",
+      ? "Discover the story of La Mega Tienda del Colchón in Barinas, Venezuela. Luxury rose bouquets, flower care guides, and romantic anniversary arrangements."
+      : "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Arreglos florales de lujo, guías de cuidado de rosas y ramos para aniversarios.",
     openGraph: {
-      title: isEn ? "About Us | Bonbon Flowers" : "Nosotros & Blog Floral | Bonbon Flowers",
+      title: isEn ? "About Us | La Mega Tienda del Colchón" : "Nosotros & Blog Floral | La Mega Tienda del Colchón",
       description: isEn
-        ? "Luxury floral boutique in Houston, Texas. Discover our story and floral blog."
-        : "Boutique floral de lujo en Houston, Texas. Descubre nuestra historia y blog floral.",
+        ? "Luxury floral boutique in Barinas, Venezuela. Discover our story and floral blog."
+        : "Boutique floral de lujo en Barinas, Venezuela. Descubre nuestra historia y blog floral.",
       images: ["https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=1200"]
     }
   };

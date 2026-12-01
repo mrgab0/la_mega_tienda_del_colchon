@@ -33,7 +33,7 @@ export function ThemeToggle({ className = "" }: ThemeToggleProps) {
     <button
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className={`w-9 h-9 rounded-full bg-stone-100 dark:bg-stone-900/80 text-stone-800 dark:text-stone-200 hover:text-[#163422] dark:hover:text-[#E6C98B] hover:bg-stone-200 dark:hover:bg-stone-800 transition-all shadow-xs border border-stone-200 dark:border-stone-800 flex items-center justify-center cursor-pointer active:scale-95 ${className}`}
+      className={`w-9 h-9 rounded-full bg-stone-100 dark:bg-stone-900/80 text-stone-800 dark:text-stone-200 hover:text-[#8B09CD] dark:hover:text-[#E6C98B] hover:bg-stone-200 dark:hover:bg-stone-800 transition-all shadow-xs border border-stone-200 dark:border-stone-800 flex items-center justify-center cursor-pointer active:scale-95 ${className}`}
       title={isDark ? "Cambiar a Modo Claro ☀️" : "Cambiar a Modo Oscuro 🌙"}
       aria-label={isDark ? "Cambiar a Modo Claro" : "Cambiar a Modo Oscuro"}
     >

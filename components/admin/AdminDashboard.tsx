@@ -164,7 +164,7 @@ const ADMIN_MODULES: AdminModule[] = [
   {
     id: "seo",
     title: "Optimización SEO",
-    description: "Metadatos, OpenGraph y keywords para floristerías de lujo Houston.",
+    description: "Metadatos, OpenGraph y keywords para tienda de colchoness de lujo Houston.",
     href: "/admin/seo",
     badge: "Google Index",
     badgeColor: "bg-teal-500/20 text-teal-300 border-teal-500/30",
@@ -220,13 +220,13 @@ export function AdminDashboard() {
 
       {/* HERO BANNER DE BIENVENIDA (Estilo Stitch Admin Console) */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-gray-900 via-[#13141c] to-gray-900 dark:from-[#0F1015] dark:via-[#161822] dark:to-[#0F1015] border border-gray-800 dark:border-gray-800/80 p-6 sm:p-8 shadow-2xl text-white">
-        <div className="absolute -right-12 -top-12 w-64 h-64 bg-[#FF97A4]/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -right-12 -top-12 w-64 h-64 bg-[#A507FA]/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#FF97A4]">
-                Bonbon Flowers • Houston
+              <span className="text-xs font-bold uppercase tracking-widest text-[#A507FA]">
+                La Mega Tienda del Colchón • Houston
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -273,30 +273,30 @@ export function AdminDashboard() {
             <button
               onClick={handleSimulateLoad}
               disabled={isRefreshing}
-              className="flex items-center gap-2 px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/15 active:scale-95 border border-white/15 text-xs font-bold text-white transition-all shadow-sm group hover:border-[#FF97A4]/50"
+              className="flex items-center gap-2 px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/15 active:scale-95 border border-white/15 text-xs font-bold text-white transition-all shadow-sm group hover:border-[#A507FA]/50"
               title="Re-ejecutar animación de esqueletos shimmer"
             >
               <RefreshCw
                 size={14}
-                className={`text-[#FF97A4] transition-transform duration-500 ${
+                className={`text-[#A507FA] transition-transform duration-500 ${
                   isRefreshing ? "animate-spin" : "group-hover:rotate-180"
                 }`}
               />
               <span className="hidden sm:inline">Simular Carga (useEffect)</span>
             </button>
 
-            {/* Botón Flor Co-Pilot Asistente */}
+            {/* Botón Sofía Co-Pilot Asistente */}
             <button
               onClick={() => {
                 if (typeof window !== "undefined") {
                   window.dispatchEvent(new CustomEvent("open-bonbon-chat"));
                 }
               }}
-              className="flex items-center gap-2 px-4 py-3 rounded-2xl bg-gradient-to-r from-pink-500/20 to-purple-500/20 hover:from-pink-500/30 hover:to-purple-500/30 active:scale-95 border border-[#FF97A4]/40 text-xs font-bold text-white transition-all shadow-sm group"
-              title="Abrir Flor Co-Pilot Asistente de Gestión"
+              className="flex items-center gap-2 px-4 py-3 rounded-2xl bg-gradient-to-r from-pink-500/20 to-purple-500/20 hover:from-pink-500/30 hover:to-purple-500/30 active:scale-95 border border-[#A507FA]/40 text-xs font-bold text-white transition-all shadow-sm group"
+              title="Abrir Sofía Co-Pilot Asistente de Gestión"
             >
               <span className="text-base group-hover:scale-110 transition-transform">🌸</span>
-              <span>Flor Co-Pilot ⚡</span>
+              <span>Sofía Co-Pilot ⚡</span>
             </button>
           </div>
         </div>
@@ -306,7 +306,7 @@ export function AdminDashboard() {
       {/* ENCABEZADO DE MÓDULOS */}
       <div className="flex items-center justify-between px-1">
         <div className="flex items-center gap-2">
-          <span className="w-2.5 h-2.5 rounded-full bg-[#FF97A4]" />
+          <span className="w-2.5 h-2.5 rounded-full bg-[#A507FA]" />
           <h2 className="text-sm font-extrabold uppercase tracking-widest text-gray-900 dark:text-white">
             Módulos de Gestión
           </h2>
@@ -365,7 +365,7 @@ export function AdminDashboard() {
                   </div>
 
                   {/* Título & Descripción */}
-                  <h3 className="font-bold text-sm text-gray-900 dark:text-white group-hover:text-[#FF97A4] transition-colors leading-snug">
+                  <h3 className="font-bold text-sm text-gray-900 dark:text-white group-hover:text-[#A507FA] transition-colors leading-snug">
                     {module.title}
                   </h3>
                   <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 line-clamp-2 leading-relaxed">
@@ -380,7 +380,7 @@ export function AdminDashboard() {
                   </span>
                   <ArrowRight
                     size={14}
-                    className="group-hover:translate-x-1 transition-transform text-[#FF97A4]"
+                    className="group-hover:translate-x-1 transition-transform text-[#A507FA]"
                   />
                 </div>
               </Link>
@@ -393,7 +393,7 @@ export function AdminDashboard() {
       <div className="pt-6 border-t border-gray-200 dark:border-gray-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
         <div className="flex items-center gap-2">
           <ShieldCheck size={16} className="text-emerald-500" />
-          <span>Bonbon Flowers LLC • Houston, Texas</span>
+          <span>La Mega Tienda del Colchón LLC • Barinas, Venezuela</span>
           <span className="hidden sm:inline">•</span>
           <span className="font-mono text-[11px] text-emerald-500 font-medium flex items-center gap-1">
             <CheckCircle2 size={12} />

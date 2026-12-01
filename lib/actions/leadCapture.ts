@@ -47,22 +47,22 @@ export async function captureLeadAction(data: {
     // Enviar correo de bienvenida con el cupón solo si es nuevo
     if (isNew) {
       try {
-        const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://bonbonflowerhouston.com").replace(/\/$/, "");
+        const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://lamegatiendadelcolchon.com").replace(/\/$/, "");
         const emailCfg = await getCorporateEmailConfig();
 
-        const greeting = data.name?.trim() ? `¡Bienvenido/a, <strong>${data.name.trim()}</strong>!` : "¡Bienvenido/a a Bonbon Flowers!";
+        const greeting = data.name?.trim() ? `¡Bienvenido/a, <strong>${data.name.trim()}</strong>!` : "¡Bienvenido/a a La Mega Tienda del Colchón!";
 
         const bodyHtml = `
-          <p style="font-size: 16px; color: #163422; margin-bottom: 8px;">${greeting}</p>
+          <p style="font-size: 16px; color: #8B09CD; margin-bottom: 8px;">${greeting}</p>
           <p style="font-size: 14px; line-height: 1.6; color: #374151;">
-            Es un placer darte la bienvenida al selecto círculo de <strong>Bonbon Flowers Houston</strong>. Como muestra de agradecimiento por unirte a nuestra comunidad floral, te obsequiamos este beneficio exclusivo para tu primera orden:
+            Es un placer darte la bienvenida al selecto círculo de <strong>La Mega Tienda del Colchón</strong>. Como muestra de agradecimiento por unirte a nuestra comunidad floral, te obsequiamos este beneficio exclusivo para tu primera orden:
           </p>
 
           <div style="margin: 24px 0; padding: 20px; background-color: #F8FAF9; border: 2px dashed #C5A059; border-radius: 14px; text-align: center;">
-            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: #163422; font-weight: bold; display: block; margin-bottom: 6px;">
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: #8B09CD; font-weight: bold; display: block; margin-bottom: 6px;">
               Tu Cupón de Cortesía (10% OFF)
             </span>
-            <strong style="font-size: 24px; color: #163422; letter-spacing: 3px; font-family: monospace;">
+            <strong style="font-size: 24px; color: #8B09CD; letter-spacing: 3px; font-family: monospace;">
               ${couponCode}
             </strong>
             <p style="margin: 8px 0 0 0; font-size: 12px; color: #4B5563;">
@@ -75,10 +75,10 @@ export async function captureLeadAction(data: {
           </p>
         `;
 
-        const subject = `🌸 ¡Tu regalo de bienvenida de Bonbon Flowers! (Cupón: ${couponCode})`;
+        const subject = `🌸 ¡Tu regalo de bienvenida de La Mega Tienda del Colchón! (Cupón: ${couponCode})`;
         const wrappedHtml = wrapInBonbonEmailTemplate({
           title: subject,
-          preheader: `Recibe 10% de descuento en tu primer arreglo floral. Código: ${couponCode}.`,
+          preheader: `Recibe 10% de descuento en tu primer colchón. Código: ${couponCode}.`,
           bodyHtml,
           ctaText: "✨ Explorar Colección Floral",
           ctaUrl: `${siteUrl}/productos?coupon=${couponCode}`,
@@ -209,7 +209,7 @@ export async function getLeadCaptureConfigAction() {
         leadCaptureTitle: config?.leadCaptureTitle || "Recibe 10% de Regalo en tu Primera Compra",
         leadCaptureSubtitle:
           config?.leadCaptureSubtitle ||
-          "Suscríbete a nuestro club exclusivo y recibe un cupón de cortesía para tu próximo arreglo floral.",
+          "Suscríbete a nuestro club exclusivo y recibe un cupón de cortesía para tu próximo colchón.",
         leadCaptureCouponCode: config?.leadCaptureCouponCode || "BIENVENIDO10",
         leadCaptureDelaySeconds: config?.leadCaptureDelaySeconds ?? 7,
       },

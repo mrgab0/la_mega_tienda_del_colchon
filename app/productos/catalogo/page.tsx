@@ -24,14 +24,14 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
   const includeQr = resolvedParams.qr !== "false";
   const lang = resolvedParams.lang === "es" ? "es" : "en";
   const layout = resolvedParams.layout === "compact" ? "compact" : "editorial";
-  const contactPhone = typeof resolvedParams.phone === "string" ? resolvedParams.phone : "(346) 739-2730";
+  const contactPhone = typeof resolvedParams.phone === "string" ? resolvedParams.phone : "0414-1584360";
   const catalogTitle = typeof resolvedParams.title === "string" ? resolvedParams.title : (
-    lang === "es" ? "Bonbon Flowers Houston — Colección de Alta Costura Floral" : "Bonbon Flowers Houston — Luxury Floral Collection"
+    lang === "es" ? "La Mega Tienda del Colchón — Colección de Alta Costura Floral" : "La Mega Tienda del Colchón — Luxury Floral Collection"
   );
   const catalogSubtitle = typeof resolvedParams.subtitle === "string" ? resolvedParams.subtitle : (
     lang === "es"
-      ? "Arreglos monumentales y detalles couture confeccionados a mano en Houston, TX"
-      : "Handcrafted Couture Floral Arrangements & Concierge Gifts in Houston, TX"
+      ? "Arreglos monumentales y detalles couture confeccionados a mano en Barinas, Venezuela"
+      : "Handcrafted Couture Floral Arrangements & Concierge Gifts in Barinas, Venezuela"
   );
 
   // Cargar Productos desde MongoDB
@@ -129,8 +129,8 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
               <span className="text-[11px] font-bold uppercase tracking-[0.35em] text-[#C5A059] block mb-1">
                 HOUSTON, TEXAS • ATELIER FLORAL
               </span>
-              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight text-[#163422]">
-                BONBON FLOWERS
+              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight text-[#8B09CD]">
+                LA MEGA TIENDA DEL COLCHÓN
               </h1>
               <span className="text-xs font-mono uppercase tracking-[0.25em] text-stone-500 block mt-1">
                 HAUTE COUTURE BOTANICAL LOOKBOOK
@@ -166,19 +166,19 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
             {/* Datos de Contacto y Concierge */}
             <div className="pt-6 flex flex-wrap justify-center items-center gap-6 text-xs text-stone-700 font-medium">
               <div className="flex items-center gap-1.5">
-                <span className="font-bold text-[#163422]">📞 Concierge:</span>
+                <span className="font-bold text-[#8B09CD]">📞 Concierge:</span>
                 <a href={`tel:${cleanPhone}`} className="hover:underline font-bold text-stone-900">
                   {contactPhone}
                 </a>
               </div>
               <span>•</span>
               <div className="flex items-center gap-1.5">
-                <span className="font-bold text-[#163422]">🌐 Web:</span>
-                <span className="font-bold text-stone-900">bonbonflowershouston.com</span>
+                <span className="font-bold text-[#8B09CD]">🌐 Web:</span>
+                <span className="font-bold text-stone-900">lamegatiendadelcolchon.com</span>
               </div>
               <span>•</span>
               <div className="flex items-center gap-1.5">
-                <span className="font-bold text-[#163422]">📍 Houston, TX:</span>
+                <span className="font-bold text-[#8B09CD]">📍 Barinas, Venezuela:</span>
                 <span>Same-Day White-Glove Delivery</span>
               </div>
             </div>
@@ -186,7 +186,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
 
           {/* Pie de Portada */}
           <div className="border-t border-stone-200 pt-6 flex justify-between items-center text-[10px] text-stone-400 font-mono uppercase tracking-widest">
-            <span>Bonbon Flowers Atelier LLC</span>
+            <span>La Mega Tienda del Colchón Atelier LLC</span>
             <span>Houston Metro Area</span>
           </div>
         </section>
@@ -201,12 +201,12 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
             className="bg-white rounded-3xl p-8 sm:p-12 border border-stone-200/80 shadow-xl mb-10 print:rounded-none print:border-none print:shadow-none print:p-6 page-break-after"
           >
             {/* Cabecera de Colección / Categoría */}
-            <div className="border-b-2 border-[#163422] pb-4 mb-8 flex justify-between items-end">
+            <div className="border-b-2 border-[#8B09CD] pb-4 mb-8 flex justify-between items-end">
               <div>
                 <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#C5A059] block">
                   {lang === "es" ? "COLECCIÓN FLORAL" : "FLORAL COLLECTION"}
                 </span>
-                <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#163422] tracking-tight">
+                <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#8B09CD] tracking-tight">
                   {categoryName}
                 </h3>
               </div>
@@ -225,7 +225,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
             >
               {prodsInCategory.map((product) => {
                 const mainImage = product.images?.[0] || "";
-                const productUrl = `https://www.bonbonflowershouston.com/productos/${product.slug}`;
+                const productUrl = `https://www.lamegatiendadelcolchon.com/productos/${product.slug}`;
                 const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=140x140&margin=3&data=${encodeURIComponent(productUrl)}`;
 
                 return (
@@ -250,7 +250,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
 
                         {/* Badge destacada si existe */}
                         {product.badge && (
-                          <span className="absolute bottom-2.5 right-2.5 bg-[#163422] text-white text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border border-[#D4AF37]">
+                          <span className="absolute bottom-2.5 right-2.5 bg-[#8B09CD] text-white text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border border-[#D4AF37]">
                             {product.badge}
                           </span>
                         )}
@@ -263,7 +263,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
 
                       <div className="flex items-center gap-2 mt-1 mb-2 text-xs text-stone-500">
                         {product.flowerCount ? (
-                          <span className="font-semibold text-[#163422]">
+                          <span className="font-semibold text-[#8B09CD]">
                             🌹 {product.flowerCount} {lang === "es" ? "Rosas Naturales" : "Fresh Roses"}
                           </span>
                         ) : null}
@@ -288,7 +288,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
                             <span className="text-[9px] font-mono uppercase tracking-wider text-stone-400 block">
                               {lang === "es" ? "PRECIO BOUTIQUE" : "INVESTMENT"}
                             </span>
-                            <span className="text-lg font-serif font-bold text-[#163422]">
+                            <span className="text-lg font-serif font-bold text-[#8B09CD]">
                               ${product.price.toFixed(2)} <span className="text-xs font-sans text-stone-500">USD</span>
                             </span>
                           </>
@@ -311,7 +311,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
                           <div className="text-[8px] font-mono uppercase tracking-wider text-stone-600 leading-tight">
                             <span>{lang === "es" ? "ESCANEAR" : "SCAN"}</span>
                             <br />
-                            <strong className="text-[#163422]">{lang === "es" ? "PEDIR" : "ORDER"}</strong>
+                            <strong className="text-[#8B09CD]">{lang === "es" ? "PEDIR" : "ORDER"}</strong>
                           </div>
                         </div>
                       )}
@@ -393,13 +393,13 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
         {/* ============================================================ */}
         {/* PÁGINA FINAL: CONTRAPORTADA DE SERVICIO SAME-DAY HOUSTON     */}
         {/* ============================================================ */}
-        <section className="bg-[#163422] text-white rounded-3xl p-10 sm:p-16 shadow-xl mb-10 print:rounded-none print:shadow-none print:p-8 min-h-[960px] flex flex-col justify-between avoid-break">
+        <section className="bg-[#8B09CD] text-white rounded-3xl p-10 sm:p-16 shadow-xl mb-10 print:rounded-none print:shadow-none print:p-8 min-h-[960px] flex flex-col justify-between avoid-break">
           {/* Header Superior Contraportada */}
           <div className="border-b border-white/20 pb-8 flex justify-between items-center">
             <span className="text-xs font-mono uppercase tracking-[0.3em] text-[#C5A059]">
-              BONBON FLOWERS CONCIERGE
+              LA MEGA TIENDA DEL COLCHÓN CONCIERGE
             </span>
-            <span className="text-xs text-white/60">Houston, Texas</span>
+            <span className="text-xs text-white/60">Barinas, Venezuela</span>
           </div>
 
           {/* Bloque Central de Guía para Pedidos */}
@@ -410,7 +410,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
 
             <p className="text-sm font-serif italic text-white/80 leading-relaxed">
               {lang === "es"
-                ? "Cada arreglo floral se elabora bajo pedido con rosas ecuatorianas de exportación e inspección rigurosa antes del despacho."
+                ? "Cada colchón se elabora bajo pedido con resortes pocket y espuma HD de exportación e inspección rigurosa antes del despacho."
                 : "Each floral composition is handcrafted to order using hand-selected Ecuadorian roses, inspected for flawless presentation."}
             </p>
 
@@ -456,8 +456,8 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
           {/* Footer de Contraportada */}
           <div className="border-t border-white/20 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/60">
             <div>
-              <strong className="text-white block font-serif text-sm">Bonbon Flowers Atelier</strong>
-              <span>Houston, TX • www.bonbonflowershouston.com</span>
+              <strong className="text-white block font-serif text-sm">La Mega Tienda del Colchón Atelier</strong>
+              <span>Barinas, Venezuela • www.lamegatiendadelcolchon.com</span>
             </div>
             <div className="text-right">
               <span className="block font-bold text-[#C5A059]">{contactPhone}</span>

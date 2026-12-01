@@ -197,11 +197,11 @@ export default function AdminOrdenesPage() {
 
   const createWhatsAppNotifyUrl = (order: any) => {
     const phone = (order.customerPhone || "").replace(/\D/g, "");
-    const siteUrl = typeof window !== "undefined" ? window.location.origin : "https://bonbonflowershouston.com";
+    const siteUrl = typeof window !== "undefined" ? window.location.origin : "https://lamegatiendadelcolchon.com";
     const trackUrl = `${siteUrl}/rastreo`;
     const statusText = order.status || "En Proceso";
 
-    const msg = `¡Hola ${order.customerName}! 🌹 Te notificamos de Bonbon Flowers Houston que tu pedido *${order.orderId}* ha sido actualizado a estado: *${statusText}* ✨\n\nPuedes rastrear el avance en tiempo real aquí: ${trackUrl}`;
+    const msg = `¡Hola ${order.customerName}! 🌹 Te notificamos de La Mega Tienda del Colchón que tu pedido *${order.orderId}* ha sido actualizado a estado: *${statusText}* ✨\n\nPuedes rastrear el avance en tiempo real aquí: ${trackUrl}`;
 
     return phone ? `https://wa.me/${phone}?text=${encodeURIComponent(msg)}` : `https://wa.me/?text=${encodeURIComponent(msg)}`;
   };
@@ -350,7 +350,7 @@ export default function AdminOrdenesPage() {
   if (loading) {
     return (
       <div className="p-12 text-center text-gray-500 font-bold animate-pulse flex flex-col items-center justify-center gap-3">
-        <RefreshCw className="animate-spin text-[#FF97A4]" size={28} />
+        <RefreshCw className="animate-spin text-[#A507FA]" size={28} />
         <span>Cargando Módulo de Despacho & Órdenes...</span>
       </div>
     );
@@ -393,7 +393,7 @@ export default function AdminOrdenesPage() {
       {/* Encabezado Principal */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-white dark:bg-[#12131A] p-6 rounded-3xl border border-gray-100 dark:border-gray-800 shadow-sm no-print">
         <div className="flex items-center gap-3.5">
-          <div className="p-3 bg-pink-50 dark:bg-pink-950/60 text-[#FF97A4] rounded-2xl border border-pink-100 dark:border-pink-900/50">
+          <div className="p-3 bg-pink-50 dark:bg-pink-950/60 text-[#A507FA] rounded-2xl border border-pink-100 dark:border-pink-900/50">
             <Package size={26} />
           </div>
           <div>
@@ -432,7 +432,7 @@ export default function AdminOrdenesPage() {
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Buscar por ID de Pedido (ej. BNBNFH-...), Nombre del Cliente o Teléfono..."
-            className="w-full pl-10 pr-4 py-2.5 border rounded-2xl text-xs font-medium dark:bg-gray-900 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+            className="w-full pl-10 pr-4 py-2.5 border rounded-2xl text-xs font-medium dark:bg-gray-900 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
           />
         </div>
 
@@ -443,7 +443,7 @@ export default function AdminOrdenesPage() {
             <button
               onClick={() => setSelectedFilter("all")}
               className={`px-3 py-1.5 rounded-xl transition-all ${
-                selectedFilter === "all" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                selectedFilter === "all" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
               }`}
             >
               Todos ({orders.length})
@@ -451,7 +451,7 @@ export default function AdminOrdenesPage() {
             <button
               onClick={() => setSelectedFilter("espera")}
               className={`px-3 py-1.5 rounded-xl transition-all ${
-                selectedFilter === "espera" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                selectedFilter === "espera" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
               }`}
             >
               En Preparación
@@ -459,7 +459,7 @@ export default function AdminOrdenesPage() {
             <button
               onClick={() => setSelectedFilter("camino")}
               className={`px-3 py-1.5 rounded-xl transition-all ${
-                selectedFilter === "camino" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                selectedFilter === "camino" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
               }`}
             >
               En Camino / Listo
@@ -467,7 +467,7 @@ export default function AdminOrdenesPage() {
             <button
               onClick={() => setSelectedFilter("entregado")}
               className={`px-3 py-1.5 rounded-xl transition-all ${
-                selectedFilter === "entregado" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                selectedFilter === "entregado" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
               }`}
             >
               Entregados
@@ -477,7 +477,7 @@ export default function AdminOrdenesPage() {
           {/* Filtros de Fecha & Rango */}
           <div className="flex items-center gap-2 flex-wrap">
             <div className="flex items-center gap-1.5 bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 px-3 py-1.5 rounded-2xl font-semibold text-gray-700 dark:text-gray-300">
-              <Calendar size={14} className="text-[#FF97A4]" />
+              <Calendar size={14} className="text-[#A507FA]" />
               <select
                 value={dateFilter}
                 onChange={(e: any) => setDateFilter(e.target.value)}
@@ -501,7 +501,7 @@ export default function AdminOrdenesPage() {
 
             {/* Ordenamiento por Fecha / Precio */}
             <div className="flex items-center gap-1.5 bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 px-3 py-1.5 rounded-2xl font-semibold text-gray-700 dark:text-gray-300">
-              <ArrowUpDown size={14} className="text-[#FF97A4]" />
+              <ArrowUpDown size={14} className="text-[#A507FA]" />
               <select
                 value={sortBy}
                 onChange={(e: any) => setSortBy(e.target.value)}
@@ -543,7 +543,7 @@ export default function AdminOrdenesPage() {
 
                     <div className="flex items-center gap-3 text-xs pt-1">
                       <span className="font-bold text-gray-700 dark:text-gray-300 flex items-center gap-1">
-                        <User size={13} className="text-[#FF97A4]" />
+                        <User size={13} className="text-[#A507FA]" />
                         {order.customerName}
                       </span>
                       <span className="text-gray-400 font-mono">{order.customerPhone}</span>
@@ -560,7 +560,7 @@ export default function AdminOrdenesPage() {
                       value={order.status || (isPickup ? "En diseño" : "Confirmado")}
                       onChange={(e) => handleStatusChange(order.orderId, e.target.value)}
                       disabled={updatingId === order.orderId}
-                      className="bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl px-3 py-1.5 text-xs font-bold text-[#1A1C1C] dark:text-white focus:ring-2 focus:ring-[#FF97A4] focus:outline-none"
+                      className="bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl px-3 py-1.5 text-xs font-bold text-[#1A1C1C] dark:text-white focus:ring-2 focus:ring-[#A507FA] focus:outline-none"
                     >
                       <option value="Confirmado">🕒 Confirmado</option>
                       <option value="En diseño">🌸 En diseño floral</option>
@@ -611,7 +611,7 @@ export default function AdminOrdenesPage() {
                       type="button"
                       onClick={() => handleDirectPrint80mm(order)}
                       disabled={printingOrderId === order.orderId}
-                      className="bg-[#163422] hover:bg-black text-white px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all border border-emerald-700/50 hover:scale-102 cursor-pointer"
+                      className="bg-[#8B09CD] hover:bg-black text-white px-3.5 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all border border-emerald-700/50 hover:scale-102 cursor-pointer"
                       title="Imprimir Comanda 70mm directamente (JavaScript nativo)"
                     >
                       <Receipt size={13} className="text-[#5EEAD4]" />
@@ -644,7 +644,7 @@ export default function AdminOrdenesPage() {
                   </div>
                 </div>
 
-                {/* Fila 2: Dirección, Dedicatoria y Arreglos Florales */}
+                {/* Fila 2: Dirección, Dedicatoria y Colchones y Descanso */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                   {/* Dirección / GPS / Tarjeta de Dedicatoria */}
                   <div className="p-3.5 bg-gray-50 dark:bg-gray-900/60 rounded-2xl space-y-2 border border-gray-100 dark:border-gray-800">
@@ -652,7 +652,7 @@ export default function AdminOrdenesPage() {
                       {isPickup ? "Método: Retiro en Boutique" : "Dirección de Entrega:"}
                     </span>
                     <p className="font-bold text-gray-800 dark:text-gray-200 flex items-start gap-1">
-                      {isPickup ? <Store size={14} className="text-purple-500 flex-shrink-0 mt-0.5" /> : <MapPin size={14} className="text-[#FF97A4] flex-shrink-0 mt-0.5" />}
+                      {isPickup ? <Store size={14} className="text-purple-500 flex-shrink-0 mt-0.5" /> : <MapPin size={14} className="text-[#A507FA] flex-shrink-0 mt-0.5" />}
                       <span>{order.address}</span>
                     </p>
 
@@ -670,8 +670,8 @@ export default function AdminOrdenesPage() {
 
                     {order.cardMessage && (
                       <div className="bg-pink-50 dark:bg-pink-950/40 p-2.5 rounded-xl border border-pink-200 dark:border-pink-900/50 text-[11px] space-y-0.5 mt-2">
-                        <span className="font-extrabold text-[#FF97A4] flex items-center gap-1">
-                          <Heart size={12} className="fill-[#FF97A4]" /> Tarjeta de Dedicatoria Impresa:
+                        <span className="font-extrabold text-[#A507FA] flex items-center gap-1">
+                          <Heart size={12} className="fill-[#A507FA]" /> Tarjeta de Dedicatoria Impresa:
                         </span>
                         <p className="font-semibold text-gray-800 dark:text-gray-200 italic">
                           "{order.cardMessage}"
@@ -683,7 +683,7 @@ export default function AdminOrdenesPage() {
                   {/* Arreglos de la Orden con Adicionales y Tax Resaltado */}
                   <div className="p-3.5 bg-gray-50 dark:bg-gray-900/60 rounded-2xl space-y-2 border border-gray-100 dark:border-gray-800">
                     <div className="flex justify-between items-center text-[10px] font-bold uppercase text-gray-400 tracking-wider">
-                      <span>Arreglos Florales ({order.items?.length || 0})</span>
+                      <span>Colchones y Descanso ({order.items?.length || 0})</span>
                       <div className="text-right">
                         <span className="text-emerald-600 dark:text-emerald-400 font-extrabold text-xs block">${(order.total || 0).toFixed(2)} USD</span>
                         {order.taxAmount ? (
@@ -706,13 +706,13 @@ export default function AdminOrdenesPage() {
                             <div className="pl-3 space-y-1 mt-1">
                               {item.addons.map((add: any, idx: number) => (
                                 <div key={idx} className="bg-pink-50 dark:bg-pink-950/40 p-2 rounded-xl border border-pink-200 dark:border-pink-900/50 text-[11px]">
-                                  <span className="font-extrabold text-[#FF97A4] block">
+                                  <span className="font-extrabold text-[#A507FA] block">
                                     ✨ {add.name || add.value} {add.price ? `(+$${add.price.toFixed(2)})` : ''}
                                   </span>
                                   {add.customText && (
                                     <div className="mt-1 bg-white dark:bg-gray-900 p-2 rounded-lg border border-pink-200 dark:border-pink-900/50 text-gray-800 dark:text-gray-200 font-semibold flex items-start gap-1">
-                                      <MessageSquare size={12} className="text-[#FF97A4] flex-shrink-0 mt-0.5" />
-                                      <span>Texto / Impresión: <strong className="text-[#FF97A4]">"{add.customText}"</strong></span>
+                                      <MessageSquare size={12} className="text-[#A507FA] flex-shrink-0 mt-0.5" />
+                                      <span>Texto / Impresión: <strong className="text-[#A507FA]">"{add.customText}"</strong></span>
                                     </div>
                                   )}
                                 </div>
@@ -749,7 +749,7 @@ export default function AdminOrdenesPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-lg text-gray-900 dark:text-white">
-                    Modificar Venta <span className="font-mono text-[#FF97A4]">#{editingOrder.orderId}</span>
+                    Modificar Venta <span className="font-mono text-[#A507FA]">#{editingOrder.orderId}</span>
                   </h3>
                   <p className="text-xs text-gray-400">Las modificaciones requieren código de seguridad 2FA al guardar.</p>
                 </div>
@@ -995,7 +995,7 @@ export default function AdminOrdenesPage() {
                     {invoiceFormat === "ticket80" ? "Comanda de Taller (70mm)" : "Imprimir Factura / Invoice"}
                   </h3>
                   <p className="text-xs text-gray-400">
-                    {invoiceFormat === "ticket80" ? "Comanda de Producción & Floristería (70mm)" : "Formato estándar para cliente o archivo"}
+                    {invoiceFormat === "ticket80" ? "Comanda de Producción & Tienda de Colchones (70mm)" : "Formato estándar para cliente o archivo"}
                   </p>
                 </div>
               </div>
@@ -1006,7 +1006,7 @@ export default function AdminOrdenesPage() {
                   <button
                     onClick={() => setInvoiceFormat("a4")}
                     className={`px-2.5 py-1 rounded-lg transition-all flex items-center gap-1 ${
-                      invoiceFormat === "a4" ? "bg-white dark:bg-gray-900 text-[#163422] dark:text-emerald-400 shadow-sm" : "text-gray-500"
+                      invoiceFormat === "a4" ? "bg-white dark:bg-gray-900 text-[#8B09CD] dark:text-emerald-400 shadow-sm" : "text-gray-500"
                     }`}
                   >
                     <FileText size={12} />
@@ -1028,7 +1028,7 @@ export default function AdminOrdenesPage() {
                   <button
                     onClick={() => setInvoiceLang("es")}
                     className={`px-2.5 py-1 rounded-lg transition-all ${
-                      invoiceLang === "es" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                      invoiceLang === "es" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
                     }`}
                   >
                     ES
@@ -1036,7 +1036,7 @@ export default function AdminOrdenesPage() {
                   <button
                     onClick={() => setInvoiceLang("en")}
                     className={`px-2.5 py-1 rounded-lg transition-all ${
-                      invoiceLang === "en" ? "bg-white dark:bg-gray-900 text-[#FF97A4] shadow-sm" : "text-gray-500"
+                      invoiceLang === "en" ? "bg-white dark:bg-gray-900 text-[#A507FA] shadow-sm" : "text-gray-500"
                     }`}
                   >
                     EN
@@ -1066,10 +1066,10 @@ export default function AdminOrdenesPage() {
                 {/* Encabezado Oficial Boutique */}
                 <div className="flex justify-between items-start border-b-2 border-pink-200 pb-5">
                   <div>
-                    <h1 className="text-2xl font-serif font-extrabold text-[#1A1C1C] tracking-tight">Bonbon Flowers Houston</h1>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#FF97A4]">High Floral Design Boutique</p>
-                    <p className="text-gray-500 text-[11px] mt-1">Houston, Texas & Metropolitan Areas</p>
-                    <p className="text-gray-500 text-[11px]">Tel / WhatsApp: +1 (346) 739-2730</p>
+                    <h1 className="text-2xl font-serif font-extrabold text-[#1A1C1C] tracking-tight">La Mega Tienda del Colchón</h1>
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#A507FA]">High Floral Design Boutique</p>
+                    <p className="text-gray-500 text-[11px] mt-1">Barinas, Venezuela & Metropolitan Areas</p>
+                    <p className="text-gray-500 text-[11px]">Tel / WhatsApp: 0414-1584360</p>
                   </div>
 
                   <div className="text-right space-y-1">
@@ -1191,10 +1191,10 @@ export default function AdminOrdenesPage() {
                 <div className="border-t pt-4 text-center text-[10px] text-gray-400 space-y-1">
                   <p className="font-bold text-gray-600">
                     {invoiceLang === "es"
-                      ? "¡Gracias por elegir a Bonbon Flowers Houston para regalar sonrisas!"
-                      : "Thank you for choosing Bonbon Flowers Houston for your special moments!"}
+                      ? "¡Gracias por elegir a La Mega Tienda del Colchón para regalar sonrisas!"
+                      : "Thank you for choosing La Mega Tienda del Colchón for your special moments!"}
                   </p>
-                  <p>Bonbon Flowers Houston • Houston, Texas • bonbonflowershouston.com</p>
+                  <p>La Mega Tienda del Colchón • Barinas, Venezuela • lamegatiendadelcolchon.com</p>
                 </div>
               </div>
             ) : (
@@ -1205,11 +1205,11 @@ export default function AdminOrdenesPage() {
               >
                 {/* Encabezado Star Micronics 80mm */}
                 <div className="text-center pb-2 border-b border-dashed border-gray-400 space-y-0.5">
-                  <p className="font-extrabold text-sm uppercase tracking-wide">Bonbon Flowers</p>
+                  <p className="font-extrabold text-sm uppercase tracking-wide">La Mega Tienda del Colchón</p>
                   <p className="font-black text-[10px] uppercase tracking-wider bg-black text-white px-1 py-0.5">*** COMANDA DE TALLER & PRODUCCIÓN (70mm) ***</p>
                   <p className="text-[10px] text-gray-700">High Floral Design Boutique</p>
-                  <p className="text-[10px] text-gray-700">Houston, Texas & Metro Areas</p>
-                  <p className="text-[10px] font-bold text-gray-900">Tel/WhatsApp: +1 (346) 739-2730</p>
+                  <p className="text-[10px] text-gray-700">Barinas, Venezuela & Metro Areas</p>
+                  <p className="text-[10px] font-bold text-gray-900">Tel/WhatsApp: 0414-1584360</p>
                 </div>
 
                 {/* Datos de Orden */}
@@ -1310,7 +1310,7 @@ export default function AdminOrdenesPage() {
                   <p className="font-bold text-black uppercase">
                     {invoiceLang === "es" ? "¡Gracias por su compra!" : "Thank you for your business!"}
                   </p>
-                  <p>www.bonbonflowershouston.com</p>
+                  <p>www.lamegatiendadelcolchon.com</p>
                   <p className="text-[9px] text-gray-400">Star Micronics TSP100III - 80mm</p>
                 </div>
               </div>
@@ -1400,7 +1400,7 @@ export default function AdminOrdenesPage() {
                   type="button"
                   onClick={() => handleSendTcpTest()}
                   disabled={isSendingTcp}
-                  className="px-4 py-2 bg-[#163422] hover:bg-[#1E432D] text-white text-xs font-bold rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all disabled:opacity-50"
+                  className="px-4 py-2 bg-[#8B09CD] hover:bg-[#1E432D] text-white text-xs font-bold rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all disabled:opacity-50"
                 >
                   <Receipt size={14} />
                   <span>{isSendingTcp ? "Enviando..." : "Enviar a Impresora TCP"}</span>
@@ -1478,7 +1478,7 @@ export default function AdminOrdenesPage() {
 
                 {/* Paso 4 */}
                 <div className="p-4 rounded-2xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/50 flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-[#163422] text-white font-black flex items-center justify-center flex-shrink-0 text-xs shadow-xs">
+                  <span className="w-6 h-6 rounded-full bg-[#8B09CD] text-white font-black flex items-center justify-center flex-shrink-0 text-xs shadow-xs">
                     4
                   </span>
                   <div className="flex-1">

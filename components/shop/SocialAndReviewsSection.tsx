@@ -52,9 +52,9 @@ export function SocialAndReviewsSection({
   countText,
   trustpilotWidgetHtml,
   enableSocialFeed = true,
-  socialTitle = "Instagram @bonbonflowers__ 📸",
+  socialTitle = "Instagram @lamegatiendadelcolchon 📸",
   embedHtml,
-  instagramUrl = "https://www.instagram.com/bonbonflowers__?stkn=MXBnc3hsbHVlM3psMQ==",
+  instagramUrl = "https://www.instagram.com/lamegatiendadelcolchon?stkn=MXBnc3hsbHVlM3psMQ==",
 }: SocialAndReviewsSectionProps) {
   const t = useTranslations("Reviews");
   const pathname = usePathname();
@@ -148,13 +148,13 @@ export function SocialAndReviewsSection({
     },
   ];
 
-  // Publicaciones reales y curadas de Instagram para la tienda oficial @bonbonflowers__
+  // Publicaciones reales y curadas de Instagram para la tienda oficial @lamegatiendadelcolchon
   const instagramPosts = [
     {
       id: "post-buchon-100",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_280_2OeW7r1QZa.png",
       title: "Ramo Buchón 100 Rosas Rojas",
-      caption: "Un clásico eterno que roba el aliento ❤️ Ramo Buchón de 100 rosas de exportación con corona de pedrería y mariposas doradas 3D. Entrega el mismo día en Houston, TX 🌹✨ #bonbonflowers #houstonflorist #ramobuchon #floreshouston",
+      caption: "Un clásico eterno que roba el aliento ❤️ Ramo Buchón de 100 rosas de exportación con corona de pedrería y mariposas doradas 3D. Entrega el mismo día en Barinas, Venezuela 🌹✨ #bonbonflowers #houstonflorist #ramobuchon #floreshouston",
       likes: 487,
       comments: 34,
       date: "Hace 2 días",
@@ -313,9 +313,9 @@ export function SocialAndReviewsSection({
                     <div>
                       <h4 className="text-sm font-extrabold text-[#1A1C1C] dark:text-white flex items-center gap-1">
                         Instagram Live Feed
-                        <Sparkles size={12} className="text-[#163422] dark:text-[#C5A059]" />
+                        <Sparkles size={12} className="text-[#8B09CD] dark:text-[#C5A059]" />
                       </h4>
-                      <p className="text-[11px] text-gray-600 dark:text-gray-300 font-semibold">@bonbonflowers__</p>
+                      <p className="text-[11px] text-gray-600 dark:text-gray-300 font-semibold">@lamegatiendadelcolchon</p>
                     </div>
                   </div>
 
@@ -323,7 +323,7 @@ export function SocialAndReviewsSection({
                     href={instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 border border-stone-300 dark:border-stone-700 hover:bg-[#163422] hover:text-white px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
+                    className="bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 border border-stone-300 dark:border-stone-700 hover:bg-[#8B09CD] hover:text-white px-3.5 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
                   >
                     <span>{isSpanish ? "Seguir" : "Follow"}</span>
                     <ExternalLink size={12} />
@@ -373,7 +373,7 @@ export function SocialAndReviewsSection({
                             key={idx}
                             onClick={() => setCurrentSlide(idx)}
                             className={`h-2 rounded-full transition-all ${
-                              currentSlide === idx ? "w-6 bg-[#FF97A4]" : "w-2 bg-gray-200 dark:bg-gray-800"
+                              currentSlide === idx ? "w-6 bg-[#A507FA]" : "w-2 bg-gray-200 dark:bg-gray-800"
                             }`}
                           />
                         ))}
@@ -391,7 +391,7 @@ export function SocialAndReviewsSection({
                         target="_blank"
                         rel="noopener noreferrer"
                         className="block relative aspect-[4/3] sm:aspect-video w-full overflow-hidden bg-gray-100 dark:bg-gray-800 cursor-pointer"
-                        title="Ver esta publicación real en Instagram @bonbonflowers__"
+                        title="Ver esta publicación real en Instagram @lamegatiendadelcolchon"
                       >
                         <img
                           src={instagramPosts[currentSlide].image}
@@ -403,7 +403,7 @@ export function SocialAndReviewsSection({
                         {/* Badge de cuenta oficial en la esquina superior izquierda */}
                         <div className="absolute top-3.5 left-3.5 flex items-center gap-1.5 bg-black/60 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full border border-white/20 shadow-sm">
                           <Instagram size={11} className="text-pink-400" />
-                          <span>@bonbonflowers__</span>
+                          <span>@lamegatiendadelcolchon</span>
                           <span className="text-emerald-400 text-[10px]">• Real Post</span>
                         </div>
 
@@ -476,7 +476,7 @@ export function SocialAndReviewsSection({
                           onClick={() => setCurrentSlide(idx)}
                           aria-label={`Ir al post ${idx + 1}`}
                           className={`h-2 rounded-full transition-all ${
-                            currentSlide === idx ? "w-6 bg-[#FF97A4]" : "w-2 bg-gray-200 dark:bg-gray-800"
+                            currentSlide === idx ? "w-6 bg-[#A507FA]" : "w-2 bg-gray-200 dark:bg-gray-800"
                           }`}
                         />
                       ))}

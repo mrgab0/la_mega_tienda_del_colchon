@@ -330,7 +330,7 @@ export default function AdminBlogPage() {
             Blogger & Redacción de Artículos
           </h1>
           <p className="text-sm text-gray-600 dark:text-gray-400 max-w-2xl mt-1 font-medium">
-            Crea y administra publicaciones para la sección <span className="font-bold text-[#8B0024] dark:text-pink-300">/nosotros</span>. Estos artículos impulsan el posicionamiento de Bonbon Flowers Houston en Google.
+            Crea y administra publicaciones para la sección <span className="font-bold text-[#8B0024] dark:text-pink-300">/nosotros</span>. Estos artículos impulsan el posicionamiento de La Mega Tienda del Colchón en Google.
           </p>
         </div>
 
@@ -387,7 +387,7 @@ export default function AdminBlogPage() {
         <div className="bg-white dark:bg-[#181922] p-6 sm:p-8 rounded-3xl border border-pink-200 dark:border-gray-800 shadow-lg space-y-6 animate-in fade-in slide-in-from-top-2 duration-300">
           <div className="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 pb-4">
             <h2 className="text-xl font-serif font-black text-gray-900 dark:!text-white flex items-center gap-2">
-              <Edit3 size={20} className="text-[#FF97A4]" />
+              <Edit3 size={20} className="text-[#A507FA]" />
               <span>{editingId ? "Editar Artículo" : "Redactar Nuevo Artículo"}</span>
             </h2>
             <button
@@ -419,8 +419,8 @@ export default function AdminBlogPage() {
                       .replace(/^-+|-+$/g, "");
                     setFormData({ ...formData, title, slug: editingId ? formData.slug : slug });
                   }}
-                  placeholder="Ej: Los Mejores Arreglos Florales para Aniversario en Houston"
-                  className="w-full p-3.5 border rounded-2xl text-sm font-bold text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  placeholder="Ej: Los Mejores Colchones y Descanso para Aniversario en Houston"
+                  className="w-full p-3.5 border rounded-2xl text-sm font-bold text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
               </div>
@@ -435,7 +435,7 @@ export default function AdminBlogPage() {
                   value={formData.slug}
                   onChange={(e) => setFormData({ ...formData, slug: e.target.value })}
                   placeholder="ej: mejores-arreglos-aniversario-houston"
-                  className="w-full p-3.5 border rounded-2xl text-sm font-mono text-gray-800 dark:text-gray-200 bg-gray-50 dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full p-3.5 border rounded-2xl text-sm font-mono text-gray-800 dark:text-gray-200 bg-gray-50 dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
               </div>
@@ -450,7 +450,7 @@ export default function AdminBlogPage() {
                   value={formData.mainImage}
                   onChange={(e) => setFormData({ ...formData, mainImage: e.target.value })}
                   placeholder="https://images.unsplash.com/..."
-                  className="w-full p-3.5 border rounded-2xl text-sm text-gray-800 dark:text-gray-200 bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full p-3.5 border rounded-2xl text-sm text-gray-800 dark:text-gray-200 bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
               </div>
 
@@ -462,7 +462,7 @@ export default function AdminBlogPage() {
                 <select
                   value={formData.language}
                   onChange={(e: any) => setFormData({ ...formData, language: e.target.value })}
-                  className="w-full p-3.5 border rounded-2xl text-xs font-bold text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full p-3.5 border rounded-2xl text-xs font-bold text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 >
                   <option value="es">Español 🇲🇽 (Se publicará en /nosotros)</option>
                   <option value="en">Inglés 🇺🇸 (Se publicará en /en/nosotros)</option>
@@ -481,7 +481,7 @@ export default function AdminBlogPage() {
                 rows={2}
                 maxLength={200}
                 placeholder="Breve resumen persuasivo que aparecerá en Google y en la tarjeta del blog..."
-                className="w-full p-3.5 border rounded-2xl text-sm text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                className="w-full p-3.5 border rounded-2xl text-sm text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
               />
               <span className="text-[11px] text-gray-500 font-medium">
                 {formData.excerpt.length}/160 caracteres recomendados
@@ -503,7 +503,7 @@ export default function AdminBlogPage() {
                 onChange={(e) => setFormData({ ...formData, content: e.target.value })}
                 rows={12}
                 placeholder="Escribe el artículo aquí..."
-                className="w-full p-4 border rounded-2xl text-sm font-mono text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                className="w-full p-4 border rounded-2xl text-sm font-mono text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 required
               />
             </div>
@@ -515,7 +515,7 @@ export default function AdminBlogPage() {
                   type="checkbox"
                   checked={formData.published}
                   onChange={(e) => setFormData({ ...formData, published: e.target.checked })}
-                  className="w-5 h-5 text-[#FF97A4] rounded border-gray-300 focus:ring-[#FF97A4]"
+                  className="w-5 h-5 text-[#A507FA] rounded border-gray-300 focus:ring-[#A507FA]"
                 />
                 <span className="text-xs font-black uppercase tracking-wider text-gray-800 dark:text-gray-200">
                   Publicar de inmediato en la tienda online
@@ -552,7 +552,7 @@ export default function AdminBlogPage() {
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Buscar por título, contenido o slug..."
-            className="w-full pl-10 pr-4 py-2 border rounded-xl text-xs font-semibold text-gray-900 dark:text-white bg-gray-50 dark:bg-gray-900 border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+            className="w-full pl-10 pr-4 py-2 border rounded-xl text-xs font-semibold text-gray-900 dark:text-white bg-gray-50 dark:bg-gray-900 border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
           />
         </div>
 
@@ -563,7 +563,7 @@ export default function AdminBlogPage() {
             onClick={() => setLanguageFilter("all")}
             className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all border ${
               languageFilter === "all"
-                ? "bg-[#163422] text-white border-[#163422] shadow-xs"
+                ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-xs"
                 : "bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:bg-gray-200"
             }`}
           >
@@ -574,7 +574,7 @@ export default function AdminBlogPage() {
             onClick={() => setLanguageFilter("es")}
             className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all border ${
               languageFilter === "es"
-                ? "bg-[#163422] text-white border-[#163422] shadow-xs"
+                ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-xs"
                 : "bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:bg-gray-200"
             }`}
           >
@@ -585,7 +585,7 @@ export default function AdminBlogPage() {
             onClick={() => setLanguageFilter("en")}
             className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all border ${
               languageFilter === "en"
-                ? "bg-[#163422] text-white border-[#163422] shadow-xs"
+                ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-xs"
                 : "bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:bg-gray-200"
             }`}
           >
@@ -597,7 +597,7 @@ export default function AdminBlogPage() {
       {/* LISTADO DE ARTÍCULOS */}
       {loading ? (
         <div className="text-center py-16 text-gray-500">
-          <RefreshCw className="animate-spin mx-auto mb-2 text-[#FF97A4]" size={28} />
+          <RefreshCw className="animate-spin mx-auto mb-2 text-[#A507FA]" size={28} />
           <p className="text-sm font-bold">Cargando publicaciones del blog...</p>
         </div>
       ) : filteredPosts.length === 0 ? (

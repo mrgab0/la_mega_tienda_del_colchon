@@ -11,8 +11,8 @@ export function WebsiteLaunchCelebration() {
     return null;
   }
 
-  // Idioma: Español en rutas /es, Inglés por defecto en /en y la raíz /
-  const isSpanish = pathname?.startsWith("/es");
+  // Idioma: Español por defecto en '/' y '/es', Inglés en '/en'
+  const isSpanish = !pathname?.startsWith("/en");
 
   return (
     <>
@@ -34,21 +34,21 @@ export function WebsiteLaunchCelebration() {
         }
       `}</style>
 
-      {/* LACITO EN EL BORDE SUPERIOR DERECHO (CORNER RIBBON) */}
+      {/* CINTA MORADA EN EL BORDE SUPERIOR DERECHO (CORNER RIBBON) */}
       <div 
         aria-hidden="true"
         className="fixed top-0 right-0 w-36 h-36 sm:w-44 sm:h-44 overflow-hidden z-50 pointer-events-none select-none print:hidden"
       >
         <div 
-          className="absolute top-7 -right-11 sm:top-8 sm:-right-10 w-48 sm:w-56 transform rotate-45 text-center py-1 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 border-y border-[#C5A059]/60"
+          className="absolute top-7 -right-11 sm:top-8 sm:-right-10 w-48 sm:w-56 transform rotate-45 text-center py-1 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 border-y border-white/40"
           style={{
-            background: "linear-gradient(135deg, #FF97A4 0%, #D85C6E 100%)",
-            boxShadow: "0 4px 15px rgba(216, 92, 110, 0.4)",
+            background: "linear-gradient(135deg, #8B09CD 0%, #A507FA 100%)",
+            boxShadow: "0 4px 15px rgba(139, 9, 205, 0.45)",
           }}
         >
-          <span className="bow-wiggle-anim text-xs sm:text-sm leading-none">🎀</span>
+          <span className="bow-wiggle-anim text-xs sm:text-sm leading-none">🛏️</span>
           <span className="text-[8.5px] sm:text-[9.5px] font-black uppercase tracking-wide text-white drop-shadow-xs whitespace-nowrap">
-            {isSpanish ? "¡SEMANA DE ESTRENO!" : "GRAND OPENING WEEK"}
+            {isSpanish ? "¡MEGA OFERTAS!" : "GRAND OPENING"}
           </span>
         </div>
       </div>

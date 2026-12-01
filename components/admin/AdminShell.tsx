@@ -171,10 +171,10 @@ export function AdminShell({ children, logoutAction }: AdminShellProps) {
               if (isOverlayMode) setIsOverlayOpen(false);
             }}
           >
-            <div className="w-10 h-10 rounded-full border-2 border-[#FF97A4] overflow-hidden bg-white dark:bg-pink-950/40 flex items-center justify-center flex-shrink-0 shadow-sm group-hover:scale-105 transition-transform p-0.5">
+            <div className="w-10 h-10 rounded-full border-2 border-[#A507FA] overflow-hidden bg-white dark:bg-pink-950/40 flex items-center justify-center flex-shrink-0 shadow-sm group-hover:scale-105 transition-transform p-0.5">
               <img
                 src="/logo.png"
-                alt="Bonbon Flowers Logo"
+                alt="La Mega Tienda del Colchón Logo"
                 className="w-full h-full object-contain rounded-full"
               />
             </div>
@@ -182,7 +182,7 @@ export function AdminShell({ children, logoutAction }: AdminShellProps) {
             {(!isCollapsed || isOverlayMode || isMobileOpen) && (
               <div className="truncate">
                 <span className="font-serif font-black text-sm text-gray-900 dark:text-white block leading-tight truncate group-hover:text-[#B0004A] transition-colors">
-                  Bonbon Flowers
+                  La Mega Tienda del Colchón
                 </span>
                 <span className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest block truncate">
                   Admin Console

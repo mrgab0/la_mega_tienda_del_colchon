@@ -11,7 +11,7 @@ import { getCorporateEmailConfig } from "@/lib/email";
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "Centro de Correos & Webmail | Bonbon Flowers Admin",
+  title: "Centro de Correos & Webmail | La Mega Tienda del Colchón Admin",
   description: "Webmail corporativo estilo Gmail, recuperación de carritos abandonados, captador flotante y marketing masivo con Resend.",
 };
 

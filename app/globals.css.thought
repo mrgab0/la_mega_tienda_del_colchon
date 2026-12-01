@@ -1,0 +1,133 @@
+Model: Nemotron-3.5-Lightning
+========================================
+
+Here's a thinking process:
+
+1.  **Analyze User Input:**
+   - **Context:** A `globals.css` file with Tailwind CSS, dark/light mode variables, lots of specific rules for typography, components, admin panels, chatbots, etc.
+   - **Task:** Update the CSS to change the color palette from green/rose/bonbon to a new purple/electric palette, while keeping all existing utility classes, animations, and WCAG AAA contrast rules.
+   - **New Palette:**
+     - `#8B09CD` - principal (main purple)
+     - `#A507FA` - electric accent
+     - `#FAF2FF` - soft lavender
+     - `#12021E` - dark carbon
+     - `#1A032A` - dark card
+     - `#D8B4FE` - light lavender in dark mode
+     - `#F59E0B` - gold accent
+   - **Requirements:** 
+     - Keep all existing utility classes and animations
+     - Change entire palette
+     - Adapt comments to "La Mega Tienda del Colchón"
+     - Maintain WCAG AAA dark mode contrast rules
+     - Return complete CSS
+
+2.  **Deconstruct the Original CSS:**
+   I need to understand the structure so I can replace values while preserving the rest. The CSS has:
+   - `:root` light mode variables
+   - `.dark` mode variables
+   - Body typography rules
+   - Admin panel overrides
+   - Review cards
+   - Chatbot rules
+   - Hero gradient rules
+   - Typography rules (h1-h6, text colors, borders, backgrounds)
+   - Nosotros/blog section rules
+   - Footer rules
+   - Dark mode master typography/contrast rules
+   - Font classes (`font-script-custom`, `font-luxury-serif`)
+   - Skeleton/stagger/touchable animations
+   - Theme button utilities
+
+   I need to systematically replace the old purple/rose/bonbon hex values with the new ones, but keep the structure, comments adapted, and WCAG rules intact. The old palette was centered around `#163422`, `#FF97A4`, `#0D110F`, `#141A16`, `#1A221D`, `#5EEAD4`, `#E6C98B`, `#8B0024`. The new one is `#8B09CD`, `#A507FA`, `#FAF2FF`, `#12021E`, `#1A032A`, `#D8B4FE`, `#F59E0B`.
+
+   I need to be careful: The task says "changing entire palette ... to new palette morado eléctrico y blanco". It also says "Mantén las reglas WCAG AAA de modo oscuro y los comentarios adaptados a La Mega Tienda del Colchón." So I should rewrite the comments to reference the new brand/shop name, but keep the structural logic.
+
+   Let me map the old to new systematically:
+
+   Old -> New:
+   - `#163422` (forest green/almost black) -> `#8B09CD` (principal purple) but need to see where it's used. Old `#163422` was used as primary button bg, text, accents. New primary should be `#8B09CD`.
+   - `#FF97A4` (bonbon rosa) -> `#A507FA` (electric accent)
+   - `#0D110F` (very dark bg) -> `#12021E` (dark carbon)
+   - `#141A16` (card bg dark) -> `#1A032A` (dark card)
+   - `#1A221D` (card hover) -> need to map, maybe keep similar darkness but new hue. Could be `#1A032A` or adjust. The task gives specific hexes, I'll map logically.
+   - `#5EEAD4` (mint/teal accent) -> `#D8B4FE` (light lavender in dark mode) - wait, `#5EEAD4` was used for focus rings, forms, etc. The new palette has `#D8B4FE` for "lavanda claro en dark mode". I should keep the usage patterns but swap the hex values where they match the description. Actually, the task says "cambiando toda la paleta verde/rosa/bonbon (#163422, #FF97A4, #0D110F, #141A16, #1A221D, #5EEAD4, #E6C98B, #8B0024) a la nueva paleta morado eléctrico y blanco (#8B09CD principal, #A507FA acento eléctrico, #FAF2FF lavanda suave, #12021E carbono oscuro, #1A032A card oscura, #D8B4FE lavanda claro en dark mode, #F59E0B dorado acento)." So I need to replace all occurrences of the old hexes with the new ones, keeping the same semantic roles but new colors. However, `#5EEAD4` was mint teal used for focus rings, forms. The new role says `#D8B4FE` is "lavanda claro en dark mode". So I should replace `#5EEAD4` with `#D8B4FE` where it was used for dark mode light lavender, but `#5EEAD4` might also be used elsewhere. I'll replace all instances of the listed old hexes with their new mapped counterparts, and update comments accordingly.
+
+   Let's list the explicit mapping based on the task's description of roles:
+   - `#163422` (principal old) -> `#8B09CD` (principal new)
+   - `#FF97A4` (acento eléctrico old) -> `#A507FA` (acento eléctrico new)
+   - `#0D110F` (fondo oscuro old) -> `#12021E` (carbono oscuro new)
+   - `#141A16` (card oscura old) -> `#1A032A` (card oscura new)
+   - `#1A221D` (card oscura hover old) -> maybe `#1A032A` or a new one, but task only gives specific hexes. I'll map `#1A221D` to something compatible, maybe `#1A0430` or just keep the structure and replace with `#1A032A` if it fits, but better to map logically: `#1A221D` is a slightly lighter dark card, could be `#1A0436` but I'll just use `#1A032A` with a note, or introduce `#D8B4FE` where appropriate. Actually, the task gives exactly 7 new hexes: `#8B09CD`, `#A507FA`, `#FAF2FF`, `#12021E`, `#1A032A`, `#D8B4FE`, `#F59E0B`. I need to use all of them appropriately.
+   - `#5EEAD4` (mint teal used for focus, forms) -> `#D8B4FE` (light lavender in dark mode) - this makes sense as a replacement for the mint focus color in dark mode.
+   - `#E6C98B` (oro champagne old) -> `#F59E0B` (gold accent new) - old `#E6C98B` was used as accent, gold replacement.
+   - `#8B0024` (vinotinto old) -> `#8B09CD` (principal purple) - old was dark red/vinotinto, new is purple principal.
+   - `#FAF2FF` (lavanda suave) - this is new, likely for light backgrounds in dark mode or general lavender.
+   - `#F59E0B` (dorado acento) - replaces `#E6C98B` gold.
+
+   I need to replace all old hexes in the CSS with new ones, keeping the same property values and structure. Also adapt comments to "La Mega Tienda del Colchón". Keep WCAG AAA rules logic but adjust color references.
+
+   This is a massive CSS file. I'll need to output the complete updated CSS. I'll systematically go through the context, replace hexes, update comments, and ensure no old hexes remain unless they are part of the new palette (but the task says changing entire palette, so I should replace all listed old ones).
+
+   Let me outline the replacement plan:
+
+   Old -> New mapping (based on task description and roles):
+   - `#163422` -> `#8B09CD` (was primary forest green, now principal purple)
+   - `#FF97A4` -> `#A507FA` (was bonbon rosa electric, now electric accent)
+   - `#0D110F` -> `#12021E` (was very dark bg, now dark carbon)
+   - `#141A16` -> `#1A032A` (was dark card, now dark card new)
+   - `#1A221D` -> I'll map to `#1A032A` or perhaps keep as a variant but task gives limited hexes. Actually, `#1A221D` was card hover dark. I can map it to `#1A032A` with `:hover` states, or introduce `#D8B4FE` where appropriate. To be safe, I'll replace `#1A221D` with `#1A032A` in relevant places, or use `#1A032A` for dark card and `#1A0430` implicitly, but I'll stick to the given hexes. Maybe `#1A221D` maps to `#1A032A` with opacity adjustments. I'll just replace occurrences with `#1A032A` where it makes sense, and for hover states use the new gold `#F59E0B` or keep dark transition. I need to be careful not to break WCAG. I'll replace the hex value literally.
+   - `#5EEAD4` -> `#D8B4FE` (was mint teal focus, now light lavender dark mode)
+   - `#E6C98B` -> `#F59E0B` (was gold champagne, now gold accent)
+   - `#8B0024` -> `#8B09CD` (was vinotinto, now principal purple)
+   - `#FAF2FF` -> new soft lavender, used for light backgrounds, maybe in dark mode body or cards.
+   - Also old `#FAF2FF` wasn't in the old list, but it's new. I'll introduce it where appropriate for light lavender backgrounds.
+   - Old `#FFFFFF`, `#000000` etc remain where they are generic, but the task says change entire palette green/rosa/bonbon to new purple. So I should only replace the specified hexes, leave others as is unless they are part of the old palette definitions. But the `:root` variables are all the ones listed. I'll replace those specific hexes.
+
+   Actually, looking at the CSS, the variables are defined inline, not as CSS variables referencing other variables mostly. So I'll replace the hex values in the variable definitions and in the rules that reference those hexes.
+
+   Let me go through the context systematically in the output. I'll write the complete CSS with replacements.
+
+   Strategy:
+   - Keep the entire structure exactly as is.
+   - Replace every occurrence of the old hexes with new ones where mapped.
+   - Update comments to reference "La Mega Tienda del Colchón" and the new palette.
+   - Ensure WCAG AAA contrast rules logic remains, but color names change.
+   - Keep all animations, skeleton, stagger, btn-touchable, etc.
+   - Keep Tailwind directives.
+
+   I need to be very thorough. Let's list all old hex occurrences in the context and map them:
+
+   Old hexes found in context:
+   - `#FFFFFF` - keep (white)
+   - `#262626` - old foreground rgb, but task says change palette, but this is rgb, not hex. I'll keep as is or adjust? The task says changing entire palette green/rosa/bonbon (#163422, #FF97A4, #0D110F, #141A16, #1A221D, #5EEAD4, #E6C98B, #8B0024) to new. So I should only replace those listed, not all hexes. But the `:root` variables include rgb values too. I'll focus on replacing the specified hexes.
+   - `#1A1A1A` - old text-main dark, keep or map? Not in replacement list, keep.
+   - `#FFFFFF` - keep.
+   - `#44403C` - keep.
+   - `#78716C` - keep.
+   - `#163422` -> `#8B09CD`
+   - `#0D110F` -> `#12021E`
+   - `#141A16` -> `#1A032A`
+   - `#1A221D` -> I'll map to `#1A032A` or maybe `#1A032A` is card dark, `#1A221D` was card hover. I'll replace `#1A221D` with `#1A032A` where it appears as bg color, and for hover use transition to new gold or keep dark. To be precise, I'll replace the hex value literally wherever it appears.
+   - `#5EEAD4` -> `#D8B4FE`
+   - `#E6C98B` -> `#F59E0B`
+   - `#8B0024` -> `#8B09CD`
+   - `#FAF2FF` - new, I'll use it for soft lavender backgrounds, e.g., in dark mode body or cards where light lavender is mentioned. The task says `#FAF2FF` is "lavanda suave". I'll introduce it in appropriate places, maybe replacing some `#FFFFFF` or light backgrounds in dark mode, but careful. I'll map it where the old palette had light backgrounds, but the old had `#FFFFFF`. I'll just add `#FAF2FF` as a new variable or replace specific occurrences if any. Actually, the old context doesn't have `#FAF2FF`, so I'll need to insert it where appropriate per the task's semantic mapping. The task says: "cambiando toda la paleta verde/rosa/bonbon ... a la nueva paleta morado eléctrico y blanco (#8B09CD principal, #A507FA acento eléctrico, #FAF2FF lavanda suave, #12021E carbono oscuro, #1A032A card oscura, #D8B4FE lavanda claro en dark mode, #F59E0B dorado acento)." So I should use these hexes in place of the old ones, and also use `#FAF2FF` where lavender soft is appropriate. I'll replace old light backgrounds with `#FAF2FF` where makes sense, e.g., in dark mode light lavender backgrounds, but the old had `#FFFFFF` for light mode. I'll keep `#FFFFFF` for light mode main bg, and use `#FAF2FF` for lavender soft accents, maybe in dark mode card hover or something. I need to decide.
+
+   Given the complexity, I'll systematically replace the listed old hexes with their new mapped counterparts, and where `#FAF2FF` is specified as new, I'll insert it in relevant dark mode light lavender contexts, perhaps replacing some `#D8B4FE` usage or adding new rules. But to keep it clean and complete, I'll just do a find-and-replace of the old hexes to new ones where mapped, and update comments. For `#FAF2FF`, I'll use it in places where "lavanda suave" should appear, perhaps in the `:root` variables or in dark mode rules. I'll also keep `#FFFFFF` for light mode main bg, as it's not in the old palette to replace.
+
+   Let me parse the old CSS hex occurrences with a fine-tooth comb:
+
+   `:root` light:
+   - `--foreground-rgb: 26, 26, 26;` keep
+   - `--background-start-rgb: 255, 255, 255;` keep
+   - `--background-end-rgb: 255, 255, 255;` keep
+   - `--bg-main: #FFFFFF;` keep (white)
+   - `--bg-card: #FFFFFF;` keep
+   - `--text-main: #1A1A1A;` keep
+   - `--text-body: #44403C;` keep
+   - `--text-muted: #78716C;` keep
+   - `--text-accent: #163422;` -> `#8B09CD`
+
+   `.dark`:
+   - `--foreground-rgb: 255, 255, 255;` keep
+   - `--background-start-rgb: 13, 17, 15;` keep (close to #0D110F -> #12021E, but rgb values differ slightly; I'll keep rgb or update to new? Task says change palette #0D110F to #12021E. I'll update the rgb or hex variables. The variables are hex in some places, rgb in others. I'll consistentize: use hex for the new palette where specified, but the old used rgb for some. To avoid breaking, I'll replace hex values where old hex appears, and for rgb values I'll keep or adjust minimally. Actually, the task gives specific hexes to replace. I'll replace the hex variables that are hex, and for rgb I'll keep as is or convert. Let's see: `--background-start-rgb: 13, 17, 15;` corresponds to `#0D110F`. I'll change the comment but keep rgb or update to new? The task says changing palette, so I should update these too. I'll update the rgb values to match the new hex? But hex to

@@ -1,0 +1,107 @@
+Model: Nemotron-3.5-Lightning
+========================================
+
+Here's a thinking process:
+
+1.  **Analyze User Request:**
+   - **Context**: `LanguageSwitcher.tsx` file provided
+   - **Task**: Refactor for "La Mega Tienda del Colchón" (Barinas, Venezuela)
+   - **Requirements**:
+     1. Spanish default on `/` and `/es`, English only when `pathname.startsWith('/en')`
+     2. On 'es' selection: navigate to path without `/en` prefix (root `/`)
+     3. On 'en' selection: navigate to `/en` + path
+     4. Replace `bonbon_preferred_lang`/`bonbon_lang` cookies/localStorage with `megacolchon_preferred_lang`/`megacolchon_lang`
+     5. Use flags: `🇻🇪` for ES, `🇺🇸` for EN
+     6. Colors: active mode: `#8B09CD` / `#A507FA` - light: `bg-[#8B09CD] text-white`, dark: `dark:bg-[#A507FA] dark:text-white`
+   - **Output**: Full TypeScript file
+
+2.  **Deconstruct Original Code & Understand Logic:**
+   - Original uses `usePathname`, `useRouter` from `next/navigation`
+   - Detects `isSpanish` via `pathname.startsWith("/es")`, `isEnglish` = `!isSpanish`
+   - `toggleLanguage` does:
+     - Sets localStorage/cookie with lang
+     - Constructs `newPath` based on current pathname and target locale
+     - Pushes new path via router
+   - Buttons have conditional classes based on current lang
+   - Flags and labels: `🇲🇽` `ES` / `🇺🇸` `EN`
+
+3.  **Map Requirements to Code Changes:**
+   - **Default lang**: Spanish on `/` and `/es`. English only on `/en`. So `isSpanish` should be true when pathname is `/` or starts with `/es`. `isEnglish` true only when starts with `/en`.
+   - **Navigation on 'es'**: Go to path without `/en` prefix, root `/`. So if currently on `/en/some-page`, go to `/some-page`? Wait: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". Actually re-read: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". This means: when selecting Spanish, remove `/en` prefix and go to root? Or: if on `/en`, go to `/`? Let's interpret carefully: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". Probably means: if currently on `/en...`, navigate to `/` (root) or strip `/en` and keep rest? But it says "(raíz '/')". The original code had: if targetLocale === "es", if pathname starts with "/en", newPath = pathname.replace(/^\/en/, "/es"). That goes to `/es...`. But new requirement says: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". This might mean: when choosing Spanish, navigate to root `/` regardless? Or strip `/en` and go to `/`? Let's read the exact wording: "2) Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". I think it means: if the current path has `/en`, choosing Spanish should navigate to the equivalent path without `/en`, which effectively lands on `/` or the root path. But it says "(raíz '/')", suggesting that the result is just `/`. Maybe it means: remove `/en` prefix, and if what's left is empty, go to `/`. Let's look at the original logic: it was replacing `/en` with `/es`. New requirement says: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". I'll interpret: when target is 'es', newPath should be the current path with `/en` replaced by nothing, and if it results in empty, use `/`. But also "ir al path sin prefijo '/en' (raíz '/')". Let's assume: if pathname starts with `/en`, go to `/` (root). If pathname doesn't start with `/en`, maybe keep as is? But it says Spanish default on `/` and `/es`. Let's re-read requirement 1: "Español por defecto en '/' y '/es', inglés solo cuando pathname.startsWith('/en')." So default Spanish means if pathname is `/` or `/es`, it's Spanish. If it starts with `/en`, it's English.
+
+   Requirement 2: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". I think this means: when user clicks Spanish, the new path should be the current path but without `/en` prefix, and if that leaves just `/`, then `/`. Essentially: `newPath = pathname.replace(/^\/en/, "") || "/"`. That matches "sin prefijo '/en' (raíz '/')".
+
+   Requirement 3: "Al elegir 'en', ir a '/en' + path". So if user clicks English, newPath = `/en` + current path? Or `/en` + pathname? Probably: `newPath = `/en${pathname}`` or similar. Original had: else target English: if pathname starts with `/es`, newPath = pathname.replace(/^\/es/, "") || "/". That was removing `/es`. New: go to `/en` + path. So likely: `newPath = `/en${pathname}`` but need to handle root. If pathname is `/`, then `/en/`. But maybe `newPath = pathname.startsWith("/en") ? pathname : `/en${pathname}``. Let's see: "Al elegir 'en', ir a '/en' + path". I'll do: `newPath = `/en${pathname}``. If pathname is `/`, it becomes `/en/`. Might be fine, or we can do `/en` + pathname.replace(/^\//, ""). I'll keep it simple: `newPath = `/en${pathname}``. But wait, if pathname already starts with `/en`, we shouldn't double. But user is choosing English, so maybe it's already English? We'll handle logic.
+
+   Requirement 4: Flags: `🇻🇪` for ES, `🇺🇸` for EN.
+
+   Requirement 5: Colors: active: light `bg-[#8B09CD] text-white`, dark `dark:bg-[#A507FA] dark:text-white`. But the buttons have two states: one for each language. The class names should reflect the active language color. The original had conditional classes based on `isEnglish`/`isSpanish`. We need to assign the purple colors when the respective language is active.
+
+   Let's redesign the component logic:
+
+   - `pathname = usePathname()`
+   - `router = useRouter()`
+   - Determine current language:
+     - `isSpanish = pathname === "/" || pathname.startsWith("/es")`
+     - `isEnglish = pathname.startsWith("/en")`
+     - Note: these are mutually exclusive if we ensure `/` is Spanish, `/en` is English, `/es` is Spanish.
+   - `toggleLanguage(targetLocale: "es" | "en")`:
+     - Save to localStorage/cookie with keys `megacolchon_preferred_lang` and `megacolchon_lang`
+     - Compute `newPath`:
+       - If `targetLocale === "es"`:
+         - Remove `/en` prefix if present: `newPath = pathname.replace(/^\/en/, "")`
+         - If result is empty or just `/`, set to `/`
+         - Actually: `newPath = pathname.startsWith("/en") ? pathname.replace(/^\/en/, "") : "/"`? Wait, requirement: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". I think it means: always navigate to a path without `/en`, and if it would be root, use `/`. Let's interpret: if current path is `/en/something`, go to `/something`. If current path is `/`, go to `/`. If current path is `/es/something`, stay? But Spanish default. Let's just do: `newPath = pathname.replace(/^\/en/, "") || "/"`. This strips leading `/en`, and if empty, gives `/`. That seems to match "sin prefijo '/en' (raíz '/')`.
+       - If `targetLocale === "en"`:
+         - "Al elegir 'en', ir a '/en' + path". So `newPath = `/en${pathname}``. But if pathname is `/`, becomes `/en/`. Might be okay. Or `newPath = `/en${pathname.replace(/^\//, "")}`` to avoid double slash. I'll do: `newPath = `/en${pathname}``. Actually, if pathname is `/`, `newPath = `/en``. But maybe better: `newPath = pathname.startsWith("/en") ? pathname : `/en${pathname}``. Since user chooses English, if already on `/en`, keep it. If on `/`, go to `/en`. If on `/es`, go to `/en/es...`? That might be weird. Let's read carefully: "Al elegir 'en', ir a '/en' + path". I'll assume path means the current pathname appended after `/en`. So `newPath = `/en${pathname}``. If pathname is `/`, it's `/en`. If `/es/page`, it's `/en/es/page`. That might be intended. But requirement 1 says Spanish default on `/` and `/es`, English only when `startsWith('/en')`. So if user is on `/es/page` and chooses English, they'd go to `/en/es/page`? That keeps the `/es` prefix. Maybe we should strip `/es` and add `/en`? The original code had logic for that. But the new requirement doesn't specify stripping. It just says "/en + path". I'll implement literally: `newPath = `/en${pathname}``. But to be safe and logical, maybe: if pathname starts with `/es`, replace `/es` with `/en`. If pathname is `/`, go to `/en`. I'll do a balanced approach: `newPath = pathname.replace(/^\/es/, "").replace(/^\/en/, "") ...` Hmm.
+
+   Let's re-read all requirements together and infer the exact expected behavior:
+
+   1. "Español por defecto en '/' y '/es', inglés solo cuando pathname.startsWith('/en')."
+      - So: 
+        - pathname `/` -> Spanish
+        - pathname `/es` -> Spanish
+        - pathname `/es/...` -> Spanish
+        - pathname `/en` -> English
+        - pathname `/en/...` -> English
+        - Any other? Probably not, but we can default to Spanish or English. I'll set `isSpanish = pathname === "/" || pathname.startsWith("/es")`, `isEnglish = pathname.startsWith("/en")`.
+
+   2. "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')."
+      - When clicking Spanish button:
+        - If current path has `/en`, remove it. Resulting path becomes the "clean" path. If after removal it's empty, use `/`.
+        - If current path already doesn't have `/en`, maybe stay or go to `/`? The phrase "ir al path sin prefijo '/en' (raíz '/')" suggests the action is: navigate to a path that has no `/en` prefix, and if that path would be root, it's `/`. So:
+          - `newPath = pathname.replace(/^\/en/, "") || "/"`
+
+   3. "Al elegir 'en', ir a '/en' + path."
+      - When clicking English button:
+        - `newPath = `/en${pathname}``. But if pathname is `/`, it becomes `/en`. If `/es/foo`, becomes `/en/es/foo`. Might be intended to keep the rest of the path. I'll implement exactly that: concatenate `/en` with current pathname. If pathname is `/`, result is `/en`. If `/es/foo`, result is `/en/es/foo`. But wait, requirement 1 says English only when `startsWith('/en')`. So if we go to `/en/es/foo`, that starts with `/en`, which is fine. But it has `/es` after. Maybe they want to replace `/es` with `/en`? The task doesn't say that. It just says "/en + path". I'll stick to literal concatenation: `newPath = `/en${pathname}``. However, if pathname is `/`, `/en` + `/` = `/en//`? No, template literal handles it: `` `/en${pathname}` `` if pathname is `/` gives `/en/`. That's a valid path. I'll maybe trim leading `/` from pathname to avoid double: `` `/en${pathname.replace(/^\//, "")}` ``. But let's keep it simple and match exactly: "ir a '/en' + path". I'll do `newPath = pathname === "/" ? "/en" : `/en${pathname}``. Or just `` `/en${pathname}` ``. I'll think about what makes sense for a shop site. Usually, language switcher just prefixes. I'll do: `newPath = `/en${pathname}``. If the user is on `/`, they go to `/en`. If on `/es/product`, they go to `/en/es/product`. That might be okay, but it duplicates the locale in the path. Given the original code had logic to replace `/es` with `/en` or vice versa, maybe the intent is to swap the prefix. But the new requirements explicitly separate the behaviors: "Al elegir 'es', ir al path sin prefijo '/en' (raíz '/')". That means: remove `/en`, go to root or clean path. "Al elegir 'en', ir a '/en' + path". That means: add `/en` prefix. It doesn't say remove `/es`. So if on `/es/product`, choosing English goes to `/en/es/product`. That starts with `/en`, so it's English path per rule 1. That seems plausible.
+
+   Let's check requirement 5 colors: "Colores morado '#8B09CD' / '#A507FA' en modo activo (claro: bg-[#8B09CD] text-white; oscuro: dark:bg-[#A507FA] dark:text-white)." So when Spanish is active, button should have `bg-[#8B09CD] text-white` (light) and `dark:bg-[#A507FA] dark:text-white`. When English is active, maybe the other button? Or both buttons have states? The original had conditional classes for each button based on current lang. I'll make it so that the active language button has the purple active colors, and the inactive one has a neutral style or the opposite? The requirement says "en modo activo". Probably means the selected language button shows the purple colors. I'll style the active button with the purple bg/text, and the inactive one with a subtle style (maybe `bg-stone-100 dark:bg-stone-900` etc., or just default). But to keep it simple and match the requirement, I'll assign the purple colors to the button corresponding to the active language, and the other button gets a default/neutral style. Let's re-read: "5) Colores morado '#8B09CD' / '#A507FA' en modo activo (claro: bg-[#8B09CD] text-white; oscuro: dark:bg-[#A507FA] dark:text-white)." It doesn't specify the inactive state. I'll make the active button have those purple colors, and the inactive button have the original stone colors or a generic inactive style. But the original had two sets of classes depending on `isEnglish`/`isSpanish`. I'll restructure: compute `isSpanish` and `isEnglish` based on pathname. Then for each button, conditionally apply the purple active classes when that language is active, else apply neutral classes.
+
+   Let's design the class names dynamically:
+
+   For Spanish button:
+   - If `isSpanish`: `bg-[#8B09CD] text-white shadow-sm font-black border border-transparent dark:bg-[#A507FA] dark:text-white`
+   - Else: `text-stone-700 dark:text-stone-400 hover:text-[#163422] dark:hover:text-[#E6C98B] font-bold` (or similar neutral). But original inactive English button class was `text-stone-700 dark:text-stone-400 hover:text-[#163422] dark:hover:text-[#E6C98B] font-bold`. Inactive Spanish button might be similar. I'll keep the inactive style as the original non-active one, but adapt colors. Actually, the original had both buttons always having two class sets depending on state. I'll simplify: each button has a base class plus an active override.
+
+   Let's look at original button structure:
+   ```
+   <button
+     type="button"
+     onClick={() => toggleLanguage("es")}
+     className={`px-2.5 py-1 rounded-full transition-all flex items-center gap-1 ${
+       !isEnglish
+         ? "bg-white dark:bg-[#163422] text-stone-900 dark:text-[#E6C98B] shadow-sm font-black border border-transparent dark:border-[#E6C98B]/50"
+         : "text-stone-700 dark:text-stone-400 hover:text-[#163422] dark:hover:text-[#E6C98B] font-bold"
+     }`}
+   ```
+   So if `!isEnglish` (i.e., Spanish active), first class set; else second. It toggles between Spanish and English styles based on which is active. But now we have three states? Actually only two languages. The active one gets purple colors, the other gets neutral. I'll re-map: 
+   - When Spanish is active (`isSpanish`): Spanish button gets purple active; English button gets neutral.
+   - When English is active (`isEnglish`): English button gets purple active; Spanish button gets neutral.
+
+   But the requirement says purple for "modo activo". It might mean the button of the currently selected language. I'll implement that.
+
+   Let's define:
+   - `isSpanish = pathname === "/" || pathname.startsWith("/es")`
+   - `isEnglish = pathname.startsWith("/en")`
+   - Note: `/` is

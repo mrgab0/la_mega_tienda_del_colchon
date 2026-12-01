@@ -62,10 +62,10 @@ export function BentoEditorialGrid({ products = [] }: BentoEditorialGridProps) {
           Nuestra Colección
         </span>
         <h2 className="text-3xl sm:text-5xl font-serif font-bold text-stone-900 dark:text-white tracking-tight">
-          Arreglos Florales de Autor
+          Colchones y Descanso de Autor
         </h2>
         <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 max-w-xl mx-auto mt-3 font-medium">
-          Diseños artesanales de alta floristería pensados para despertar emociones inolvidables.
+          Diseños artesanales de alta tienda de colchones pensados para despertar emociones inolvidables.
         </p>
       </div>
 
@@ -123,7 +123,7 @@ export function BentoEditorialGrid({ products = [] }: BentoEditorialGridProps) {
             </div>
             <Link
               href={`/productos/${p1.slug}`}
-              className="p-2 rounded-lg bg-[#163422] text-white hover:bg-[#1B2E22] transition-colors"
+              className="p-2 rounded-lg bg-[#8B09CD] text-white hover:bg-[#1B2E22] transition-colors"
               title="Ver producto"
             >
               <ArrowRight size={16} />
@@ -151,7 +151,7 @@ export function BentoEditorialGrid({ products = [] }: BentoEditorialGridProps) {
             </div>
             <Link
               href={`/productos/${p2.slug}`}
-              className="p-2 rounded-lg bg-[#163422] text-white hover:bg-[#1B2E22] transition-colors"
+              className="p-2 rounded-lg bg-[#8B09CD] text-white hover:bg-[#1B2E22] transition-colors"
               title="Ver producto"
             >
               <ArrowRight size={16} />
@@ -203,10 +203,10 @@ export function BentoEditorialGrid({ products = [] }: BentoEditorialGridProps) {
           </p>
 
           <a
-            href="https://wa.me/13467392730?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20un%20arreglo%20floral%20personalizado"
+            href="https://wa.me/584141584360?text=Hola%2C%20me%20gustar%C3%ADa%20cotizar%20un%20arreglo%20floral%20personalizado"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#163422] hover:bg-[#1B2E22] text-white px-6 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-lg hover:scale-105 active:scale-95 border border-[#D4AF37]/60"
+            className="inline-flex items-center gap-2 bg-[#8B09CD] hover:bg-[#1B2E22] text-white px-6 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-lg hover:scale-105 active:scale-95 border border-[#D4AF37]/60"
           >
             <MessageCircle size={15} className="text-[#D4AF37]" />
             <span>Cotizar por WhatsApp</span>

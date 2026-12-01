@@ -38,21 +38,21 @@ const I18N_CONTENT = {
       "🌹 Rosas de lujo y arreglos exclusivos",
       "💬 Consulta precios y disponibilidad aquí"
     ],
-    welcomeMessage: "¡Hola! 🌸 Soy **Flor**, tu asesora floral en **Bonbon Flowers Houston**.\n\n¿Para qué ocasión especial estás buscando flores hoy?",
+    welcomeMessage: "¡Hola! 🌸 Soy **Flor**, tu asesora del descanso en **La Mega Tienda del Colchón**.\n\n¿Para qué ocasión especial estás buscando flores hoy?",
     resetMessage: "¡Hola de nuevo! 🌸 Te saluda Flor, ¿en qué te puedo ayudar hoy?",
-    errorMessage: "🌸 Hubo un pequeño inconveniente de conexión. Puedes escribirnos directo a nuestro WhatsApp [+1 346 739 2730](https://wa.me/13467392730) para asistirte de inmediato.",
+    errorMessage: "🌸 Hubo un pequeño inconveniente de conexión. Puedes escribirnos directo a nuestro WhatsApp [0414-1584360](https://wa.me/584141584360) para asistirte de inmediato.",
     defaultErrorResponse: "Disculpa, no pude procesar tu solicitud. Por favor intenta nuevamente.",
     advisorRole: "FLOR • ASESORA FLORAL",
     liveBadge: "EN LÍNEA",
-    headerStatus: "Asesora Floral • En línea 🌸",
-    ariaOpen: "Abrir chat con Flor - Bonbon Flowers",
+    headerStatus: "Asesora del Descanso • En línea 🌸",
+    ariaOpen: "Abrir chat con Flor - La Mega Tienda del Colchón",
     ariaRestart: "Reiniciar chat",
     ariaClose: "Cerrar chat",
     ariaSend: "Enviar mensaje",
     searchingCatalog: "Escribiendo respuesta...",
     popularQuestions: "Consultas populares:",
     inputPlaceholder: "Escribe tu consulta aquí...",
-    poweredBy: "Flor • Bonbon Flowers",
+    poweredBy: "Flor • La Mega Tienda del Colchón",
   },
   en: {
     quickQuestions: [
@@ -67,21 +67,21 @@ const I18N_CONTENT = {
       "🌹 Luxury roses & exclusive arrangements",
       "💬 Check prices & availability here"
     ],
-    welcomeMessage: "Hello! 🌸 I'm **Flor**, your floral advisor at **Bonbon Flowers Houston**.\n\nWhat special occasion are you looking for flowers for today?",
+    welcomeMessage: "Hello! 🌸 I'm **Flor**, your sleep advisor at **La Mega Tienda del Colchón**.\n\nWhat special occasion are you looking for flowers for today?",
     resetMessage: "Hello again! 🌸 Flor here, how can I help you today?",
-    errorMessage: "🌸 There was a brief connection issue. You can message us directly on WhatsApp [+1 346 739 2730](https://wa.me/13467392730) for instant assistance.",
+    errorMessage: "🌸 There was a brief connection issue. You can message us directly on WhatsApp [0414-1584360](https://wa.me/584141584360) for instant assistance.",
     defaultErrorResponse: "Sorry, I couldn't process your request. Please try again.",
     advisorRole: "FLOR • FLORAL ADVISOR",
     liveBadge: "ONLINE",
-    headerStatus: "Floral Advisor • Online 🌸",
-    ariaOpen: "Chat with Flor - Bonbon Flowers",
+    headerStatus: "Sleep Advisor • Online 🌸",
+    ariaOpen: "Chat with Flor - La Mega Tienda del Colchón",
     ariaRestart: "Restart chat",
     ariaClose: "Close chat",
     ariaSend: "Send message",
     searchingCatalog: "Typing a response...",
     popularQuestions: "Popular questions:",
     inputPlaceholder: "Type your message here...",
-    poweredBy: "Flor • Bonbon Flowers",
+    poweredBy: "Flor • La Mega Tienda del Colchón",
   },
   admin: {
     quickQuestions: [
@@ -89,16 +89,16 @@ const I18N_CONTENT = {
       "🛍️ ¿Dónde reviso las órdenes de hoy?",
       "✨ ¿Cómo anidar y vincular variantes?",
       "🚚 Configurar zonas de entrega Houston",
-      "📈 Consejos de SEO para floristería"
+      "📈 Consejos de SEO para tienda de colchones"
     ],
     previewTickers: [
-      "🌸 Asistente de Gestión Bonbon Flowers",
+      "🌸 Asistente de Gestión La Mega Tienda del Colchón",
       "📦 ¿Dudas con productos o variantes? Pregúntame",
       "🚚 Configuración de envíos y tarifas",
       "⚡ Co-Pilot en línea para ayudarte"
     ],
-    welcomeMessage: "¡Hola, Administrador! 🌸 Soy **Flor Co-Pilot**, tu asistente inteligente del panel de administración de **Bonbon Flowers**.\n\nPuedo guiarte para crear arreglos, configurar opciones de entrega, vincular variantes o resolver dudas de gestión. ¿Qué deseas consultar hoy?",
-    resetMessage: "¡Hola de nuevo! ⚡ Flor Co-Pilot lista. ¿Qué módulo o configuración deseas revisar?",
+    welcomeMessage: "¡Hola, Administrador! 🌸 Soy **Sofía Co-Pilot**, tu asistente inteligente del panel de administración de **La Mega Tienda del Colchón**.\n\nPuedo guiarte para crear arreglos, configurar opciones de entrega, vincular variantes o resolver dudas de gestión. ¿Qué deseas consultar hoy?",
+    resetMessage: "¡Hola de nuevo! ⚡ Sofía Co-Pilot lista. ¿Qué módulo o configuración deseas revisar?",
     errorMessage: "⚠️ Hubo un inconveniente temporal de conexión con el motor de IA. Por favor intenta de nuevo en unos segundos.",
     defaultErrorResponse: "Disculpa, no pude procesar tu consulta técnica. Por favor intenta de nuevo.",
     advisorRole: "AI CO-PILOT • ADMIN",
@@ -111,7 +111,7 @@ const I18N_CONTENT = {
     searchingCatalog: "Consultando sistema...",
     popularQuestions: "Consultas frecuentes de gestión:",
     inputPlaceholder: "Pregunta sobre productos, órdenes, entregas o SEO...",
-    poweredBy: "Flor Co-Pilot • Admin Console",
+    poweredBy: "Sofía Co-Pilot • Admin Console",
   }
 };
 
@@ -410,7 +410,7 @@ export const ChatbotModal = () => {
     return () => window.removeEventListener("open-bonbon-chat", handleOpenChat);
   }, []);
 
-  // Escuchar alertas de nuevas ventas en vivo para que Flor Co-Pilot registre el evento en el chat
+  // Escuchar alertas de nuevas ventas en vivo para que Sofía Co-Pilot registre el evento en el chat
   useEffect(() => {
     const handleSaleAlert = (e: Event) => {
       const custom = e as CustomEvent<any>;
@@ -420,7 +420,7 @@ export const ChatbotModal = () => {
       const saleMessage: Message = {
         id: `sale-alert-${order.orderId || Date.now()}`,
         role: "model",
-        text: `🚨 **¡VENDISTE! NUEVA VENTA CONFIRMADA** 🎉\n\nAcabas de recibir una nueva orden en Bonbon Flowers:\n\n- 📦 **Orden:** \`#${order.orderId}\`\n- 👤 **Cliente:** ${order.customerName || "Cliente"}\n- 💵 **Total:** $${Number(order.total || 0).toFixed(2)} USD\n- 📍 **Entrega:** ${order.address || "Por coordinar"}\n\n👉 [Ver todas las órdenes](/admin/ordenes)`,
+        text: `🚨 **¡VENDISTE! NUEVA VENTA CONFIRMADA** 🎉\n\nAcabas de recibir una nueva orden en La Mega Tienda del Colchón:\n\n- 📦 **Orden:** \`#${order.orderId}\`\n- 👤 **Cliente:** ${order.customerName || "Cliente"}\n- 💵 **Total:** $${Number(order.total || 0).toFixed(2)} USD\n- 📍 **Entrega:** ${order.address || "Por coordinar"}\n\n👉 [Ver todas las órdenes](/admin/ordenes)`,
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
       };
 
@@ -558,7 +558,7 @@ export const ChatbotModal = () => {
             key={match.index}
             href={url}
             onClick={() => setIsOpen(false)}
-            className="inline-flex items-center gap-1 font-bold text-[#163422] dark:text-emerald-400 underline hover:text-[#0f2417] bg-stone-100 dark:bg-stone-800 px-2 py-0.5 rounded transition-colors my-0.5"
+            className="inline-flex items-center gap-1 font-bold text-[#8B09CD] dark:text-emerald-400 underline hover:text-[#0f2417] bg-stone-100 dark:bg-stone-800 px-2 py-0.5 rounded transition-colors my-0.5"
           >
             {label} <ExternalLink size={12} />
           </Link>
@@ -622,10 +622,10 @@ export const ChatbotModal = () => {
         >
           {effectiveMiniMode ? (
             /* MODO MINI: Burbuja circular compacta solo avatar sin textos */
-            <div className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/95 dark:bg-[#12131a]/95 backdrop-blur-md shadow-[0px_10px_35px_rgba(22,52,34,0.35)] border-2 border-[#D4AF37] hover:border-[#FF97A4] p-1 transition-transform group-hover:scale-105 group-active:scale-95">
-              <div className="relative w-full h-full rounded-full overflow-hidden border border-[#D4AF37]/50 bg-[#163422] pointer-events-none">
+            <div className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/95 dark:bg-[#12131a]/95 backdrop-blur-md shadow-[0px_10px_35px_rgba(22,52,34,0.35)] border-2 border-[#D4AF37] hover:border-[#A507FA] p-1 transition-transform group-hover:scale-105 group-active:scale-95">
+              <div className="relative w-full h-full rounded-full overflow-hidden border border-[#D4AF37]/50 bg-[#8B09CD] pointer-events-none">
                 <img
-                  src="https://bonbonflowershouston.com/logo.png"
+                  src="/images/logo-mega.jpg"
                   alt="Flor Asesora"
                   className="w-full h-full object-cover pointer-events-none select-none"
                   draggable={false}
@@ -643,7 +643,7 @@ export const ChatbotModal = () => {
               </span>
 
               {/* Badge Ícono de Chat */}
-              <div className="absolute -bottom-1 -left-1 bg-[#163422] text-white p-1 rounded-full shadow-md border border-[#D4AF37]/60 pointer-events-none">
+              <div className="absolute -bottom-1 -left-1 bg-[#8B09CD] text-white p-1 rounded-full shadow-md border border-[#D4AF37]/60 pointer-events-none">
                 <MessageSquare size={12} className="text-white" />
               </div>
             </div>
@@ -653,10 +653,10 @@ export const ChatbotModal = () => {
               
               {/* Thumbnail / Portada estilo Mini-Player */}
               <div className="relative flex-shrink-0 pointer-events-none">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border border-[#D4AF37] shadow-sm relative bg-[#163422]">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border border-[#D4AF37] shadow-sm relative bg-[#8B09CD]">
                   <img
-                    src="https://bonbonflowershouston.com/logo.png"
-                    alt="Flor - Asesora Bonbon Flowers"
+                    src="/images/logo-mega.jpg"
+                    alt="Flor - Asesora La Mega Tienda del Colchón"
                     className="w-full h-full object-cover pointer-events-none select-none"
                     draggable={false}
                   />
@@ -697,7 +697,7 @@ export const ChatbotModal = () => {
               </div>
 
               {/* Botón Acción Mini-Player (Ícono de Chat / Play) */}
-              <div className="flex-shrink-0 bg-[#163422] text-white p-2 rounded-xl shadow-md hover:bg-[#1B2E22] transition-colors flex items-center justify-center pointer-events-none">
+              <div className="flex-shrink-0 bg-[#8B09CD] text-white p-2 rounded-xl shadow-md hover:bg-[#1B2E22] transition-colors flex items-center justify-center pointer-events-none">
                 <MessageSquare size={16} className="text-white" />
               </div>
 
@@ -711,15 +711,15 @@ export const ChatbotModal = () => {
         <div className="fixed bottom-4 sm:bottom-6 right-3 sm:right-6 z-[60] w-[94vw] sm:w-[410px] h-[560px] max-h-[85vh] bg-white dark:bg-[#12131a] rounded-3xl shadow-[0px_20px_50px_rgba(0,0,0,0.35)] border-2 border-[#D4AF37]/50 flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200">
           
           {/* Header del Chatbot */}
-          <div className="bg-gradient-to-r from-[#163422] via-[#1B2E22] to-[#163422] text-white px-4 py-3.5 flex items-center justify-between border-b border-[#D4AF37]/40 shadow-md">
+          <div className="bg-gradient-to-r from-[#8B09CD] via-[#1B2E22] to-[#8B09CD] text-white px-4 py-3.5 flex items-center justify-between border-b border-[#D4AF37]/40 shadow-md">
             <div className="flex items-center gap-3">
               <div className="relative">
                 <img
-                  src="https://bonbonflowershouston.com/logo.png"
-                  alt="Bonbon Flowers"
+                  src="/images/logo-mega.jpg"
+                  alt="La Mega Tienda del Colchón"
                   className="w-10 h-10 rounded-full object-cover border-2 border-[#D4AF37]"
                 />
-                <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-[#163422]"></span>
+                <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-[#8B09CD]"></span>
               </div>
               <div className="flex flex-col">
                 <div className="flex items-center gap-1.5">
@@ -773,7 +773,7 @@ export const ChatbotModal = () => {
                   <div
                     className={`${(m.products && m.products.length > 0) ? 'max-w-[92%] sm:max-w-[340px] w-full' : 'max-w-[85%]'} rounded-2xl px-4 py-2.5 text-xs sm:text-sm whitespace-pre-line shadow-sm ${
                       isUser
-                        ? 'bg-[#163422] text-white rounded-br-none'
+                        ? 'bg-[#8B09CD] text-white rounded-br-none'
                         : 'bg-white dark:bg-[#1a1b24] text-gray-800 dark:text-gray-100 border border-gray-200/80 dark:border-gray-800 rounded-bl-none'
                     }`}
                   >
@@ -817,12 +817,12 @@ export const ChatbotModal = () => {
                                   <Link
                                     href={productUrl}
                                     onClick={() => setIsOpen(false)}
-                                    className="block text-xs font-bold text-gray-900 dark:text-white truncate hover:text-[#163422] dark:hover:text-emerald-400 hover:underline"
+                                    className="block text-xs font-bold text-gray-900 dark:text-white truncate hover:text-[#8B09CD] dark:hover:text-emerald-400 hover:underline"
                                     title={prod.name}
                                   >
                                     {prod.name}
                                   </Link>
-                                  <p className="text-[11px] font-extrabold text-[#163422] dark:text-emerald-400 mt-0.5">
+                                  <p className="text-[11px] font-extrabold text-[#8B09CD] dark:text-emerald-400 mt-0.5">
                                     ${prod.price} USD
                                   </p>
                                 </div>
@@ -836,7 +836,7 @@ export const ChatbotModal = () => {
                                   className={`flex-shrink-0 px-2.5 py-1.5 rounded-lg text-[10px] sm:text-[11px] font-bold flex items-center gap-1 transition-all shadow-xs ${
                                     isAdded
                                       ? 'bg-emerald-600 text-white cursor-default'
-                                      : 'bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 hover:scale-102 active:scale-98 cursor-pointer'
+                                      : 'bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 hover:scale-102 active:scale-98 cursor-pointer'
                                   }`}
                                 >
                                   {isAdded ? (
@@ -866,9 +866,9 @@ export const ChatbotModal = () => {
             {/* Animación de escribiendo... */}
             {isLoading && (
               <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 bg-white dark:bg-[#1a1b24] w-fit px-3.5 py-2 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-sm">
-                <span className="w-1.5 h-1.5 bg-[#163422] dark:bg-emerald-400 rounded-full animate-bounce"></span>
-                <span className="w-1.5 h-1.5 bg-[#163422] dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0.2s]"></span>
-                <span className="w-1.5 h-1.5 bg-[#163422] dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0.4s]"></span>
+                <span className="w-1.5 h-1.5 bg-[#8B09CD] dark:bg-emerald-400 rounded-full animate-bounce"></span>
+                <span className="w-1.5 h-1.5 bg-[#8B09CD] dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+                <span className="w-1.5 h-1.5 bg-[#8B09CD] dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0.4s]"></span>
                 <span className="ml-1 text-[11px] font-medium">{content.searchingCatalog}</span>
               </div>
             )}
@@ -883,10 +883,10 @@ export const ChatbotModal = () => {
                   <button
                     key={idx}
                     onClick={() => handleSendMessage(q)}
-                    className="w-full text-left text-xs bg-white dark:bg-[#181922] hover:bg-stone-100 dark:hover:bg-stone-800 text-gray-700 dark:text-gray-200 border border-gray-200 dark:border-gray-800 px-3 py-2 rounded-xl transition-all font-medium hover:border-[#163422]/40 flex items-center justify-between group shadow-sm"
+                    className="w-full text-left text-xs bg-white dark:bg-[#181922] hover:bg-stone-100 dark:hover:bg-stone-800 text-gray-700 dark:text-gray-200 border border-gray-200 dark:border-gray-800 px-3 py-2 rounded-xl transition-all font-medium hover:border-[#8B09CD]/40 flex items-center justify-between group shadow-sm"
                   >
                     <span>{q}</span>
-                    <span className="text-[#163422] dark:text-emerald-400 group-hover:translate-x-0.5 transition-transform">→</span>
+                    <span className="text-[#8B09CD] dark:text-emerald-400 group-hover:translate-x-0.5 transition-transform">→</span>
                   </button>
                 ))}
               </div>
@@ -912,13 +912,13 @@ export const ChatbotModal = () => {
                 onChange={(e) => setInputMessage(e.target.value)}
                 placeholder={content.inputPlaceholder}
                 disabled={isLoading}
-                className="flex-1 text-xs sm:text-sm bg-gray-50 dark:bg-[#1c1d28] text-gray-900 dark:text-white px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 focus:outline-none focus:border-[#163422] dark:focus:border-emerald-400 transition-colors placeholder:text-gray-400"
+                className="flex-1 text-xs sm:text-sm bg-gray-50 dark:bg-[#1c1d28] text-gray-900 dark:text-white px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 focus:outline-none focus:border-[#8B09CD] dark:focus:border-emerald-400 transition-colors placeholder:text-gray-400"
               />
               <button
                 type="submit"
                 disabled={!inputMessage.trim() || isLoading}
                 aria-label={content.ariaSend}
-                className="bg-[#163422] hover:bg-[#1B2E22] disabled:opacity-50 text-white p-2.5 rounded-xl transition-all flex items-center justify-center shadow-md hover:scale-105 active:scale-95 disabled:hover:scale-100"
+                className="bg-[#8B09CD] hover:bg-[#1B2E22] disabled:opacity-50 text-white p-2.5 rounded-xl transition-all flex items-center justify-center shadow-md hover:scale-105 active:scale-95 disabled:hover:scale-100"
               >
                 <Send size={16} />
               </button>
@@ -930,7 +930,7 @@ export const ChatbotModal = () => {
                 {content.poweredBy}
               </span>
               <a
-                href="https://wa.me/13467392730"
+                href="https://wa.me/584141584360"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#25D366] hover:underline flex items-center gap-1 font-semibold"

@@ -37,9 +37,9 @@ export default function AdminCatalogoPage() {
   // Opciones del Catálogo PDF
   const [includeAddons, setIncludeAddons] = useState(true);
   const [selectedAddonIds, setSelectedAddonIds] = useState<Set<string>>(new Set());
-  const [catalogTitle, setCatalogTitle] = useState("Bonbon Flowers Houston — Luxury Floral Collection");
-  const [catalogSubtitle, setCatalogSubtitle] = useState("Handcrafted Couture Arrangements & Concierge Gifts in Houston, TX");
-  const [contactPhone, setContactPhone] = useState("(346) 739-2730");
+  const [catalogTitle, setCatalogTitle] = useState("La Mega Tienda del Colchón — Luxury Floral Collection");
+  const [catalogSubtitle, setCatalogSubtitle] = useState("Handcrafted Couture Arrangements & Concierge Gifts in Barinas, Venezuela");
+  const [contactPhone, setContactPhone] = useState("0414-1584360");
   const [language, setLanguage] = useState<"en" | "es">("en");
   const [showPrices, setShowPrices] = useState(true);
   const [includeQr, setIncludeQr] = useState(true);
@@ -193,7 +193,7 @@ export default function AdminCatalogoPage() {
           <div className="flex items-center gap-2 mb-2">
             <Link
               href="/admin/productos"
-              className="text-xs font-bold text-gray-500 hover:text-[#163422] flex items-center gap-1 transition-colors"
+              className="text-xs font-bold text-gray-500 hover:text-[#8B09CD] flex items-center gap-1 transition-colors"
             >
               <ArrowLeft size={14} /> Volver a Productos
             </Link>
@@ -218,7 +218,7 @@ export default function AdminCatalogoPage() {
           className={`px-8 py-4 rounded-full font-bold text-sm tracking-wide transition-all shadow-lg flex items-center gap-2.5 shrink-0 ${
             selectedProductIds.size === 0
               ? "bg-gray-200 text-gray-400 cursor-not-allowed pointer-events-none"
-              : "bg-[#163422] text-white hover:bg-[#1B2E22] hover:scale-105 active:scale-95 shadow-[#163422]/20"
+              : "bg-[#8B09CD] text-white hover:bg-[#1B2E22] hover:scale-105 active:scale-95 shadow-[#8B09CD]/20"
           }`}
         >
           <BookOpen size={18} />
@@ -241,8 +241,8 @@ export default function AdminCatalogoPage() {
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
                   <h2 className="text-lg font-bold text-stone-900 flex items-center gap-2">
-                    <Package size={18} className="text-[#163422]" />
-                    Selección de Arreglos Florales
+                    <Package size={18} className="text-[#8B09CD]" />
+                    Selección de Colchones y Descanso
                   </h2>
                   <p className="text-xs text-gray-500">
                     {selectedProductIds.size} de {products.length} productos seleccionados (las variantes hijas ya están excluidas automáticamente)
@@ -288,7 +288,7 @@ export default function AdminCatalogoPage() {
                     onClick={() => setActiveCategoryTab("all")}
                     className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
                       activeCategoryTab === "all"
-                        ? "bg-[#163422] text-white shadow-xs"
+                        ? "bg-[#8B09CD] text-white shadow-xs"
                         : "bg-stone-100 hover:bg-stone-200 text-stone-700"
                     }`}
                   >
@@ -305,7 +305,7 @@ export default function AdminCatalogoPage() {
                           type="button"
                           onClick={() => setActiveCategoryTab(cat)}
                           className={`px-3 py-1.5 font-bold transition-colors ${
-                            isActive ? "bg-[#163422] text-white" : "bg-stone-50 hover:bg-stone-100 text-stone-700"
+                            isActive ? "bg-[#8B09CD] text-white" : "bg-stone-50 hover:bg-stone-100 text-stone-700"
                           }`}
                         >
                           {cat} ({inCategorySelected}/{count})
@@ -343,7 +343,7 @@ export default function AdminCatalogoPage() {
                       }`}
                     >
                       <div className="text-emerald-700">
-                        {isSelected ? <CheckSquare size={20} className="text-[#163422]" /> : <Square size={20} className="text-gray-300" />}
+                        {isSelected ? <CheckSquare size={20} className="text-[#8B09CD]" /> : <Square size={20} className="text-gray-300" />}
                       </div>
 
                       <div className="w-14 h-14 rounded-xl bg-stone-100 overflow-hidden shrink-0 flex items-center justify-center border border-stone-200/60">
@@ -379,7 +379,7 @@ export default function AdminCatalogoPage() {
                     id="includeAddonsToggle"
                     checked={includeAddons}
                     onChange={(e) => setIncludeAddons(e.target.checked)}
-                    className="w-4 h-4 rounded text-[#163422] focus:ring-[#C5A059]"
+                    className="w-4 h-4 rounded text-[#8B09CD] focus:ring-[#C5A059]"
                   />
                   <label htmlFor="includeAddonsToggle" className="text-sm font-bold text-stone-900 cursor-pointer">
                     Incluir Sección de Adicionales & Regalos Concierge en el Catálogo
@@ -436,7 +436,7 @@ export default function AdminCatalogoPage() {
                     onClick={() => setLanguage("en")}
                     className={`py-2 px-3 rounded-xl text-xs font-bold border transition-all ${
                       language === "en"
-                        ? "bg-[#163422] text-white border-[#163422] shadow-xs"
+                        ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-xs"
                         : "bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100"
                     }`}
                   >
@@ -447,7 +447,7 @@ export default function AdminCatalogoPage() {
                     onClick={() => setLanguage("es")}
                     className={`py-2 px-3 rounded-xl text-xs font-bold border transition-all ${
                       language === "es"
-                        ? "bg-[#163422] text-white border-[#163422] shadow-xs"
+                        ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-xs"
                         : "bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100"
                     }`}
                   >
@@ -530,7 +530,7 @@ export default function AdminCatalogoPage() {
                     type="checkbox"
                     checked={showPrices}
                     onChange={(e) => setShowPrices(e.target.checked)}
-                    className="w-4 h-4 rounded text-[#163422] focus:ring-[#C5A059]"
+                    className="w-4 h-4 rounded text-[#8B09CD] focus:ring-[#C5A059]"
                   />
                 </div>
 
@@ -542,7 +542,7 @@ export default function AdminCatalogoPage() {
                     type="checkbox"
                     checked={includeQr}
                     onChange={(e) => setIncludeQr(e.target.checked)}
-                    className="w-4 h-4 rounded text-[#163422] focus:ring-[#C5A059]"
+                    className="w-4 h-4 rounded text-[#8B09CD] focus:ring-[#C5A059]"
                   />
                 </div>
               </div>
@@ -573,7 +573,7 @@ export default function AdminCatalogoPage() {
                   className={`w-full py-4 rounded-full font-bold text-sm tracking-wide transition-all shadow-md flex items-center justify-center gap-2 ${
                     selectedProductIds.size === 0
                       ? "bg-gray-200 text-gray-400 cursor-not-allowed pointer-events-none"
-                      : "bg-[#163422] hover:bg-[#1B2E22] text-white hover:scale-[1.02] active:scale-95"
+                      : "bg-[#8B09CD] hover:bg-[#1B2E22] text-white hover:scale-[1.02] active:scale-95"
                   }`}
                 >
                   <BookOpen size={18} />

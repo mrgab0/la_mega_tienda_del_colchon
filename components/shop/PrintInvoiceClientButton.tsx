@@ -59,7 +59,7 @@ export function PrintInvoiceClientButton({
     : "Descargar / Imprimir Factura (PDF)";
 
   let baseStyle =
-    "bg-white dark:bg-stone-900 hover:bg-pink-50 dark:hover:bg-stone-800 text-stone-900 dark:text-stone-100 border border-stone-200 dark:border-stone-800 hover:border-[#FF97A4] shadow-sm";
+    "bg-white dark:bg-stone-900 hover:bg-pink-50 dark:hover:bg-stone-800 text-stone-900 dark:text-stone-100 border border-stone-200 dark:border-stone-800 hover:border-[#A507FA] shadow-sm";
 
   if (variant === "solid") {
     baseStyle =
@@ -78,11 +78,11 @@ export function PrintInvoiceClientButton({
       title={isEn ? "View, print or download your official invoice as PDF" : "Ver, imprimir o descargar tu factura oficial en PDF"}
     >
       {printing ? (
-        <Loader2 size={16} className="animate-spin text-[#FF97A4]" />
+        <Loader2 size={16} className="animate-spin text-[#A507FA]" />
       ) : printed ? (
         <Check size={16} className="text-emerald-500" />
       ) : (
-        <FileText size={16} className="text-[#FF97A4]" />
+        <FileText size={16} className="text-[#A507FA]" />
       )}
       <span>{label}</span>
     </button>

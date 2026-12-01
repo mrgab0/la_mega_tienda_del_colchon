@@ -102,16 +102,16 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
       const cleanPhoneDigits = (savedOrder.customerPhone || "").replace(/\D/g, "");
       const waLink = cleanPhoneDigits
         ? `https://wa.me/${cleanPhoneDigits.length === 10 ? "1" + cleanPhoneDigits : cleanPhoneDigits}`
-        : "https://wa.me/13467392730";
+        : "https://wa.me/584141584360";
 
       const receiptBodyHtml = `
-        <h2 style="color: #163422; font-family: Georgia, serif; font-size: 20px; margin-top: 0;">¡Comprobante de Pedido / Receipt! 🌸</h2>
+        <h2 style="color: #8B09CD; font-family: Georgia, serif; font-size: 20px; margin-top: 0;">¡Comprobante de Pedido / Receipt! 🌸</h2>
 
         ${
           isConsolidatedWithin2Hours && originalOrder
             ? `
-          <div style="margin-bottom: 20px; padding: 14px; background-color: #F0FDF4; border-left: 4px solid #163422; border-radius: 8px;">
-            <strong style="color: #163422; font-size: 13px;">📦 Nota de Envío Agrupado / Consolidado (< 2 horas):</strong><br>
+          <div style="margin-bottom: 20px; padding: 14px; background-color: #F0FDF4; border-left: 4px solid #8B09CD; border-radius: 8px;">
+            <strong style="color: #8B09CD; font-size: 13px;">📦 Nota de Envío Agrupado / Consolidado (< 2 horas):</strong><br>
             <span style="font-size: 12px; color: #1F2937; display: block; margin-top: 4px;">
               Esta compra fue realizada <strong>${minutesElapsed} min</strong> después de tu pedido previo (<strong>#${originalOrder.orderId}</strong>). Como tu primer pedido aún está en diseño en boutique, nuestros repartidores agruparán ambos paquetes en la misma ruta de entrega a tu ubicación.
             </span>
@@ -121,13 +121,13 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
         }
 
         <div style="background-color: #F8FAF9; padding: 16px; border-radius: 12px; margin-bottom: 24px; border: 1px solid #E5E7EB;">
-          <p style="margin: 4px 0;"><strong>ID Pedido:</strong> <span style="font-family: monospace; color: #163422; font-weight: bold;">${savedOrder.orderId}</span></p>
+          <p style="margin: 4px 0;"><strong>ID Pedido:</strong> <span style="font-family: monospace; color: #8B09CD; font-weight: bold;">${savedOrder.orderId}</span></p>
           <p style="margin: 4px 0;"><strong>Cliente:</strong> ${savedOrder.customerName}</p>
           <p style="margin: 4px 0;"><strong>Correo Electrónico:</strong> ${savedOrder.customerEmail || "No especificado"}</p>
           <p style="margin: 4px 0;"><strong>Teléfono / WhatsApp:</strong> ${savedOrder.customerPhone}</p>
           <p style="margin: 4px 0;"><strong>Opción de Entrega:</strong> ${savedOrder.deliveryMethod || orderData.deliveryMethod || "Envío a Domicilio"}</p>
           <p style="margin: 4px 0;"><strong>Dirección de Entrega:</strong> ${savedOrder.address}</p>
-          ${savedOrder.distanceMiles ? `<p style="margin: 4px 0; color: #163422; font-weight: bold;"><strong>📍 Distancia desde Boutique:</strong> ${savedOrder.distanceMiles} Millas</p>` : ""}
+          ${savedOrder.distanceMiles ? `<p style="margin: 4px 0; color: #8B09CD; font-weight: bold;"><strong>📍 Distancia desde Boutique:</strong> ${savedOrder.distanceMiles} Millas</p>` : ""}
 
           ${
             savedOrder.cardMessage
@@ -144,7 +144,7 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
             savedOrder.googleMapsUrl
               ? `
             <div style="margin-top: 12px;">
-              <a href="${savedOrder.googleMapsUrl}" target="_blank" style="background-color: #163422; color: #FFFFFF; padding: 10px 18px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 12px; display: inline-block;">
+              <a href="${savedOrder.googleMapsUrl}" target="_blank" style="background-color: #8B09CD; color: #FFFFFF; padding: 10px 18px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 12px; display: inline-block;">
                 🗺️ Abrir Ubicación en Google Maps (GPS)
               </a>
             </div>
@@ -153,26 +153,26 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
           }
         </div>
 
-        <h3 style="color: #163422; border-bottom: 2px solid #C5A059; padding-bottom: 6px; font-size: 15px;">Detalle de Productos & Adicionales:</h3>
+        <h3 style="color: #8B09CD; border-bottom: 2px solid #C5A059; padding-bottom: 6px; font-size: 15px;">Detalle de Productos & Adicionales:</h3>
         <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
           ${savedOrder.items
             .map(
               (item: any) => `
             <tr>
               <td style="padding: 10px 4px; border-bottom: 1px solid #EAEAEA;">
-                <strong style="color: #163422;">${item.name}</strong><br>
+                <strong style="color: #8B09CD;">${item.name}</strong><br>
                 <small style="color: #64748B;">Cantidad: ${item.quantity}</small>
                 ${
                   item.addons && item.addons.length > 0
                     ? `
-                  <div style="margin-top: 6px; padding: 8px; background: #F8FAF9; border-left: 3px solid #163422; border-radius: 4px;">
-                    <strong style="color: #163422; font-size: 11px;">Adicionales Seleccionados:</strong><br>
+                  <div style="margin-top: 6px; padding: 8px; background: #F8FAF9; border-left: 3px solid #8B09CD; border-radius: 4px;">
+                    <strong style="color: #8B09CD; font-size: 11px;">Adicionales Seleccionados:</strong><br>
                     ${item.addons
                       .map(
                         (a: any) => `
                       <div style="font-size: 11px; margin-top: 2px; color: #374151;">
                         ✨ <strong>${a.name || a.value}</strong> ${a.price ? `(+$${a.price.toFixed(2)})` : ""}
-                        ${a.customText ? `<div style="color: #163422; font-style: italic; font-weight: bold; margin-left: 8px;">💬 Dedicatoria: "${a.customText}"</div>` : ""}
+                        ${a.customText ? `<div style="color: #8B09CD; font-style: italic; font-weight: bold; margin-left: 8px;">💬 Dedicatoria: "${a.customText}"</div>` : ""}
                       </div>
                     `
                       )
@@ -182,7 +182,7 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
                     : ""
                 }
               </td>
-              <td style="padding: 10px 4px; border-bottom: 1px solid #EAEAEA; text-align: right; font-weight: bold; vertical-align: top; color: #163422;">
+              <td style="padding: 10px 4px; border-bottom: 1px solid #EAEAEA; text-align: right; font-weight: bold; vertical-align: top; color: #8B09CD;">
                 $${(item.price * item.quantity).toFixed(2)} USD
               </td>
             </tr>
@@ -206,17 +206,17 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
           `
               : ""
           }
-          <div style="display: flex; justify-content: space-between; margin-bottom: 6px; color: #163422;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 6px; color: #8B09CD;">
             <span>🏛️ Impuestos de Ley / Sales Tax (8.25%):</span>
             <strong>+$${taxAmount.toFixed(2)} USD</strong>
           </div>
           <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
             <span>Costo de Envío:</span>
-            <strong style="color: #163422;">${deliveryFee > 0 ? `+$${deliveryFee.toFixed(2)} USD` : "Gratis / Incluido"}</strong>
+            <strong style="color: #8B09CD;">${deliveryFee > 0 ? `+$${deliveryFee.toFixed(2)} USD` : "Gratis / Incluido"}</strong>
           </div>
           <div style="border-top: 1px solid #D1D5DB; padding-top: 10px; margin-top: 10px; display: flex; justify-content: space-between; font-size: 16px;">
-            <strong style="color: #163422;">TOTAL PAGADO:</strong>
-            <strong style="color: #163422; font-size: 18px;">$${orderTotal.toFixed(2)} USD</strong>
+            <strong style="color: #8B09CD;">TOTAL PAGADO:</strong>
+            <strong style="color: #8B09CD; font-size: 18px;">$${orderTotal.toFixed(2)} USD</strong>
           </div>
         </div>
 
@@ -232,7 +232,7 @@ export async function createOrder(orderData: any, existingOrderId?: string) {
         </div>
       `;
 
-      const subject = `🌸 Confirmación de Pedido: #${savedOrder.orderId} • Bonbon Flowers Houston`;
+      const subject = `🌸 Confirmación de Pedido: #${savedOrder.orderId} • La Mega Tienda del Colchón`;
 
       const wrappedHtml = wrapInBonbonEmailTemplate({
         title: subject,

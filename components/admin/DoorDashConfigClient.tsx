@@ -135,7 +135,7 @@ export function DoorDashConfigClient({ initialConfig }: DoorDashConfigClientProp
   };
 
   const publicVerificationUrl = config.verificationFileName
-    ? `https://bonbonflowershouston.com/${config.verificationFileName}`
+    ? `https://lamegatiendadelcolchon.com/${config.verificationFileName}`
     : "";
 
   const copyToClipboard = () => {
@@ -237,10 +237,10 @@ export function DoorDashConfigClient({ initialConfig }: DoorDashConfigClientProp
               <span>1. Dirección de Recogida (Pickup)</span>
             </div>
             <p className="text-xs text-stone-600 dark:text-stone-300">
-              Dirección oficial de la boutique en Houston, TX. Indícales la puerta o mostrador de atención.
+              Dirección oficial de la boutique en Barinas, Venezuela. Indícales la puerta o mostrador de atención.
             </p>
             <p className="text-[11px] font-bold text-stone-500 dark:text-stone-400 pt-1">
-              Teléfono: <span className="text-stone-900 dark:text-white font-mono">(346) 739-2730</span>
+              Teléfono: <span className="text-stone-900 dark:text-white font-mono">0414-1584360</span>
             </p>
           </div>
 

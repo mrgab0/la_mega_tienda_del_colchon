@@ -24,7 +24,7 @@ export const ShoppingCartComponent = () => {
       <button 
         onClick={() => setIsOpen(true)}
         aria-label={isSpanish ? "Ver Carrito de Compras" : "View Shopping Cart"}
-        className="fixed bottom-28 sm:bottom-32 right-5 sm:right-6 z-40 p-3.5 sm:p-4 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white rounded-full shadow-[0px_8px_25px_rgba(22,52,34,0.35)] dark:shadow-[0px_8px_25px_rgba(0,0,0,0.6)] border-2 border-white/90 dark:border-[#E6C98B]/50 hover:scale-105 transition-all duration-300 active:scale-95 group"
+        className="fixed bottom-28 sm:bottom-32 right-5 sm:right-6 z-40 p-3.5 sm:p-4 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white rounded-full shadow-[0px_8px_25px_rgba(22,52,34,0.35)] dark:shadow-[0px_8px_25px_rgba(0,0,0,0.6)] border-2 border-white/90 dark:border-[#E6C98B]/50 hover:scale-105 transition-all duration-300 active:scale-95 group"
       >
         <ShoppingCart size={22} className="group-hover:scale-110 transition-transform" />
         {cartItems.length > 0 && (
@@ -76,7 +76,7 @@ export const ShoppingCartComponent = () => {
                                 ✨ {add.name || add.value} {add.price ? `(+$${add.price.toFixed(2)})` : ''}
                               </span>
                               {add.customText && (
-                                <span className="text-[#FF97A4] italic block pl-2 font-semibold">
+                                <span className="text-[#A507FA] italic block pl-2 font-semibold">
                                   💬 "{add.customText}"
                                 </span>
                               )}
@@ -85,7 +85,7 @@ export const ShoppingCartComponent = () => {
                         </div>
                       )}
 
-                      <p className="text-[#FF97A4] font-extrabold mt-1.5">${item.price.toFixed(2)}</p>
+                      <p className="text-[#A507FA] font-extrabold mt-1.5">${item.price.toFixed(2)}</p>
                     </div>
                     <div className="flex items-center gap-3 bg-gray-50 dark:bg-[#1E2620] p-1.5 rounded-lg border border-gray-100 dark:border-white/10">
                       <button 
@@ -115,7 +115,7 @@ export const ShoppingCartComponent = () => {
               <Link 
                 href={isSpanish ? "/es/checkout" : "/checkout"} 
                 onClick={() => setIsOpen(false)}
-                className={`w-full bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-5 rounded-xl font-bold transition-all duration-300 shadow-lg shadow-[#163422]/20 dark:shadow-[0px_4px_25px_rgba(0,0,0,0.6)] flex justify-center items-center gap-2 group ${cartItems.length === 0 ? 'pointer-events-none bg-gray-200 dark:bg-gray-800 text-gray-400 dark:text-gray-600' : ''}`}
+                className={`w-full bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-5 rounded-xl font-bold transition-all duration-300 shadow-lg shadow-[#8B09CD]/20 dark:shadow-[0px_4px_25px_rgba(0,0,0,0.6)] flex justify-center items-center gap-2 group ${cartItems.length === 0 ? 'pointer-events-none bg-gray-200 dark:bg-gray-800 text-gray-400 dark:text-gray-600' : ''}`}
               >
                 {isSpanish ? "Tramitar Pedido" : "Proceed to Checkout"}
                 <span className="transform group-hover:translate-x-1 transition-transform">→</span>

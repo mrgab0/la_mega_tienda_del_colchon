@@ -72,7 +72,7 @@ export function ProductNameSkuInputs({
           value={name}
           onChange={handleNameChange}
           placeholder="Ej: Box Roses Purple and White"
-          className="p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium dark:bg-gray-900 dark:text-white"
+          className="p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium dark:bg-gray-900 dark:text-white"
           required
         />
       </div>
@@ -110,7 +110,7 @@ export function ProductNameSkuInputs({
             value={sku}
             onChange={handleSkuChange}
             placeholder="Ej: bx-rs-prlp-wt"
-            className={`p-3 border rounded-xl w-full focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-mono text-sm dark:bg-gray-900 dark:text-white ${
+            className={`p-3 border rounded-xl w-full focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-mono text-sm dark:bg-gray-900 dark:text-white ${
               !isManuallyEdited && sku ? "border-pink-300 bg-pink-50/20" : ""
             }`}
             required

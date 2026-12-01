@@ -34,7 +34,7 @@ export function AdminVariantManager({ variants, selectedIds = [], onChange }: Ad
   return (
     <div className="space-y-3">
       <div className="flex items-center gap-2 text-xs font-bold text-gray-700 dark:text-gray-300 border-b pb-2 border-gray-100 dark:border-gray-800">
-        <GitMerge size={16} className="text-[#FF97A4]" />
+        <GitMerge size={16} className="text-[#A507FA]" />
         <span>Variantes del Producto (Opcional)</span>
       </div>
       <p className="text-[10px] text-gray-500 mb-2">
@@ -59,13 +59,13 @@ export function AdminVariantManager({ variants, selectedIds = [], onChange }: Ad
                 onClick={() => toggleVariant(variantIdStr)}
                 className={`p-3 rounded-2xl border cursor-pointer transition-all flex items-center justify-between text-xs ${
                   isSelected
-                    ? "bg-pink-50 dark:bg-pink-950/40 border-[#FF97A4] text-[#1A1C1C] dark:text-white shadow-sm"
+                    ? "bg-pink-50 dark:bg-pink-950/40 border-[#A507FA] text-[#1A1C1C] dark:text-white shadow-sm"
                     : "bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-400 hover:border-pink-300"
                 }`}
               >
                 <div className="flex items-center gap-2 overflow-hidden">
                   {isSelected ? (
-                    <CheckSquare size={16} className="text-[#FF97A4] flex-shrink-0" />
+                    <CheckSquare size={16} className="text-[#A507FA] flex-shrink-0" />
                   ) : (
                     <Square size={16} className="text-gray-300 dark:text-gray-700 flex-shrink-0" />
                   )}

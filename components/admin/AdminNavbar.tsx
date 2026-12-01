@@ -132,12 +132,12 @@ export function AdminNavbar({ logoutAction }: AdminNavbarProps) {
           
           <div className="flex items-center gap-2.5">
             <Link href="/admin" className="flex items-center gap-2.5 group">
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 border-[#FF97A4] overflow-hidden flex items-center justify-center bg-pink-50 dark:bg-pink-950/40 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
-                <img src="https://bonbonflowershouston.com/logo.png" alt="Bonbon Flowers Logo" className="w-full h-full object-cover" />
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-2 border-[#A507FA] overflow-hidden flex items-center justify-center bg-pink-50 dark:bg-pink-950/40 shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
+                <img src="/images/logo-mega.jpg" alt="La Mega Tienda del Colchón Logo" className="w-full h-full object-cover" />
               </div>
               <div>
-                <span className="font-serif font-black text-sm sm:text-base text-[#1A1C1C] dark:!text-white block leading-tight group-hover:text-[#FF97A4] transition-colors">
-                  Bonbon Flowers
+                <span className="font-serif font-black text-sm sm:text-base text-[#1A1C1C] dark:!text-white block leading-tight group-hover:text-[#A507FA] transition-colors">
+                  La Mega Tienda del Colchón
                 </span>
                 <span className="text-[9px] font-bold text-gray-500 dark:!text-white/80 uppercase tracking-widest block">
                   Panel de Administración
@@ -176,7 +176,7 @@ export function AdminNavbar({ logoutAction }: AdminNavbarProps) {
               className={`flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-black transition-all shadow-sm border ${
                 isMobileOpen
                   ? "bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white border-gray-400"
-                  : "bg-[#FF97A4] hover:bg-[#ff7e8e] text-white border-pink-400 active:scale-95"
+                  : "bg-[#A507FA] hover:bg-[#ff7e8e] text-white border-pink-400 active:scale-95"
               }`}
             >
               {isMobileOpen ? (
@@ -205,7 +205,7 @@ export function AdminNavbar({ logoutAction }: AdminNavbarProps) {
                 href={item.href}
                 className={`px-3 py-1.5 rounded-xl transition-all duration-150 flex items-center gap-1.5 font-bold border shadow-sm ${
                   isActive
-                    ? "ring-2 ring-[#FF97A4] ring-offset-1 dark:ring-offset-gray-900 font-black scale-[1.02] " + (item.badgeColor || "bg-white dark:bg-gray-800 text-[#8B0024] dark:text-pink-300 border-pink-400")
+                    ? "ring-2 ring-[#A507FA] ring-offset-1 dark:ring-offset-gray-900 font-black scale-[1.02] " + (item.badgeColor || "bg-white dark:bg-gray-800 text-[#8B0024] dark:text-pink-300 border-pink-400")
                     : item.badgeColor
                 }`}
               >
@@ -255,7 +255,7 @@ export function AdminNavbar({ logoutAction }: AdminNavbarProps) {
                   onClick={() => setIsMobileOpen(false)}
                   className={`px-3 py-2.5 rounded-xl transition-all flex items-center gap-2 font-bold border shadow-sm ${
                     isActive
-                      ? "ring-2 ring-[#FF97A4] font-black " + (item.badgeColor || "bg-white dark:bg-gray-800 text-[#8B0024] dark:text-pink-300 border-pink-400")
+                      ? "ring-2 ring-[#A507FA] font-black " + (item.badgeColor || "bg-white dark:bg-gray-800 text-[#8B0024] dark:text-pink-300 border-pink-400")
                       : item.badgeColor
                   }`}
                 >

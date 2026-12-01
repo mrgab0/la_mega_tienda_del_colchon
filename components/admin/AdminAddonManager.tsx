@@ -47,14 +47,14 @@ export function AdminAddonManager({ addons, selectedIds = [], onChange }: AdminA
     <div className="space-y-3">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2 text-xs font-bold text-gray-700 dark:text-gray-300">
-          <Layers size={16} className="text-[#FF97A4]" />
+          <Layers size={16} className="text-[#A507FA]" />
           <span>Adicionales / Complementos disponibles</span>
         </div>
         {addons.length > 0 && (
           <button
             type="button"
             onClick={handleSelectAll}
-            className="text-[11px] font-bold text-[#FF97A4] hover:text-[#B0004A] transition-colors px-2.5 py-1 rounded-lg hover:bg-pink-50 dark:hover:bg-pink-950/30"
+            className="text-[11px] font-bold text-[#A507FA] hover:text-[#B0004A] transition-colors px-2.5 py-1 rounded-lg hover:bg-pink-50 dark:hover:bg-pink-950/30"
           >
             {isAllSelected ? "Deseleccionar todos" : "Seleccionar todos"}
           </button>
@@ -76,19 +76,19 @@ export function AdminAddonManager({ addons, selectedIds = [], onChange }: AdminA
               onClick={() => toggleAddon(addonIdStr)}
               className={`p-3 rounded-2xl border cursor-pointer transition-all flex items-center justify-between text-xs ${
                 isSelected
-                  ? "bg-pink-50 dark:bg-pink-950/40 border-[#FF97A4] text-[#1A1C1C] dark:text-white"
+                  ? "bg-pink-50 dark:bg-pink-950/40 border-[#A507FA] text-[#1A1C1C] dark:text-white"
                   : "bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-400 hover:border-pink-300"
               }`}
             >
               <div className="flex items-center gap-2 overflow-hidden">
                 {isSelected ? (
-                  <CheckSquare size={16} className="text-[#FF97A4] flex-shrink-0" />
+                  <CheckSquare size={16} className="text-[#A507FA] flex-shrink-0" />
                 ) : (
                   <Square size={16} className="text-gray-300 dark:text-gray-700 flex-shrink-0" />
                 )}
                 <span className="font-bold truncate">{addon.name}</span>
               </div>
-              <span className="font-extrabold text-[#FF97A4] ml-2 flex-shrink-0">+${addon.price}</span>
+              <span className="font-extrabold text-[#A507FA] ml-2 flex-shrink-0">+${addon.price}</span>
             </div>
           );
         })}

@@ -38,15 +38,15 @@ export interface WrapTemplateOptions {
 }
 
 /**
- * Obtiene la configuración oficial del remitente de Bonbon Flowers
+ * Obtiene la configuración oficial del remitente de La Mega Tienda del Colchón
  * Prioridad: Base de Datos (SiteConfig) > Variables de Entorno > Defaults de Marca
  */
 export async function getCorporateEmailConfig(): Promise<CorporateEmailConfig> {
-  let senderEmail = "orders@bonbonflowerhouston.com";
-  let senderName = "Bonbon Flowers Houston";
-  let replyTo = "contact@bonbonflowerhouston.com";
+  let senderEmail = "orders@lamegatiendadelcolchon.com";
+  let senderName = "La Mega Tienda del Colchón";
+  let replyTo = "contact@lamegatiendadelcolchon.com";
   let resendApiKey = process.env.RESEND_API_KEY || "";
-  let adminEmails: string[] = ["orders@bonbonflowerhouston.com", "iirockalonso@gmail.com"];
+  let adminEmails: string[] = ["orders@lamegatiendadelcolchon.com", "iirockalonso@gmail.com"];
 
   // Si SMTP_FROM o RESEND_FROM están definidos en variables de entorno, tomarlos
   const envFrom = process.env.RESEND_FROM || process.env.SMTP_FROM || "";
@@ -96,24 +96,24 @@ export async function getCorporateEmailConfig(): Promise<CorporateEmailConfig> {
 }
 
 /**
- * Plantilla visual oficial de alta costura para Bonbon Flowers Houston
- * Diseñada con colores de marca: Verde bosque #163422, Dorado #C5A059, Tipografía Serif
+ * Plantilla visual oficial de alta costura para La Mega Tienda del Colchón
+ * Diseñada con colores de marca: Verde bosque #8B09CD, Dorado #C5A059, Tipografía Serif
  */
 export function wrapInBonbonEmailTemplate({
-  title = "Bonbon Flowers",
-  preheader = "Art Floral • Houston, Texas",
+  title = "La Mega Tienda del Colchón",
+  preheader = "Art Floral • Barinas, Venezuela",
   bodyHtml,
   ctaText,
   ctaUrl,
   showContactFooter = true,
 }: WrapTemplateOptions): string {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://bonbonflowerhouston.com").replace(/\/$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://lamegatiendadelcolchon.com").replace(/\/$/, "");
   const logoUrl = `${siteUrl}/logo.png`;
 
   const ctaButtonHtml = ctaText && ctaUrl
     ? `
       <div style="margin: 28px 0 20px 0; text-align: center;">
-        <a href="${ctaUrl}" target="_blank" style="background-color: #163422; color: #FFFFFF; text-decoration: none; padding: 14px 32px; border-radius: 9999px; font-weight: bold; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; display: inline-block; border: 1px solid #C5A059; box-shadow: 0 4px 14px rgba(22, 52, 34, 0.25);">
+        <a href="${ctaUrl}" target="_blank" style="background-color: #8B09CD; color: #FFFFFF; text-decoration: none; padding: 14px 32px; border-radius: 9999px; font-weight: bold; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; display: inline-block; border: 1px solid #C5A059; box-shadow: 0 4px 14px rgba(22, 52, 34, 0.25);">
           ${ctaText} →
         </a>
       </div>
@@ -144,15 +144,15 @@ export function wrapInBonbonEmailTemplate({
       <table role="presentation" class="email-container" width="100%" cellspacing="0" cellpadding="0" style="max-width: 600px; margin: 0 auto; background-color: #FFFFFF; border-radius: 18px; overflow: hidden; border: 1px solid #EAEAEA;">
         <!-- Cabecera de Lujo Verde Bosque & Oro -->
         <tr>
-          <td style="background: linear-gradient(135deg, #163422 0%, #1B2E22 100%); padding: 26px 30px; text-align: center; border-bottom: 2px solid #C5A059;">
+          <td style="background: linear-gradient(135deg, #8B09CD 0%, #1B2E22 100%); padding: 26px 30px; text-align: center; border-bottom: 2px solid #C5A059;">
             <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
               <tr>
                 <td style="text-align: center;">
                   <a href="${siteUrl}" target="_blank" style="text-decoration: none; display: inline-block;">
-                    <img src="${logoUrl}" alt="Bonbon Flowers Logo" width="56" height="56" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid #D4AF37; display: block; margin: 0 auto 10px auto; object-fit: cover;" />
+                    <img src="${logoUrl}" alt="La Mega Tienda del Colchón Logo" width="56" height="56" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid #D4AF37; display: block; margin: 0 auto 10px auto; object-fit: cover;" />
                   </a>
                   <h1 style="color: #FFFFFF; margin: 0; font-family: Georgia, 'Playfair Display', serif; font-size: 23px; font-weight: 800; letter-spacing: 0.05em;">
-                    Bonbon Flowers
+                    La Mega Tienda del Colchón
                   </h1>
                   <p style="color: #E6C98B; margin: 4px 0 0 0; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: bold;">
                     Art Floral • Houston
@@ -178,13 +178,13 @@ export function wrapInBonbonEmailTemplate({
           <tr>
             <td style="background-color: #0F1210; color: #E6F7F0; padding: 24px 30px; text-align: center; font-size: 11px; border-top: 1px solid rgba(197, 160, 89, 0.2);">
               <p style="margin: 0 0 8px 0; font-weight: bold; color: #D4AF37; letter-spacing: 0.08em; text-transform: uppercase;">
-                Bonbon Flowers • Houston, Texas
+                La Mega Tienda del Colchón • Barinas, Venezuela
               </p>
               <p style="margin: 0 0 10px 0; color: #A3B8AD; line-height: 1.4;">
-                Atención Boutique: <strong>(346) 739-2730</strong> • Same-Day Delivery Metroplex
+                Atención Boutique: <strong>0414-1584360</strong> • Same-Day Delivery Metroplex
               </p>
               <p style="margin: 0; color: #64748B; font-size: 10px;">
-                © ${new Date().getFullYear()} Bonbon Flowers Houston. Todos los derechos reservados.
+                © ${new Date().getFullYear()} La Mega Tienda del Colchón. Todos los derechos reservados.
               </p>
             </td>
           </tr>

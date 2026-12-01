@@ -338,7 +338,7 @@ export default function PapeleraAdminPage() {
             onClick={() => setActiveTab("all")}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all flex items-center gap-2 ${
               activeTab === "all"
-                ? "bg-[#163422] text-white border-[#163422] shadow-sm"
+                ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-sm"
                 : "bg-white dark:bg-[#181922] text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800"
             }`}
           >
@@ -358,7 +358,7 @@ export default function PapeleraAdminPage() {
             onClick={() => setActiveTab("products")}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all flex items-center gap-2 ${
               activeTab === "products"
-                ? "bg-[#FF97A4] text-[#163422] border-pink-300 shadow-sm font-black"
+                ? "bg-[#A507FA] text-[#8B09CD] border-pink-300 shadow-sm font-black"
                 : "bg-white dark:bg-[#181922] text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800"
             }`}
           >
@@ -366,7 +366,7 @@ export default function PapeleraAdminPage() {
             <span
               className={`px-2 py-0.5 rounded-full text-xs font-black ${
                 activeTab === "products"
-                  ? "bg-white/40 text-[#163422]"
+                  ? "bg-white/40 text-[#8B09CD]"
                   : "bg-pink-50 dark:bg-pink-950/60 text-[#B0004A] dark:text-pink-300"
               }`}
             >
@@ -426,7 +426,7 @@ export default function PapeleraAdminPage() {
             placeholder="Buscar por nombre, SKU, asunto..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 rounded-xl text-xs sm:text-sm border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#181922] text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FF97A4] shadow-sm transition-all"
+            className="w-full pl-10 pr-4 py-2 rounded-xl text-xs sm:text-sm border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#181922] text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#A507FA] shadow-sm transition-all"
           />
           {searchTerm && (
             <button
@@ -503,7 +503,7 @@ export default function PapeleraAdminPage() {
         {/* Estados de carga o lista vacía */}
         {loading ? (
           <div className="py-20 text-center space-y-3">
-            <RefreshCw size={32} className="animate-spin text-[#FF97A4] mx-auto" />
+            <RefreshCw size={32} className="animate-spin text-[#A507FA] mx-auto" />
             <p className="text-sm font-bold text-gray-500 dark:text-gray-400">
               Cargando papelera de reciclaje...
             </p>

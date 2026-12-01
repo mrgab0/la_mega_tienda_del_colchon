@@ -18,7 +18,7 @@ export function DeliveryShowcaseBanners() {
             <div className="absolute inset-0 z-0">
               <img
                 src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=1200&auto=format&fit=crop&q=80"
-                alt="Entrega de Ramos Bonbon Flowers Houston"
+                alt="Entrega de Ramos La Mega Tienda del Colchón"
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/30" />
@@ -53,7 +53,7 @@ export function DeliveryShowcaseBanners() {
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <Link
                   href="/rastreo"
-                  className="inline-flex items-center gap-2 bg-white text-stone-900 hover:bg-[#163422] hover:text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-xl active:scale-95"
+                  className="inline-flex items-center gap-2 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-xl active:scale-95"
                 >
                   <span>Rastrear Pedido 📦</span>
                   <ArrowRight size={14} />
@@ -75,7 +75,7 @@ export function DeliveryShowcaseBanners() {
             <div className="absolute inset-0 z-0">
               <img
                 src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=1200&auto=format&fit=crop&q=80"
-                alt="Arreglos Florales Personalizados"
+                alt="Colchones y Descanso Personalizados"
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/30" />
@@ -83,7 +83,7 @@ export function DeliveryShowcaseBanners() {
 
             {/* Badges Superiores */}
             <div className="relative z-10 flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 bg-[#163422] text-white px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider backdrop-blur-md shadow-md border border-[#D4AF37]/50">
+              <span className="inline-flex items-center gap-1.5 bg-[#8B09CD] text-white px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider backdrop-blur-md shadow-md border border-[#D4AF37]/50">
                 <Sparkles size={13} className="text-[#D4AF37]" />
                 <span>Boutique de Lujo</span>
               </span>
@@ -97,7 +97,7 @@ export function DeliveryShowcaseBanners() {
             <div className="relative z-10 space-y-4 max-w-lg">
               <div className="space-y-2">
                 <span className="text-[#E6C98B] text-xs font-black uppercase tracking-[0.2em] block">
-                  Alta Floristería
+                  Descanso Ortopédico
                 </span>
                 <h3 className="font-serif font-black text-3xl sm:text-4xl leading-tight tracking-tight">
                   Diseños Exclusivos Creados a Tu Medida
@@ -109,7 +109,7 @@ export function DeliveryShowcaseBanners() {
 
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <a
-                  href="https://wa.me/13467392730?text=Hola%20Bonbon%20Flowers,%20deseo%20un%20arreglo%20floral%20personalizado"
+                  href="https://wa.me/584141584360?text=Hola%20Bonbon%20Flowers,%20deseo%20un%20arreglo%20floral%20personalizado"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-xl active:scale-95"

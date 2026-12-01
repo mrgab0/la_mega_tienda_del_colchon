@@ -6,41 +6,41 @@ import { revalidatePath } from "next/cache";
 
 const DEFAULT_SITE_CONFIG = {
   key: "global",
-  heroTitle: "Bonbon Flowers Houston",
-  heroSlogan: "Arreglos florales exclusivos y detalles de lujo diseñados para sorprender a quien más amas.",
-  heroButtonText: "Explorar Colección",
-  footerTitle: "Bonbon Flowers Houston",
-  footerSlogan: "Boutique Digital de Alta Floristería • Houston, Texas",
-  footerCopyright: "© 2026 Bonbon Flowers Houston. Todos los derechos reservados.",
+  heroTitle: "La Mega Tienda del Colchón",
+  heroSlogan: "Colchones ortopédicos, pillow top, memory foam y descanso real en Barinas y toda Venezuela.",
+  heroButtonText: "Explorar Colchones",
+  footerTitle: "La Mega Tienda del Colchón",
+  footerSlogan: "Avenida Sucre, Barinas • Confort & Descanso Garantizado",
+  footerCopyright: "© 2026 La Mega Tienda del Colchón. Todos los derechos reservados.",
   productColumnsDesktop: 3,
   productColumnsMobile: 2,
   heroProductMode: "popular",
   heroProductId: "",
   heroPopularCount: 10,
   heroCustomProductIds: [],
-  logoUrl: "https://bonbonflowershouston.com/logo.png",
-  brandSlogan: "Boutique Floral Digital • Houston, Texas",
+  logoUrl: "/images/logo-mega.jpg",
+  brandSlogan: "Avenida Sucre • Barinas, Venezuela",
   menuHomeLabel: "Inicio",
-  menuCatalogLabel: "Colección",
+  menuCatalogLabel: "Colchones",
   menuTrackingLabel: "📦 Rastreo",
   menuAboutLabel: "Nosotros",
   menuContactLabel: "Contacto",
-  primaryColor: "#FF97A4",
+  primaryColor: "#8B09CD",
   enableHeaderSocials: true,
-  facebookUrl: "https://www.facebook.com/bonbon.flowers.2025",
-  instagramUrl: "https://www.instagram.com/bonbonflowers__?stkn=MXBnc3hsbHVlM3psMQ==",
+  facebookUrl: "https://www.facebook.com",
+  instagramUrl: "https://www.instagram.com/lamegatiendadelcolchon/reels/",
   tiktokUrl: "https://tiktok.com",
-  whatsappUrl: "https://wa.me/13467392730",
+  whatsappUrl: "https://wa.me/584141584360",
   enableSocialFeed: true,
-  socialFeedTitle: "Síguenos en Instagram @bonbonflowers__ 📸",
+  socialFeedTitle: "Síguenos en Instagram @lamegatiendadelcolchon 📸",
   socialEmbedHtml: "",
   enableReviewsSection: true,
-  reviewsTitle: "Lo que dicen nuestros clientes en Houston ⭐⭐⭐⭐⭐",
+  reviewsTitle: "Lo que dicen nuestros clientes en Barinas ⭐⭐⭐⭐⭐",
   reviewsRatingScore: "4.9 / 5.0",
   reviewsCountText: "+180 Opiniones Verificadas",
   trustpilotWidgetHtml: "",
   enableCustomIframe: false,
-  customIframeTitle: "Ubicación & Promociones Destacadas",
+  customIframeTitle: "Radio Colchón En Vivo & Ubicación",
   customIframeHtml: "",
   enableChatbot: true,
   chatbotMiniMode: true,
@@ -50,7 +50,7 @@ const DEFAULT_SITE_CONFIG = {
   dialogflowProjectId: "",
   dialogflowLocation: "us-central1",
   dialogflowLanguageCode: "es",
-  dialogflowChatTitle: "Flor • Bonbon Flowers 🌸"
+  dialogflowChatTitle: "Sofía • La Mega Tienda del Colchón 🛏️"
 };
 
 export async function getSiteConfig() {
@@ -143,14 +143,14 @@ export async function updateSiteConfig(formData: FormData) {
     }
 
     // Identidad y Menú
-    const logoUrl = getValue("logoUrl", "https://bonbonflowershouston.com/logo.png");
+    const logoUrl = getValue("logoUrl", "/images/logo-mega.jpg");
     const brandSlogan = getValue("brandSlogan", DEFAULT_SITE_CONFIG.brandSlogan);
     const menuHomeLabel = getValue("menuHomeLabel", DEFAULT_SITE_CONFIG.menuHomeLabel);
     const menuCatalogLabel = getValue("menuCatalogLabel", DEFAULT_SITE_CONFIG.menuCatalogLabel);
     const menuTrackingLabel = getValue("menuTrackingLabel", DEFAULT_SITE_CONFIG.menuTrackingLabel);
     const menuAboutLabel = getValue("menuAboutLabel", DEFAULT_SITE_CONFIG.menuAboutLabel);
     const menuContactLabel = getValue("menuContactLabel", DEFAULT_SITE_CONFIG.menuContactLabel);
-    const primaryColor = getValue("primaryColor", "#FF97A4");
+    const primaryColor = getValue("primaryColor", "#A507FA");
 
     // Redes Sociales en Cabecera (Toggle ON/OFF)
     const enableHeaderSocials = getBool("enableHeaderSocials", true);
@@ -185,7 +185,7 @@ export async function updateSiteConfig(formData: FormData) {
     const dialogflowProjectId = getValue("dialogflowProjectId", "");
     const dialogflowLocation = getValue("dialogflowLocation", "us-central1");
     const dialogflowLanguageCode = getValue("dialogflowLanguageCode", "es");
-    const dialogflowChatTitle = getValue("dialogflowChatTitle", "Bonbon Flowers Virtual Assistant 🌸");
+    const dialogflowChatTitle = getValue("dialogflowChatTitle", "La Mega Tienda del Colchón Virtual Assistant 🌸");
     const mapboxToken = getValue("mapboxToken", "");
 
     await SiteConfig.findOneAndUpdate(

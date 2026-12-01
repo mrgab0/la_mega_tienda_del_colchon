@@ -1,9 +1,6 @@
 import { IProduct as Product } from "@/lib/models/Product";
 
-/**
- * Genera el script JSON-LD para un producto floral (Google Shopping & Rich Snippets).
- */
-export function getProductSchema(product: Product, siteUrl: string = "https://bonbonflowershouston.com") {
+export function getProductSchema(product: Product, siteUrl: string = "https://lamegatiendadelcolchon.com") {
   const schema = {
     "@context": "https://schema.org/",
     "@type": "Product",
@@ -11,18 +8,22 @@ export function getProductSchema(product: Product, siteUrl: string = "https://bo
     "image": product.images || [],
     "description": product.description,
     "sku": product._id ? product._id.toString() : product.slug,
+    "brand": {
+      "@type": "Brand",
+      "name": product.brand || "La Mega Tienda del Colchón"
+    },
     "offers": {
       "@type": "Offer",
       "url": `${siteUrl}/productos/${product.slug}`,
       "priceCurrency": "USD",
       "price": product.price,
       "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stock > 0 
-        ? "https://schema.org/InStock" 
+      "availability": product.stock > 0
+        ? "https://schema.org/InStock"
         : "https://schema.org/OutOfStock",
       "seller": {
-        "@type": "FlowerShop",
-        "name": "Bonbon Flowers Houston"
+        "@type": "Store",
+        "name": "La Mega Tienda del Colchón"
       }
     }
   };
@@ -30,25 +31,22 @@ export function getProductSchema(product: Product, siteUrl: string = "https://bo
   return JSON.stringify(schema);
 }
 
-/**
- * Genera el marcado JSON-LD de Negocio Local / Floristería para Google Maps.
- */
-export function getLocalBusinessSchema(config: any, siteUrl: string = "https://bonbonflowershouston.com") {
+export function getLocalBusinessSchema(config: any, siteUrl: string = "https://lamegatiendadelcolchon.com") {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "FlowerShop",
-    "name": config?.businessName || "Bonbon Flowers Houston",
+    "@type": "FurnitureStore",
+    "name": config?.businessName || "La Mega Tienda del Colchón",
     "image": config?.ogImage || `${siteUrl}/logo.png`,
     "@id": siteUrl,
     "url": siteUrl,
-    "telephone": config?.businessPhone || "+1 (346) 739-2730",
+    "telephone": config?.businessPhone || "+58 414-1584360",
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": config?.businessAddress || "Houston, TX",
-      "addressLocality": config?.businessCity || "Houston, TX",
-      "addressRegion": "TX",
-      "addressCountry": "US"
+      "streetAddress": config?.businessAddress || "Avenida Sucre",
+      "addressLocality": config?.businessCity || "Barinas",
+      "addressRegion": "Barinas",
+      "addressCountry": "VE"
     },
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
@@ -58,20 +56,16 @@ export function getLocalBusinessSchema(config: any, siteUrl: string = "https://b
         "Wednesday",
         "Thursday",
         "Friday",
-        "Saturday",
-        "Sunday"
+        "Saturday"
       ],
-      "opens": "08:00",
-      "closes": "20:00"
+      "opens": "08:30",
+      "closes": "18:00"
     }
   };
 
   return JSON.stringify(schema);
 }
 
-/**
- * Genera el esquema de Migas de Pan (Breadcrumbs) para Google SERP.
- */
 export function getBreadcrumbSchema(items: { name: string; url: string }[]) {
   const schema = {
     "@context": "https://schema.org",
@@ -87,9 +81,6 @@ export function getBreadcrumbSchema(items: { name: string; url: string }[]) {
   return JSON.stringify(schema);
 }
 
-/**
- * Helper para generar Metadata dinámica en Next.js
- */
 export function constructMetadata({
   title,
   description,
@@ -101,11 +92,11 @@ export function constructMetadata({
   image?: string;
   slug?: string;
 }) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bonbonflowershouston.com";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://lamegatiendadelcolchon.com";
   const fullUrl = slug ? `${siteUrl}/${slug}` : siteUrl;
 
   return {
-    title: `${title} | Bonbon Flowers Houston`,
+    title: `${title} | La Mega Tienda del Colchón`,
     description,
     openGraph: {
       title,

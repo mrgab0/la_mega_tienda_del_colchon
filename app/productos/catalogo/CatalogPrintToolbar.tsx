@@ -56,7 +56,7 @@ export function CatalogPrintToolbar({ totalProducts, totalAddons, lang }: Toolba
   };
 
   return (
-    <div className="sticky top-0 z-50 bg-[#163422] text-white shadow-xl border-b border-[#C5A059]/40 print:hidden transition-all">
+    <div className="sticky top-0 z-50 bg-[#8B09CD] text-white shadow-xl border-b border-[#C5A059]/40 print:hidden transition-all">
       <div className="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
         <div className="flex items-center gap-3">
           <Link
@@ -71,7 +71,7 @@ export function CatalogPrintToolbar({ totalProducts, totalAddons, lang }: Toolba
 
           <div className="flex items-center gap-2">
             <span className="font-serif font-bold text-sm tracking-wide text-[#C5A059]">
-              BONBON FLOWERS
+              LA MEGA TIENDA DEL COLCHÓN
             </span>
             <span className="px-2.5 py-0.5 rounded-full bg-white/15 text-[11px] font-mono">
               {totalProducts} {lang === "es" ? "arreglos" : "arrangements"}

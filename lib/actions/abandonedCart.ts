@@ -151,7 +151,7 @@ export async function sendAbandonedCartRecoveryAction(data: {
     }
 
     const emailCfg = await getCorporateEmailConfig();
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://bonbonflowerhouston.com").replace(/\/$/, "");
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://lamegatiendadelcolchon.com").replace(/\/$/, "");
     const recoveryUrl = `${siteUrl}/checkout?recover=${cart.cartToken}`;
 
     const itemsListHtml = cart.items
@@ -162,10 +162,10 @@ export async function sendAbandonedCartRecoveryAction(data: {
             <img src="${item.image || `${siteUrl}/logo.png`}" alt="${item.name}" width="56" height="56" style="width: 56px; height: 56px; object-fit: cover; border-radius: 8px; border: 1px solid #E5E7EB; display: block;" />
           </td>
           <td style="padding: 12px 10px; text-align: left;">
-            <strong style="color: #163422; font-size: 14px; display: block;">${item.name}</strong>
+            <strong style="color: #8B09CD; font-size: 14px; display: block;">${item.name}</strong>
             <span style="font-size: 12px; color: #64748B;">Cantidad: ${item.quantity}</span>
           </td>
-          <td style="padding: 12px 8px; text-align: right; font-weight: bold; color: #163422; font-size: 14px;">
+          <td style="padding: 12px 8px; text-align: right; font-weight: bold; color: #8B09CD; font-size: 14px;">
             $${(item.price * item.quantity).toFixed(2)} USD
           </td>
         </tr>
@@ -175,9 +175,9 @@ export async function sendAbandonedCartRecoveryAction(data: {
 
     const couponHtml = data.customCoupon
       ? `
-      <div style="margin: 20px 0; padding: 16px; background-color: #F0FDF4; border: 1px dashed #163422; border-radius: 12px; text-align: center;">
-        <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #163422; font-weight: bold; display: block; margin-bottom: 4px;">Cortesía Exclusiva</span>
-        <strong style="font-size: 18px; color: #163422; letter-spacing: 2px;">${data.customCoupon}</strong>
+      <div style="margin: 20px 0; padding: 16px; background-color: #F0FDF4; border: 1px dashed #8B09CD; border-radius: 12px; text-align: center;">
+        <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #8B09CD; font-weight: bold; display: block; margin-bottom: 4px;">Cortesía Exclusiva</span>
+        <strong style="font-size: 18px; color: #8B09CD; letter-spacing: 2px;">${data.customCoupon}</strong>
         <p style="margin: 4px 0 0 0; font-size: 11px; color: #4B5563;">Aplica este cupón al finalizar tu pedido para recibir tu beneficio especial.</p>
       </div>
     `
@@ -188,18 +188,18 @@ export async function sendAbandonedCartRecoveryAction(data: {
       : "Hola,";
 
     const bodyHtml = `
-      <p style="font-size: 16px; color: #163422; margin-bottom: 8px;">${customerGreeting}</p>
+      <p style="font-size: 16px; color: #8B09CD; margin-bottom: 8px;">${customerGreeting}</p>
       <p style="font-size: 14px; line-height: 1.6; color: #374151; margin-top: 0;">
-        Notamos que dejaste un arreglo floral exclusivo esperando en tu carrito. Cada uno de nuestros diseños florales y fragancias es confeccionado artesanalmente en Houston para garantizar máxima frescura y distinción.
+        Notamos que dejaste un colchón exclusivo esperando en tu carrito. Cada uno de nuestros diseños florales y fragancias es confeccionado artesanalmente en Houston para garantizar máxima frescura y distinción.
       </p>
 
-      ${data.customMessage ? `<div style="margin: 16px 0; padding: 14px; background: #FAF5FF; border-left: 3px solid #163422; font-size: 13px; color: #1F2937;">${data.customMessage}</div>` : ""}
+      ${data.customMessage ? `<div style="margin: 16px 0; padding: 14px; background: #FAF5FF; border-left: 3px solid #8B09CD; font-size: 13px; color: #1F2937;">${data.customMessage}</div>` : ""}
 
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin: 20px 0; border-collapse: collapse;">
         <thead>
-          <tr style="border-bottom: 2px solid #163422;">
-            <th colspan="2" style="text-align: left; padding: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #163422;">Arreglo Reservado</th>
-            <th style="text-align: right; padding: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #163422;">Subtotal</th>
+          <tr style="border-bottom: 2px solid #8B09CD;">
+            <th colspan="2" style="text-align: left; padding: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #8B09CD;">Arreglo Reservado</th>
+            <th style="text-align: right; padding: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #8B09CD;">Subtotal</th>
           </tr>
         </thead>
         <tbody>
@@ -207,8 +207,8 @@ export async function sendAbandonedCartRecoveryAction(data: {
         </tbody>
         <tfoot>
           <tr>
-            <td colspan="2" style="padding: 14px 8px; text-align: right; font-weight: bold; font-size: 13px; color: #163422;">Total Estimado:</td>
-            <td style="padding: 14px 8px; text-align: right; font-weight: 800; font-size: 17px; color: #163422;">$${cart.subtotal.toFixed(2)} USD</td>
+            <td colspan="2" style="padding: 14px 8px; text-align: right; font-weight: bold; font-size: 13px; color: #8B09CD;">Total Estimado:</td>
+            <td style="padding: 14px 8px; text-align: right; font-weight: 800; font-size: 17px; color: #8B09CD;">$${cart.subtotal.toFixed(2)} USD</td>
           </tr>
         </tfoot>
       </table>
@@ -220,7 +220,7 @@ export async function sendAbandonedCartRecoveryAction(data: {
       </p>
     `;
 
-    const subject = `🌸 Tu arreglo exclusivo te espera en Bonbon Flowers (${cart.items[0]?.name || "Arreglo Floral"})`;
+    const subject = `🌸 Tu arreglo exclusivo te espera en La Mega Tienda del Colchón (${cart.items[0]?.name || "Colchón"})`;
 
     const wrappedHtml = wrapInBonbonEmailTemplate({
       title: subject,

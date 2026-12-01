@@ -25,12 +25,12 @@ export function StaticQrEditor() {
   const [dataType, setDataType] = useState<"url" | "whatsapp" | "phone" | "text" | "wifi">("url");
 
   // Specific data fields
-  const [url, setUrl] = useState("https://bonbonflowerhouston.com");
+  const [url, setUrl] = useState("https://lamegatiendadelcolchon.com");
   
   // WhatsApp fields
   const [waCountry, setWaCountry] = useState("1"); // USA +1
   const [waPhone, setWaPhone] = useState("8329987823");
-  const [waMessage, setWaMessage] = useState("¡Hola Bonbon Flowers! Deseo ordenar un arreglo floral.");
+  const [waMessage, setWaMessage] = useState("¡Hola La Mega Tienda del Colchón! Deseo ordenar un colchón.");
 
   // Phone direct call
   const [phoneNum, setPhoneNum] = useState("+1 (832) 998-7823");
@@ -39,16 +39,16 @@ export function StaticQrEditor() {
   const [plainText, setPlainText] = useState("Con todo mi amor y cariño para ti. De: Tu Admirador Secreto 🌹");
 
   // WiFi credentials
-  const [wifiSsid, setWifiSsid] = useState("BonbonFlowers_Guest");
+  const [wifiSsid, setWifiSsid] = useState("MegaColchon_Guest");
   const [wifiPassword, setWifiPassword] = useState("");
   const [wifiEncryption, setWifiEncryption] = useState<"WPA" | "WEP" | "nopass">("WPA");
 
   // Design Configuration
   const [designConfig, setDesignConfig] = useState<QrDesignConfig>({
     stylePreset: "floral",
-    fgColor: "#163422", // Deep emerald
+    fgColor: "#8B09CD", // Deep emerald
     bgColor: "#FFFFFF",
-    eyeColor: "#FF97A4", // Bonbon signature pink
+    eyeColor: "#A507FA", // Bonbon signature pink
     includeLogo: true, // PALOMITA ACTIVADA POR DEFECTO
     logoUrl: "/logo.png",
     logoSize: 22,
@@ -70,7 +70,7 @@ export function StaticQrEditor() {
         return `tel:${cleanPhone}`;
       }
       case "text": {
-        return plainText || "Bonbon Flowers Houston";
+        return plainText || "La Mega Tienda del Colchón";
       }
       case "wifi": {
         return `WIFI:S:${wifiSsid};T:${wifiEncryption};P:${wifiPassword};;`;
@@ -78,7 +78,7 @@ export function StaticQrEditor() {
       case "url":
       default: {
         let clean = url.trim();
-        if (!clean) return "https://bonbonflowerhouston.com";
+        if (!clean) return "https://lamegatiendadelcolchon.com";
         if (!clean.startsWith("http://") && !clean.startsWith("https://")) {
           clean = "https://" + clean;
         }
@@ -93,15 +93,15 @@ export function StaticQrEditor() {
       setDesignConfig((prev) => ({
         ...prev,
         stylePreset: "floral",
-        fgColor: "#163422",
+        fgColor: "#8B09CD",
         bgColor: "#FFF5F7",
-        eyeColor: "#FF97A4",
+        eyeColor: "#A507FA",
       }));
     } else if (preset === "luxury") {
       setDesignConfig((prev) => ({
         ...prev,
         stylePreset: "luxury",
-        fgColor: "#163422",
+        fgColor: "#8B09CD",
         bgColor: "#FFFFFF",
         eyeColor: "#D4AF37",
       }));
@@ -167,7 +167,7 @@ export function StaticQrEditor() {
               onClick={() => setDataType("url")}
               className={`py-2.5 px-3 rounded-xl text-xs font-bold flex flex-col items-center gap-1 transition-all ${
                 dataType === "url"
-                  ? "bg-[#163422] text-white shadow-md"
+                  ? "bg-[#8B09CD] text-white shadow-md"
                   : "bg-gray-50 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100"
               }`}
             >
@@ -193,7 +193,7 @@ export function StaticQrEditor() {
               onClick={() => setDataType("phone")}
               className={`py-2.5 px-3 rounded-xl text-xs font-bold flex flex-col items-center gap-1 transition-all ${
                 dataType === "phone"
-                  ? "bg-[#163422] text-white shadow-md"
+                  ? "bg-[#8B09CD] text-white shadow-md"
                   : "bg-gray-50 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100"
               }`}
             >
@@ -206,7 +206,7 @@ export function StaticQrEditor() {
               onClick={() => setDataType("text")}
               className={`py-2.5 px-3 rounded-xl text-xs font-bold flex flex-col items-center gap-1 transition-all ${
                 dataType === "text"
-                  ? "bg-[#163422] text-white shadow-md"
+                  ? "bg-[#8B09CD] text-white shadow-md"
                   : "bg-gray-50 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100"
               }`}
             >
@@ -219,7 +219,7 @@ export function StaticQrEditor() {
               onClick={() => setDataType("wifi")}
               className={`py-2.5 px-3 rounded-xl text-xs font-bold flex flex-col items-center gap-1 transition-all ${
                 dataType === "wifi"
-                  ? "bg-[#163422] text-white shadow-md"
+                  ? "bg-[#8B09CD] text-white shadow-md"
                   : "bg-gray-50 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100"
               }`}
             >
@@ -239,16 +239,16 @@ export function StaticQrEditor() {
                   type="text"
                   value={url}
                   onChange={(e) => setUrl(e.target.value)}
-                  placeholder="https://bonbonflowerhouston.com/productos"
-                  className="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  placeholder="https://lamegatiendadelcolchon.com/productos"
+                  className="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
 
                 {/* Quick suggestions */}
                 <div className="flex flex-wrap gap-1.5 mt-2.5">
                   <span className="text-[11px] text-gray-400 self-center">Sugerencias rápidas:</span>
                   {[
-                    { label: "Tienda", val: "https://bonbonflowerhouston.com" },
-                    { label: "Catálogo", val: "https://bonbonflowerhouston.com/productos" },
+                    { label: "Tienda", val: "https://lamegatiendadelcolchon.com" },
+                    { label: "Catálogo", val: "https://lamegatiendadelcolchon.com/productos" },
                     { label: "Instagram", val: "https://instagram.com/bonbonflowershouston" },
                   ].map((sug) => (
                     <button
@@ -276,7 +276,7 @@ export function StaticQrEditor() {
                       value={waCountry}
                       onChange={(e) => setWaCountry(e.target.value)}
                       placeholder="1 (USA)"
-                      className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                      className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -288,7 +288,7 @@ export function StaticQrEditor() {
                       value={waPhone}
                       onChange={(e) => setWaPhone(e.target.value)}
                       placeholder="8329987823"
-                      className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                      className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                     />
                   </div>
                 </div>
@@ -302,7 +302,7 @@ export function StaticQrEditor() {
                     value={waMessage}
                     onChange={(e) => setWaMessage(e.target.value)}
                     placeholder="¡Hola! Me gustaría hacer un pedido personalizado..."
-                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   />
                 </div>
               </div>
@@ -318,7 +318,7 @@ export function StaticQrEditor() {
                   value={phoneNum}
                   onChange={(e) => setPhoneNum(e.target.value)}
                   placeholder="+1 (832) 998-7823"
-                  className="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full px-4 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
               </div>
             )}
@@ -333,7 +333,7 @@ export function StaticQrEditor() {
                   value={plainText}
                   onChange={(e) => setPlainText(e.target.value)}
                   placeholder="Escribe el mensaje o dedicatoria aquí..."
-                  className="w-full px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full px-4 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
               </div>
             )}
@@ -349,7 +349,7 @@ export function StaticQrEditor() {
                     value={wifiSsid}
                     onChange={(e) => setWifiSsid(e.target.value)}
                     placeholder="Nombre del WiFi"
-                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   />
                 </div>
                 <div>
@@ -361,7 +361,7 @@ export function StaticQrEditor() {
                     value={wifiPassword}
                     onChange={(e) => setWifiPassword(e.target.value)}
                     placeholder="Contraseña del WiFi"
-                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                    className="w-full px-3 py-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   />
                 </div>
               </div>
@@ -381,14 +381,14 @@ export function StaticQrEditor() {
                 id: "floral" as QrStylePreset,
                 name: "Romántico Floral",
                 desc: "Puntos suaves & tonos rosados",
-                border: "border-pink-300 hover:border-[#FF97A4]",
+                border: "border-pink-300 hover:border-[#A507FA]",
                 badge: "Recomendado",
               },
               {
                 id: "luxury" as QrStylePreset,
                 name: "Boutique Esmeralda",
                 desc: "Verde bosque & acentos oro",
-                border: "border-emerald-300 hover:border-[#163422]",
+                border: "border-emerald-300 hover:border-[#8B09CD]",
                 badge: "Luxury",
               },
               {
@@ -533,11 +533,11 @@ export function StaticQrEditor() {
                     includeLogo: e.target.checked,
                   }))
                 }
-                className="w-5 h-5 rounded text-[#B0004A] focus:ring-[#FF97A4] border-gray-300 cursor-pointer accent-[#B0004A]"
+                className="w-5 h-5 rounded text-[#B0004A] focus:ring-[#A507FA] border-gray-300 cursor-pointer accent-[#B0004A]"
               />
               <label htmlFor="includeLogoCheck" className="cursor-pointer select-none">
                 <span className="font-bold text-sm text-gray-900 dark:text-gray-100 block">
-                  Incluir Logo Oficial de Bonbon Flowers
+                  Incluir Logo Oficial de La Mega Tienda del Colchón
                 </span>
                 <span className="text-xs text-gray-500 dark:text-gray-400">
                   Añade el logo central enmarcado para un acabado de marca profesional.

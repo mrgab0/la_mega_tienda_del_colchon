@@ -163,7 +163,7 @@ export function translateDeliveryMethod(method?: string, lang: "es" | "en" = "es
 
   const m = method.toLowerCase();
   if (m.includes("pickup") || m.includes("retiro") || m.includes("tienda") || m.includes("boutique")) {
-    return "Boutique Pickup (Houston, TX)";
+    return "Boutique Pickup (Barinas, Venezuela)";
   }
   if (m.includes("express") || m.includes("urgente") || m.includes("mismo día") || m.includes("same day")) {
     return "Same-Day Priority Delivery";
@@ -197,10 +197,10 @@ export function translatePaymentMethod(pm?: string, lang: "es" | "en" = "es"): s
 export function getPosTestOrder(): POSOrderData {
   return {
     orderId: "TEST-STAR-80MM",
-    customerName: "Cliente de Prueba (Bonbon Flowers)",
-    customerPhone: "+1 (346) 739-2730",
-    customerEmail: "info@bonbonflowershouston.com",
-    address: "1000 Main St, Suite 400, Houston, TX 77002",
+    customerName: "Cliente de Prueba (La Mega Tienda del Colchón)",
+    customerPhone: "0414-1584360",
+    customerEmail: "info@lamegatiendadelcolchon.com",
+    address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
     deliveryMethod: "Hand Delivery (Houston Metro)",
     cardMessage: "¡Feliz Aniversario! Que este hermoso arreglo llene su día de amor. Con todo mi cariño. 🌸💖",
     items: [
@@ -261,7 +261,7 @@ export function generate70mmComandaHtml(order: POSOrderData, lang: "es" | "en" =
     })
   );
 
-  // Desglose técnico de productos para floristería
+  // Desglose técnico de productos para tienda de colchones
   const itemsHtml = items
     .map((item, idx) => {
       const addons = item.addons || [];
@@ -475,11 +475,11 @@ export function generate70mmComandaHtml(order: POSOrderData, lang: "es" | "en" =
   <div id="comanda-root">
     <!-- Encabezado de Comanda -->
     <div class="text-center" style="border-bottom: 1.5px solid #000; padding-bottom: 2px; margin-bottom: 2px;">
-      <div class="font-black uppercase" style="font-size: 13px; letter-spacing: 0.5px;">BONBON FLOWERS</div>
+      <div class="font-black uppercase" style="font-size: 13px; letter-spacing: 0.5px;">LA MEGA TIENDA DEL COLCHÓN</div>
       <div class="font-black uppercase" style="font-size: 9.5px; border-top: 1px dashed #000; border-bottom: 1px dashed #000; padding: 1px 0; margin: 1px 0;">
         ${isEn ? "*** WORKSHOP ORDER TICKET (ECO) ***" : "*** COMANDA DE TALLER (ECO-PAPEL) ***"}
       </div>
-      <div style="font-size: 8px; font-weight: bold;">Houston, TX • Tel: (346) 739-2730</div>
+      <div style="font-size: 8px; font-weight: bold;">Barinas, Venezuela • Tel: 0414-1584360</div>
     </div>
 
     <!-- Metadatos de la Orden -->
@@ -553,7 +553,7 @@ export function generate70mmComandaHtml(order: POSOrderData, lang: "es" | "en" =
 
     <!-- Pie de Comanda al Ras -->
     <div class="text-center" style="font-size: 8px; padding-top: 2px; font-weight: bold;">
-      ${isEn ? "*** END OF ORDER TICKET • BONBON FLOWERS ***" : "*** FIN DE COMANDA • BONBON FLOWERS ***"}
+      ${isEn ? "*** END OF ORDER TICKET • LA MEGA TIENDA DEL COLCHÓN ***" : "*** FIN DE COMANDA • LA MEGA TIENDA DEL COLCHÓN ***"}
     </div>
   </div>
 </body>
@@ -615,7 +615,7 @@ export function generateA4InvoiceHtml(order: POSOrderData, lang: "es" | "en" = "
 <html>
 <head>
   <meta charset="utf-8">
-  <title>${isEn ? "Invoice A4" : "Factura A4"} #${order.orderId} - Bonbon Flowers</title>
+  <title>${isEn ? "Invoice A4" : "Factura A4"} #${order.orderId} - La Mega Tienda del Colchón</title>
   <style>
     @page {
       size: letter portrait;
@@ -655,11 +655,11 @@ export function generateA4InvoiceHtml(order: POSOrderData, lang: "es" | "en" = "
 <body>
   <div class="header-box">
     <div>
-      <h1 style="font-size: 24px; font-weight: 800; color: #111827; margin: 0;">Bonbon Flowers Houston</h1>
+      <h1 style="font-size: 24px; font-weight: 800; color: #111827; margin: 0;">La Mega Tienda del Colchón</h1>
       <p style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #db2777; margin: 2px 0 0 0;">High Floral Design Boutique</p>
-      <p style="font-size: 11px; color: #6b7280; margin: 6px 0 0 0;">Houston, Texas & Metropolitan Areas</p>
-      <p style="font-size: 11px; color: #6b7280; margin: 2px 0 0 0;">Tel / WhatsApp: +1 (346) 739-2730</p>
-      <p style="font-size: 11px; color: #6b7280; margin: 2px 0 0 0;">www.bonbonflowershouston.com</p>
+      <p style="font-size: 11px; color: #6b7280; margin: 6px 0 0 0;">Barinas, Venezuela & Metropolitan Areas</p>
+      <p style="font-size: 11px; color: #6b7280; margin: 2px 0 0 0;">Tel / WhatsApp: 0414-1584360</p>
+      <p style="font-size: 11px; color: #6b7280; margin: 2px 0 0 0;">www.lamegatiendadelcolchon.com</p>
     </div>
 
     <div style="text-align: right;">
@@ -690,7 +690,7 @@ export function generateA4InvoiceHtml(order: POSOrderData, lang: "es" | "en" = "
       <div style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: #9ca3af; letter-spacing: 0.5px;">
         ${isEn ? "DELIVERY & PAYMENT" : "DIRECCIÓN & ENTREGA"}
       </div>
-      <div style="font-size: 13px; font-weight: 600; color: #111827; margin-top: 4px;">${order.address || (isEn ? "Boutique Pickup (Houston, TX)" : "Recoger en Tienda / Boutique")}</div>
+      <div style="font-size: 13px; font-weight: 600; color: #111827; margin-top: 4px;">${order.address || (isEn ? "Boutique Pickup (Barinas, Venezuela)" : "Recoger en Tienda / Boutique")}</div>
       <div style="font-size: 11px; color: #6b7280; margin-top: 4px;">
         <strong>${isEn ? "Method:" : "Método:"}</strong> ${translateDeliveryMethod(order.deliveryMethod, lang)}
       </div>
@@ -762,9 +762,9 @@ export function generateA4InvoiceHtml(order: POSOrderData, lang: "es" | "en" = "
 
   <div style="border-top: 1px solid #e5e7eb; margin-top: 30px; padding-top: 16px; text-align: center; font-size: 11px; color: #9ca3af;">
     <p style="font-weight: bold; color: #4b5563; margin: 0;">
-      ${isEn ? "Thank you for choosing Bonbon Flowers Houston for your special moments!" : "¡Gracias por elegir a Bonbon Flowers Houston para sus momentos especiales!"}
+      ${isEn ? "Thank you for choosing La Mega Tienda del Colchón for your special moments!" : "¡Gracias por elegir a La Mega Tienda del Colchón para sus momentos especiales!"}
     </p>
-    <p style="margin: 4px 0 0 0;">Bonbon Flowers Houston • Houston, Texas • www.bonbonflowershouston.com</p>
+    <p style="margin: 4px 0 0 0;">La Mega Tienda del Colchón • Barinas, Venezuela • www.lamegatiendadelcolchon.com</p>
   </div>
 </body>
 </html>`;

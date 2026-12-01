@@ -36,7 +36,7 @@ interface DeliveryMapPickerProps {
   }) => void;
 }
 
-// Coordenadas base de la boutique matriz Bonbon Flowers (Houston, TX)
+// Coordenadas base de la boutique matriz La Mega Tienda del Colchón (Barinas, Venezuela)
 const DEFAULT_STORE_LAT = 29.6521;
 const DEFAULT_STORE_LNG = -95.1706;
 
@@ -209,7 +209,7 @@ export function DeliveryMapPicker({
                   "line-cap": "round",
                 },
                 paint: {
-                  "line-color": "#163422",
+                  "line-color": "#8B09CD",
                   "line-width": 6,
                   "line-opacity": 0.3,
                 },
@@ -224,7 +224,7 @@ export function DeliveryMapPicker({
                   "line-cap": "round",
                 },
                 paint: {
-                  "line-color": "#FF97A4",
+                  "line-color": "#A507FA",
                   "line-width": 4,
                   "line-opacity": 0.95,
                 },
@@ -282,7 +282,7 @@ export function DeliveryMapPicker({
       const storeEl = document.createElement("div");
       storeEl.className = "store-marker-badge";
       storeEl.innerHTML = `
-        <div style="background-color:#163422; border:2px solid #C5A059; color:white; padding:6px; border-radius:9999px; box-shadow:0 4px 12px rgba(0,0,0,0.25); display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Boutique Matriz Bonbon Flowers">
+        <div style="background-color:#8B09CD; border:2px solid #C5A059; color:white; padding:6px; border-radius:9999px; box-shadow:0 4px 12px rgba(0,0,0,0.25); display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Boutique Matriz La Mega Tienda del Colchón">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/>
             <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
@@ -295,7 +295,7 @@ export function DeliveryMapPicker({
         .setLngLat([storeLng, storeLat])
         .setPopup(
           new window.mapboxgl.Popup({ offset: 15 }).setHTML(
-            "<div style='font-family:sans-serif;font-size:11px;font-weight:bold;color:#163422;padding:2px 4px;'>🌸 Bonbon Flowers (Boutique Matriz)</div>"
+            "<div style='font-family:sans-serif;font-size:11px;font-weight:bold;color:#8B09CD;padding:2px 4px;'>🌸 La Mega Tienda del Colchón (Boutique Matriz)</div>"
           )
         )
         .addTo(map);
@@ -303,7 +303,7 @@ export function DeliveryMapPicker({
       // Marcador de Entrega Arrastrable (Rosa Bonbon)
       const deliveryMarker = new window.mapboxgl.Marker({
         draggable: true,
-        color: "#FF97A4",
+        color: "#A507FA",
       })
         .setLngLat([lng, lat])
         .setPopup(
@@ -453,7 +453,7 @@ export function DeliveryMapPicker({
       const cleanInput = rawText.replace(/EE\.?\s*UU\.?/gi, "USA").trim();
       const searchTerms = cleanInput.toLowerCase().includes("houston")
         ? cleanInput
-        : `${cleanInput}, Houston, TX`;
+        : `${cleanInput}, Barinas, Venezuela`;
 
       const url = `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(
         searchTerms
@@ -601,7 +601,7 @@ export function DeliveryMapPicker({
       {/* Cabecera del Módulo */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 border-b pb-3 border-gray-200 dark:border-gray-800">
         <label className="text-xs font-extrabold uppercase tracking-wider text-gray-900 dark:text-white flex items-center gap-1.5">
-          <MapPin size={16} className="text-[#FF97A4]" /> Dirección y Ubicación Satelital para Entrega
+          <MapPin size={16} className="text-[#A507FA]" /> Dirección y Ubicación Satelital para Entrega
         </label>
 
         <button
@@ -635,8 +635,8 @@ export function DeliveryMapPicker({
                 handleForwardGeocode();
               }
             }}
-            placeholder="Ej: 5085 Westheimer Rd, Houston, TX 77056 o The Galleria"
-            className="w-full p-3.5 pr-28 border border-gray-300 dark:border-gray-700 rounded-2xl text-sm font-semibold text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FF97A4] shadow-sm"
+            placeholder="Ej: 5085 Westheimer Rd, Barinas, Venezuela 77056 o The Galleria"
+            className="w-full p-3.5 pr-28 border border-gray-300 dark:border-gray-700 rounded-2xl text-sm font-semibold text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#A507FA] shadow-sm"
             required
             autoComplete="off"
           />
@@ -664,7 +664,7 @@ export function DeliveryMapPicker({
             >
               {searching ? (
                 <>
-                  <Loader2 size={13} className="animate-spin text-[#FF97A4]" />
+                  <Loader2 size={13} className="animate-spin text-[#A507FA]" />
                   <span>Buscando</span>
                 </>
               ) : (
@@ -682,7 +682,7 @@ export function DeliveryMapPicker({
           <div className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-2xl overflow-hidden divide-y divide-gray-100 dark:divide-gray-800">
             <div className="p-2 bg-gray-50 dark:bg-gray-800/60 flex items-center justify-between text-[10px] font-bold text-gray-500 uppercase tracking-wider px-3">
               <span className="flex items-center gap-1">
-                <Sparkles size={11} className="text-[#FF97A4]" /> Sugerencias de Houston & TX
+                <Sparkles size={11} className="text-[#A507FA]" /> Sugerencias de Houston & TX
               </span>
               <span>Mapbox Places</span>
             </div>
@@ -699,7 +699,7 @@ export function DeliveryMapPicker({
                     onClick={() => handleSelectSuggestion(item)}
                     className="w-full text-left p-3 hover:bg-pink-50/70 dark:hover:bg-pink-950/30 transition-colors flex items-start gap-2.5 cursor-pointer group"
                   >
-                    <div className="p-1.5 bg-gray-100 dark:bg-gray-800 group-hover:bg-[#FF97A4]/20 rounded-lg text-gray-600 dark:text-gray-300 group-hover:text-[#B0004A] dark:group-hover:text-[#FF97A4] transition-colors mt-0.5">
+                    <div className="p-1.5 bg-gray-100 dark:bg-gray-800 group-hover:bg-[#A507FA]/20 rounded-lg text-gray-600 dark:text-gray-300 group-hover:text-[#B0004A] dark:group-hover:text-[#A507FA] transition-colors mt-0.5">
                       <MapPin size={14} />
                     </div>
                     <div className="flex-1 min-w-0">
@@ -763,7 +763,7 @@ export function DeliveryMapPicker({
                 className="absolute inset-0 w-full h-full object-cover opacity-60"
               />
               <div className="relative z-10 bg-white/90 dark:bg-black/80 px-4 py-2.5 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-lg flex items-center gap-2 text-xs font-bold text-gray-800 dark:text-white">
-                <Loader2 size={15} className="animate-spin text-[#FF97A4]" />
+                <Loader2 size={15} className="animate-spin text-[#A507FA]" />
                 <span>Cargando mapa satelital de alta resolución...</span>
               </div>
             </div>
@@ -772,7 +772,7 @@ export function DeliveryMapPicker({
           {/* Badges de Información Flotante sobre el Mapa */}
           <div className="absolute top-3 left-3 flex flex-col gap-1.5 pointer-events-none">
             <div className="bg-white/95 dark:bg-gray-900/95 text-gray-900 dark:text-white backdrop-blur-md px-3 py-1.5 rounded-full border border-gray-200 dark:border-gray-700 shadow-md flex items-center gap-1.5 text-[11px] font-black">
-              <Compass size={13} className="text-[#FF97A4]" />
+              <Compass size={13} className="text-[#A507FA]" />
               <span>
                 {distanceMiles > 0
                   ? `📍 ${distanceMiles} Mi (Ruta vehicular Mapbox)`
@@ -784,17 +784,17 @@ export function DeliveryMapPicker({
           {/* Leyenda de pines en la esquina inferior */}
           <div className="absolute bottom-3 left-3 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-gray-200 dark:border-gray-700 shadow-md flex items-center gap-3 text-[10px] font-bold text-gray-700 dark:text-gray-300 pointer-events-none">
             <span className="flex items-center gap-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#163422] border border-[#C5A059]"></span> Boutique Matriz
+              <span className="w-2.5 h-2.5 rounded-full bg-[#8B09CD] border border-[#C5A059]"></span> Boutique Matriz
             </span>
             <span className="flex items-center gap-1">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#FF97A4]"></span> Destino (Arrastrable)
+              <span className="w-2.5 h-2.5 rounded-full bg-[#A507FA]"></span> Destino (Arrastrable)
             </span>
           </div>
         </div>
 
         {/* Instrucción asistencial para entregas sorpresa y departamentos */}
         <div className="flex items-start gap-2 p-2.5 bg-pink-50/50 dark:bg-pink-950/20 rounded-xl border border-pink-100 dark:border-pink-900/30 text-[11px] font-medium text-gray-700 dark:text-gray-300">
-          <span className="text-[#FF97A4] font-bold text-sm">💡</span>
+          <span className="text-[#A507FA] font-bold text-sm">💡</span>
           <div>
             <strong className="text-gray-900 dark:text-white">Pin de Alta Precisión:</strong> Puedes arrastrar libremente el marcador rosa en el mapa para ubicar la caseta de acceso, entrada principal del hospital o portón de condominios.
           </div>

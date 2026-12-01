@@ -385,7 +385,7 @@ function CheckoutContent() {
                     <button
                       type="button"
                       onClick={() => setIsBioModalOpen(true)}
-                      className="bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all shadow-sm flex items-center gap-1.5 hover:scale-105 active:scale-95"
+                      className="bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all shadow-sm flex items-center gap-1.5 hover:scale-105 active:scale-95"
                     >
                       <Fingerprint size={14} />
                       <span>Ingresar con Huella 👆</span>
@@ -398,7 +398,7 @@ function CheckoutContent() {
                       value={name} 
                       onChange={(e) => setName(e.target.value)} 
                       placeholder="Nombre y Apellido Completo *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                     <input 
@@ -407,7 +407,7 @@ function CheckoutContent() {
                       value={email} 
                       onChange={(e) => setEmail(e.target.value)} 
                       placeholder="Correo Electrónico del Cliente *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                     <input 
@@ -415,7 +415,7 @@ function CheckoutContent() {
                       value={phone} 
                       onChange={(e) => setPhone(e.target.value)} 
                       placeholder="Teléfono / WhatsApp de Contacto *" 
-                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                      className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                       required 
                     />
                     <DeliveryMapPicker
@@ -431,22 +431,22 @@ function CheckoutContent() {
                 {/* 1.5 Mensaje para la Tarjeta de Dedicatoria Incluida */}
                 <div className="space-y-3 bg-pink-50/60 dark:bg-pink-950/20 p-4 rounded-2xl border border-pink-100/80 dark:border-pink-900/30">
                   <div className="flex justify-between items-center">
-                    <h2 className="text-xs font-bold uppercase tracking-wider text-[#FF97A4] flex items-center gap-1.5">
-                      <Heart size={14} className="text-[#FF97A4] fill-[#FF97A4]" /> Tarjeta de Dedicatoria Impresa (Gratis Incluida)
+                    <h2 className="text-xs font-bold uppercase tracking-wider text-[#A507FA] flex items-center gap-1.5">
+                      <Heart size={14} className="text-[#A507FA] fill-[#A507FA]" /> Tarjeta de Dedicatoria Impresa (Gratis Incluida)
                     </h2>
-                    <span className="bg-[#FF97A4] text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase">
+                    <span className="bg-[#A507FA] text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase">
                       Incluido 🎁
                     </span>
                   </div>
                   <p className="text-xs text-gray-500 dark:text-stone-400 font-medium leading-relaxed">
-                    Escribe a continuación el mensaje especial que deseas que imprimamos en la tarjeta de regalo de tu arreglo floral:
+                    Escribe a continuación el mensaje especial que deseas que imprimamos en la tarjeta de regalo de tu colchón:
                   </p>
                   <textarea
                     name="cardMessage"
                     value={cardMessage}
                     onChange={(e) => setCardMessage(e.target.value)}
                     placeholder="Ej: ¡Feliz Cumpleaños María! Deseo que este día esté lleno de amor y alegría. Con todo mi cariño, Carlos. ❤️"
-                    className="w-full p-3.5 border border-pink-200 dark:border-pink-900/50 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#FF97A4] h-24 bg-white dark:bg-gray-900 text-gray-900 dark:text-white placeholder:text-gray-400"
+                    className="w-full p-3.5 border border-pink-200 dark:border-pink-900/50 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#A507FA] h-24 bg-white dark:bg-gray-900 text-gray-900 dark:text-white placeholder:text-gray-400"
                   />
                 </div>
 
@@ -456,7 +456,7 @@ function CheckoutContent() {
                     <h2 className="text-sm font-bold uppercase tracking-wider text-gray-500">
                       2. Opción y Horario de Entrega
                     </h2>
-                    <span className="text-xs font-bold text-[#FF97A4]">{deliveryOptionsList.length} opciones disponibles</span>
+                    <span className="text-xs font-bold text-[#A507FA]">{deliveryOptionsList.length} opciones disponibles</span>
                   </div>
 
                   <div className="grid grid-cols-1 gap-2.5 max-h-[380px] overflow-y-auto pr-1">
@@ -471,19 +471,19 @@ function CheckoutContent() {
                           onClick={() => setSelectedDelivery(option)}
                           className={`relative flex items-center justify-between p-4 border-2 rounded-2xl cursor-pointer transition-all ${
                             isSelected
-                              ? "border-[#FF97A4] bg-[#FF97A4]/5 shadow-sm"
+                              ? "border-[#A507FA] bg-[#A507FA]/5 shadow-sm"
                               : "border-gray-100 dark:border-stone-800 hover:border-gray-200 dark:hover:border-stone-700 bg-white dark:bg-[#181922]"
                           }`}
                         >
                           <div className="flex items-center gap-3.5">
-                            <div className={`p-2.5 rounded-xl ${isSelected ? "bg-[#FF97A4] text-white" : "bg-gray-100 dark:bg-stone-800 text-gray-500 dark:text-stone-300"}`}>
+                            <div className={`p-2.5 rounded-xl ${isSelected ? "bg-[#A507FA] text-white" : "bg-gray-100 dark:bg-stone-800 text-gray-500 dark:text-stone-300"}`}>
                               <IconComponent size={20} />
                             </div>
                             <div>
                               <div className="flex items-center gap-2">
                                 <span className="font-bold text-sm text-[#1A1C1C] dark:text-white">{option.title}</span>
                                 {option.badge && (
-                                  <span className="bg-[#163422] text-white text-[9px] font-black px-2.5 py-0.5 rounded-full uppercase shadow-sm border border-[#D4AF37]/50">
+                                  <span className="bg-[#8B09CD] text-white text-[9px] font-black px-2.5 py-0.5 rounded-full uppercase shadow-sm border border-[#D4AF37]/50">
                                     {option.badge}
                                   </span>
                                 )}
@@ -503,7 +503,7 @@ function CheckoutContent() {
                           </div>
 
                           <div className="text-right flex-shrink-0 ml-3">
-                            <span suppressHydrationWarning className={`text-sm font-extrabold block ${optionPrice > 0 ? "text-[#FF97A4]" : "text-green-600"}`}>
+                            <span suppressHydrationWarning className={`text-sm font-extrabold block ${optionPrice > 0 ? "text-[#A507FA]" : "text-green-600"}`}>
                               {option.id === "pickup"
                                 ? "Gratis"
                                 : optionPrice > 0
@@ -513,7 +513,7 @@ function CheckoutContent() {
                                     : "$0.00 USD"}
                             </span>
                             {isSelected && (
-                              <CheckCircle2 size={18} className="text-[#FF97A4] ml-auto mt-1" />
+                              <CheckCircle2 size={18} className="text-[#A507FA] ml-auto mt-1" />
                             )}
                           </div>
                         </label>
@@ -534,7 +534,7 @@ function CheckoutContent() {
                         key={method.id} 
                         className={`relative flex flex-col items-center p-3.5 border-2 rounded-2xl cursor-pointer transition-all ${
                           selectedPayment === method.id
-                            ? 'border-[#FF97A4] bg-[#FF97A4]/5 shadow-sm'
+                            ? 'border-[#A507FA] bg-[#A507FA]/5 shadow-sm'
                             : 'border-gray-100 dark:border-stone-800 hover:border-gray-200 dark:hover:border-stone-700 bg-white dark:bg-[#181922]'
                         }`}
                       >
@@ -579,7 +579,7 @@ function CheckoutContent() {
                                 <button
                                   type="button"
                                   onClick={() => handleCopyText(detailToCopy)}
-                                  className="bg-white dark:bg-stone-800 border dark:border-stone-700 text-gray-700 dark:text-stone-200 hover:text-[#FF97A4] hover:border-[#FF97A4] px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
+                                  className="bg-white dark:bg-stone-800 border dark:border-stone-700 text-gray-700 dark:text-stone-200 hover:text-[#A507FA] hover:border-[#A507FA] px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shadow-sm"
                                 >
                                   <Copy size={13} />
                                   <span>{copiedText === detailToCopy ? "¡Copiado! ✓" : "Copiar Datos"}</span>
@@ -602,7 +602,7 @@ function CheckoutContent() {
                                   href={cfg.linkUrl}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-2 bg-[#1A1C1C] dark:bg-[#163422] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#FF97A4] dark:hover:bg-[#1E432C] transition-colors shadow-sm"
+                                  className="inline-flex items-center gap-2 bg-[#1A1C1C] dark:bg-[#8B09CD] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 px-5 py-2.5 rounded-full text-xs font-bold hover:bg-[#A507FA] dark:hover:bg-[#1E432C] transition-colors shadow-sm"
                                 >
                                   <span>Pagar vía {cfg.title}</span>
                                   <ExternalLink size={14} />
@@ -637,7 +637,7 @@ function CheckoutContent() {
                   <input 
                     name="paymentRef" 
                     placeholder={selectedPayment === 'efectivo' ? "No requerido para pago en efectivo" : "Número o Código de Referencia de Pago *"} 
-                    className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
+                    className="w-full p-3.5 border border-gray-300 dark:border-gray-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA] font-medium text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400" 
                     disabled={selectedPayment === 'efectivo'}
                     required={selectedPayment !== 'efectivo'}
                   />
@@ -646,7 +646,7 @@ function CheckoutContent() {
                 <button 
                   type="submit" 
                   disabled={loading || cartItems.length === 0} 
-                  className="w-full bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-4 rounded-full font-bold transition-all shadow-lg shadow-[#163422]/20 dark:shadow-[0px_4px_25px_rgba(0,0,0,0.6)] disabled:bg-gray-300 dark:disabled:bg-gray-800 disabled:text-gray-500 text-base flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99]"
+                  className="w-full bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-4 rounded-full font-bold transition-all shadow-lg shadow-[#8B09CD]/20 dark:shadow-[0px_4px_25px_rgba(0,0,0,0.6)] disabled:bg-gray-300 dark:disabled:bg-gray-800 disabled:text-gray-500 text-base flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99]"
                 >
                   {loading ? "Procesando Orden..." : `Confirmar Pedido - $${finalTotal.toFixed(2)} USD`}
                 </button>
@@ -672,12 +672,12 @@ function CheckoutContent() {
                           <div className="mt-1 space-y-1 border-t border-gray-100 dark:border-stone-800 pt-1">
                             {item.addons.map((add: any, idx: number) => (
                               <div key={idx} className="text-[10px]">
-                                <span className="block text-[#FF97A4] font-bold">
+                                <span className="block text-[#A507FA] font-bold">
                                   ✨ {add.name || add.value} {add.price ? `(+$${add.price.toFixed(2)})` : ''}
                                 </span>
                                 {add.customText ? (
                                   <div className="bg-pink-50 dark:bg-pink-950/40 p-1.5 rounded-md text-gray-800 dark:text-stone-200 font-medium my-0.5 border border-pink-100 dark:border-pink-900/40 flex items-start gap-1">
-                                    <MessageSquare size={11} className="text-[#FF97A4] flex-shrink-0 mt-0.5" />
+                                    <MessageSquare size={11} className="text-[#A507FA] flex-shrink-0 mt-0.5" />
                                     <span><em>"{add.customText}"</em></span>
                                   </div>
                                 ) : (
@@ -686,7 +686,7 @@ function CheckoutContent() {
                                       type="text"
                                       placeholder="Añadir dedicatoria para este adicional..."
                                       onChange={(e) => updateAddonCustomText(item.id, add.addonId, e.target.value)}
-                                      className="mt-0.5 p-1 text-[9px] border rounded w-full focus:outline-none focus:ring-1 focus:ring-[#FF97A4] bg-white dark:bg-stone-900 border-gray-300 dark:border-stone-700 text-stone-900 dark:text-white"
+                                      className="mt-0.5 p-1 text-[9px] border rounded w-full focus:outline-none focus:ring-1 focus:ring-[#A507FA] bg-white dark:bg-stone-900 border-gray-300 dark:border-stone-700 text-stone-900 dark:text-white"
                                     />
                                   )
                                 )}
@@ -704,7 +704,7 @@ function CheckoutContent() {
               {/* CAJA DE CUPÓN DE DESCUENTO */}
               <div className="pt-4 border-t border-gray-100 dark:border-stone-800 space-y-3">
                 <label className="text-xs font-bold text-gray-500 uppercase tracking-wider flex items-center gap-1.5">
-                  <Ticket size={14} className="text-[#FF97A4]" /> ¿Tienes un Cupón de Descuento?
+                  <Ticket size={14} className="text-[#A507FA]" /> ¿Tienes un Cupón de Descuento?
                 </label>
 
                 {couponSuccess && (
@@ -727,12 +727,12 @@ function CheckoutContent() {
                     value={couponInput}
                     onChange={(e) => setCouponInput(e.target.value)}
                     placeholder="Ej: INAUGURACION, BIENVENIDA"
-                    className="flex-1 p-2.5 border border-gray-300 dark:border-gray-700 rounded-xl text-xs uppercase font-bold focus:outline-none focus:ring-2 focus:ring-[#FF97A4] text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400"
+                    className="flex-1 p-2.5 border border-gray-300 dark:border-gray-700 rounded-xl text-xs uppercase font-bold focus:outline-none focus:ring-2 focus:ring-[#A507FA] text-gray-900 dark:text-white bg-white dark:bg-gray-900 placeholder:text-gray-400"
                   />
                   <button
                     type="button"
                     onClick={handleApplyCoupon}
-                    className="bg-[#1A1C1C] dark:bg-stone-800 text-white px-4 py-2.5 rounded-xl text-xs font-bold hover:bg-[#FF97A4] dark:hover:bg-[#FF97A4] transition-colors"
+                    className="bg-[#1A1C1C] dark:bg-stone-800 text-white px-4 py-2.5 rounded-xl text-xs font-bold hover:bg-[#A507FA] dark:hover:bg-[#A507FA] transition-colors"
                   >
                     Aplicar
                   </button>
@@ -764,14 +764,14 @@ function CheckoutContent() {
 
                 <div className="flex justify-between text-gray-600 dark:text-stone-300 font-medium">
                   <span>Entrega {selectedDelivery ? `(${selectedDelivery.title})` : "(Por seleccionar)"}</span>
-                  <span className={`font-bold ${deliveryFee > 0 ? "text-[#FF97A4]" : "text-gray-800 dark:text-white"}`}>
+                  <span className={`font-bold ${deliveryFee > 0 ? "text-[#A507FA]" : "text-gray-800 dark:text-white"}`}>
                     {selectedDelivery ? (deliveryFee > 0 ? `+$${deliveryFee.toFixed(2)}` : "Gratis") : "$0.00"}
                   </span>
                 </div>
 
                 <div className="border-t border-gray-200 dark:border-stone-800 pt-3 flex justify-between font-extrabold text-xl text-[#1A1C1C] dark:text-white">
                   <span>Total Final</span>
-                  <span className="text-[#FF97A4]">${finalTotal.toFixed(2)} USD</span>
+                  <span className="text-[#A507FA]">${finalTotal.toFixed(2)} USD</span>
                 </div>
               </div>
             </div>
@@ -800,7 +800,7 @@ export default function CheckoutPage() {
       fallback={
         <div className="min-h-screen bg-[#F9F9F9] flex items-center justify-center">
           <div className="text-center space-y-3">
-            <div className="w-8 h-8 border-2 border-[#163422] border-t-transparent rounded-full animate-spin mx-auto" />
+            <div className="w-8 h-8 border-2 border-[#8B09CD] border-t-transparent rounded-full animate-spin mx-auto" />
             <p className="text-sm font-medium text-gray-500">Cargando checkout seguro...</p>
           </div>
         </div>

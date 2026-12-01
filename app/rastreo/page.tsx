@@ -96,7 +96,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
         <div className="container mx-auto px-4 md:px-6 max-w-3xl space-y-8">
           {/* Header de Rastreo con Soporte Bilingüe */}
           <div className="text-center space-y-3">
-            <span className="bg-pink-100 dark:bg-pink-950/60 text-[#933c4f] dark:text-[#FF97A4] text-xs font-black uppercase tracking-[0.2em] px-4 py-1.5 rounded-full border border-pink-200 dark:border-pink-900/50 inline-block shadow-sm">
+            <span className="bg-pink-100 dark:bg-pink-950/60 text-[#933c4f] dark:text-[#A507FA] text-xs font-black uppercase tracking-[0.2em] px-4 py-1.5 rounded-full border border-pink-200 dark:border-pink-900/50 inline-block shadow-sm">
               {isEn ? "Real-Time Order Tracking" : "Seguimiento en Tiempo Real"}
             </span>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-sans font-black tracking-tight text-stone-900 dark:text-white">
@@ -126,7 +126,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                       ? "E.g. BNBNFH-94812-1 or your phone number"
                       : "Ej: BNBNFH-94812-1 o tu número de teléfono"
                   }
-                  className="w-full pl-11 pr-4 py-3.5 border rounded-2xl text-sm font-bold text-stone-900 dark:text-white bg-white dark:bg-[#181922] placeholder:text-gray-400 dark:placeholder:text-gray-500 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full pl-11 pr-4 py-3.5 border rounded-2xl text-sm font-bold text-stone-900 dark:text-white bg-white dark:bg-[#181922] placeholder:text-gray-400 dark:placeholder:text-gray-500 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
               </div>
@@ -134,7 +134,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
               <button
                 type="submit"
                 disabled={loading}
-                className="bg-[#FF97A4] hover:bg-[#B0004A] text-white px-8 py-3.5 rounded-2xl font-bold text-sm transition-all shadow-md flex items-center justify-center gap-2 disabled:bg-gray-400 cursor-pointer"
+                className="bg-[#A507FA] hover:bg-[#B0004A] text-white px-8 py-3.5 rounded-2xl font-bold text-sm transition-all shadow-md flex items-center justify-center gap-2 disabled:bg-gray-400 cursor-pointer"
               >
                 {loading
                   ? isEn
@@ -202,7 +202,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                       {isEn ? "Order ID:" : "ID de Orden:"} {order.orderId || order._id}
                     </span>
                     <h3 className="text-lg font-bold text-[#1A1C1C] dark:text-white flex items-center gap-2">
-                      <User size={16} className="text-[#FF97A4]" />
+                      <User size={16} className="text-[#A507FA]" />
                       <span>{order.customerName}</span>
                     </h3>
                   </div>
@@ -236,7 +236,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                         ? "Progreso de Retiro en Boutique 🏪"
                         : "Progreso de Envío a Domicilio 🚚"}
                     </h4>
-                    <span className="text-xs font-bold text-[#FF97A4]">
+                    <span className="text-xs font-bold text-[#A507FA]">
                       {isEn
                         ? `Step ${currentStep + 1} of 4`
                         : `Paso ${currentStep + 1} de 4`}
@@ -254,7 +254,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                           <div
                             className={`w-11 h-11 mx-auto rounded-2xl flex items-center justify-center font-bold text-xs transition-all ${
                               isCurrent
-                                ? "bg-[#FF97A4] text-white ring-4 ring-[#FF97A4]/20 scale-105 shadow-md"
+                                ? "bg-[#A507FA] text-white ring-4 ring-[#A507FA]/20 scale-105 shadow-md"
                                 : isDone
                                 ? "bg-emerald-600 text-white"
                                 : "bg-gray-100 dark:bg-gray-800 text-gray-400"
@@ -296,15 +296,15 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                     </span>
                     <p className="text-xs font-bold text-gray-900 dark:text-white flex items-start gap-1.5">
                       {isPickup ? (
-                        <Store size={15} className="text-[#FF97A4] flex-shrink-0 mt-0.5" />
+                        <Store size={15} className="text-[#A507FA] flex-shrink-0 mt-0.5" />
                       ) : (
-                        <MapPin size={15} className="text-[#FF97A4] flex-shrink-0 mt-0.5" />
+                        <MapPin size={15} className="text-[#A507FA] flex-shrink-0 mt-0.5" />
                       )}
                       <span>
                         {isPickup
                           ? isEn
-                            ? "Bonbon Flowers Houston Boutique • Houston, TX"
-                            : "Boutique Bonbon Flowers Houston • Houston, TX"
+                            ? "La Mega Tienda del Colchón Boutique • Barinas, Venezuela"
+                            : "Boutique La Mega Tienda del Colchón • Barinas, Venezuela"
                           : order.address ||
                             (isEn ? "Registered Delivery Address" : "Dirección registrada")}
                       </span>
@@ -322,11 +322,11 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                   </div>
                 </div>
 
-                {/* Arreglos Florales Solicitados */}
+                {/* Colchones y Descanso Solicitados */}
                 {order.items && order.items.length > 0 && (
                   <div className="p-4 bg-gray-50/70 dark:bg-gray-900/60 rounded-2xl border border-gray-100 dark:border-gray-800 space-y-2">
                     <span className="text-[10px] font-black uppercase text-gray-700 dark:text-gray-300 tracking-wider block flex items-center gap-1">
-                      <Gift size={13} className="text-[#FF97A4]" />{" "}
+                      <Gift size={13} className="text-[#A507FA]" />{" "}
                       {isEn ? "Floral Arrangements & Order Items:" : "Arreglos e Ítems del Pedido:"}
                     </span>
                     <div className="space-y-1 text-xs">
@@ -353,7 +353,7 @@ export default function RastreoPedidoPage({ initialLocale }: RastreoPedidoPagePr
                   />
 
                   <a
-                    href={`https://wa.me/13467392730?text=${encodeURIComponent(
+                    href={`https://wa.me/584141584360?text=${encodeURIComponent(
                       isEn
                         ? `Hello! I would like to check the status of my order ID: ${order.orderId || order._id}`
                         : `¡Hola! Quisiera consultar el estado actual de mi pedido ID: ${order.orderId || order._id}`

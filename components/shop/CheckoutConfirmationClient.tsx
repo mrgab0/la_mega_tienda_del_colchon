@@ -50,15 +50,15 @@ export function CheckoutConfirmationClient({
         </h2>
         <p className="text-gray-500 dark:text-stone-400 text-sm mb-6 max-w-md mx-auto">
           {isEn
-            ? "Your order has been received. Thank you for choosing Bonbon Flowers Houston."
-            : "Pronto recibirás tu pedido. Gracias por elegir Bonbon Flowers Houston."}
+            ? "Your order has been received. Thank you for choosing La Mega Tienda del Colchón."
+            : "Pronto recibirás tu pedido. Gracias por elegir La Mega Tienda del Colchón."}
         </p>
 
         <div className="bg-gray-50 dark:bg-stone-900/90 border border-gray-100 dark:border-stone-800 p-4 rounded-2xl mb-6">
           <p className="text-xs text-gray-500 dark:text-stone-400 uppercase tracking-widest font-bold">
             {isEn ? "Order Number" : "Número de Pedido"}
           </p>
-          <p className="text-2xl font-mono font-black text-[#D81B60] dark:text-[#FF97A4] mt-1">
+          <p className="text-2xl font-mono font-black text-[#D81B60] dark:text-[#A507FA] mt-1">
             {orderId}
           </p>
         </div>
@@ -77,7 +77,7 @@ export function CheckoutConfirmationClient({
 
         <div className="flex flex-col gap-3">
           <a
-            href={`https://wa.me/13467392730?text=${encodeURIComponent(waText)}`}
+            href={`https://wa.me/584141584360?text=${encodeURIComponent(waText)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3.5 rounded-2xl font-bold text-sm shadow-md transition-all cursor-pointer"
@@ -90,7 +90,7 @@ export function CheckoutConfirmationClient({
             href={isEn ? "/rastreo" : "/es/rastreo"}
             className="flex items-center justify-center gap-2 bg-stone-100 dark:bg-stone-800 hover:bg-stone-200 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-200 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all"
           >
-            <Truck size={18} className="text-[#FF97A4]" />
+            <Truck size={18} className="text-[#A507FA]" />
             <span>{isEn ? "Track My Order" : "Rastrear Pedido"}</span>
           </Link>
 

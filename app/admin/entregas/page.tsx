@@ -85,7 +85,7 @@ export default function DeliveryAdminPage() {
             )}
 
             <div className="flex items-center gap-3 border-b border-gray-100 dark:border-stone-800 pb-3">
-              <div className="p-2.5 bg-[#FF97A4]/15 text-[#FF97A4] rounded-xl">
+              <div className="p-2.5 bg-[#A507FA]/15 text-[#A507FA] rounded-xl">
                 <Truck size={20} />
               </div>
               <div className="flex-1">
@@ -93,7 +93,7 @@ export default function DeliveryAdminPage() {
                   name="title"
                   defaultValue={option.title}
                   placeholder="Nombre de la entrega"
-                  className="font-bold text-sm text-[#1A1C1C] dark:text-white border-b border-transparent hover:border-gray-300 dark:hover:border-stone-700 focus:border-[#FF97A4] focus:outline-none w-full bg-transparent"
+                  className="font-bold text-sm text-[#1A1C1C] dark:text-white border-b border-transparent hover:border-gray-300 dark:hover:border-stone-700 focus:border-[#A507FA] focus:outline-none w-full bg-transparent"
                   required
                 />
                 <span className="text-[10px] text-gray-400 font-bold block uppercase tracking-wider">ID: {option.id || option._id}</span>
@@ -107,20 +107,20 @@ export default function DeliveryAdminPage() {
                   name="description"
                   defaultValue={option.description}
                   placeholder="Detalles sobre el horario o cobertura..."
-                  className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
+                  className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="flex flex-col gap-1">
                   <label className="font-bold text-gray-600 dark:text-stone-300 flex items-center gap-1">
-                    <Clock size={12} className="text-[#FF97A4]" /> Tiempo Estimado
+                    <Clock size={12} className="text-[#A507FA]" /> Tiempo Estimado
                   </label>
                   <input
                     name="estimatedTimeLabel"
                     defaultValue={option.estimatedTimeLabel}
                     placeholder="Ej: 30-45 Minutos, 1 Hora"
-                    className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
+                    className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
                     required
                   />
                 </div>
@@ -143,13 +143,13 @@ export default function DeliveryAdminPage() {
 
               <div className="flex flex-col gap-1">
                 <label className="font-bold text-gray-600 dark:text-stone-300 flex items-center gap-1">
-                  <Tag size={12} className="text-[#FF97A4]" /> Insignia / Badge Flotante (Opcional)
+                  <Tag size={12} className="text-[#A507FA]" /> Insignia / Badge Flotante (Opcional)
                 </label>
                 <input
                   name="badge"
                   defaultValue={option.badge || ""}
                   placeholder="Ej: Ultra Rápido ⚡, Recomendado 🔥, Popular"
-                  className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#FF97A4] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
+                  className="p-2.5 border border-gray-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA] bg-white dark:bg-stone-900 text-gray-900 dark:text-white"
                 />
               </div>
             </div>
@@ -162,7 +162,7 @@ export default function DeliveryAdminPage() {
               <button
                 type="submit"
                 disabled={savingId === (option._id || option.id)}
-                className="bg-[#FF97A4] text-white px-5 py-2 rounded-full text-xs font-bold hover:bg-[#B0004A] transition-colors shadow-sm disabled:bg-gray-400 flex items-center gap-1.5 cursor-pointer"
+                className="bg-[#A507FA] text-white px-5 py-2 rounded-full text-xs font-bold hover:bg-[#B0004A] transition-colors shadow-sm disabled:bg-gray-400 flex items-center gap-1.5 cursor-pointer"
               >
                 <Save size={14} />
                 {savingId === (option._id || option.id) ? "Guardando..." : "Guardar Opción"}

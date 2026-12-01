@@ -41,8 +41,8 @@ if (typeof window !== "undefined" && "speechSynthesis" in window) {
 }
 
 /**
- * Síntesis de voz nativa del Asistente Flor Co-Pilot
- * Habla anunciando que se acaba de vender una orden en Bonbon Flowers.
+ * Síntesis de voz nativa del Asistente Sofía Co-Pilot
+ * Habla anunciando que se acaba de vender una orden en La Mega Tienda del Colchón.
  */
 export function speakFlorSaleAnnouncement(text: string): Promise<void> {
   return new Promise((resolve) => {
@@ -279,8 +279,8 @@ export function AdminSalesNotificationListener() {
     const customer = order?.customerName || "un cliente";
     const totalAmount = order ? Math.round(order.total) : 95;
     const spokenText = isTest
-      ? "¡Atención! Acabas de vender en Bonbon Flowers. Esta es una prueba de sonido de tu asistente Flor Co-Pilot. Sistema de alertas de ventas en línea activo."
-      : `¡Atención equipo! Acabas de vender en Bonbon Flowers. Tienes una nueva orden confirmada por ${totalAmount} dólares de ${customer}. Por favor verificar comanda en pantalla.`;
+      ? "¡Atención! Acabas de vender en La Mega Tienda del Colchón. Esta es una prueba de sonido de tu asistente Sofía Co-Pilot. Sistema de alertas de ventas en línea activo."
+      : `¡Atención equipo! Acabas de vender en La Mega Tienda del Colchón. Tienes una nueva orden confirmada por ${totalAmount} dólares de ${customer}. Por favor verificar comanda en pantalla.`;
 
     // Retardo breve para que el Ka-Ching inicial suene con claridad antes de la voz
     setTimeout(() => {
@@ -295,7 +295,7 @@ export function AdminSalesNotificationListener() {
       if (iteration % 3 === 0) {
         // Cada ~18s, Flor vuelve a recordar la venta pendiente
         const reminderText = isTest
-          ? "Alerta de prueba activa en Bonbon Flowers."
+          ? "Alerta de prueba activa en La Mega Tienda del Colchón."
           : `Recordatorio: Tienes una nueva venta de ${totalAmount} dólares pendiente por despachar.`;
         speakFlorSaleAnnouncement(reminderText);
       } else {
@@ -326,8 +326,8 @@ export function AdminSalesNotificationListener() {
     if (Notification.permission === "granted") {
       try {
         const notif = new Notification("🚨 ¡VENDISTE! NUEVA VENTA CONFIRMADA 🎉", {
-          body: `Orden #${order.orderId} • $${order.total.toFixed(2)} USD\nCliente: ${order.customerName}\n🗣️ Flor Co-Pilot está avisando en el panel`,
-          icon: "https://bonbonflowershouston.com/logo.png",
+          body: `Orden #${order.orderId} • $${order.total.toFixed(2)} USD\nCliente: ${order.customerName}\n🗣️ Sofía Co-Pilot está avisando en el panel`,
+          icon: "/images/logo-mega.jpg",
           tag: `order-${order.orderId}`,
           requireInteraction: true,
         });
@@ -370,7 +370,7 @@ export function AdminSalesNotificationListener() {
             startAlarmLoop(order, false);
             triggerPushNotification(order);
 
-            // Notificar al Chatbot Flor Co-Pilot para agregar la venta a su historial
+            // Notificar al Chatbot Sofía Co-Pilot para agregar la venta a su historial
             if (typeof window !== "undefined") {
               window.dispatchEvent(
                 new CustomEvent("bonbon:new-sale-chatbot-alert", { detail: order })
@@ -438,9 +438,9 @@ export function AdminSalesNotificationListener() {
           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border shadow-lg transition-all ${
             isAlarmPlaying
               ? "bg-red-600 text-white animate-pulse border-red-700"
-              : "bg-white/95 dark:bg-[#181922]/95 text-gray-800 dark:text-gray-200 border-gray-200 dark:border-gray-800 hover:border-[#FF97A4]"
+              : "bg-white/95 dark:bg-[#181922]/95 text-gray-800 dark:text-gray-200 border-gray-200 dark:border-gray-800 hover:border-[#A507FA]"
           }`}
-          title="Probar alarma sonora y locución hablada de Flor Co-Pilot"
+          title="Probar alarma sonora y locución hablada de Sofía Co-Pilot"
         >
           {isAlarmPlaying ? (
             <>
@@ -449,7 +449,7 @@ export function AdminSalesNotificationListener() {
             </>
           ) : (
             <>
-              <Volume2 size={13} className="text-[#FF97A4]" />
+              <Volume2 size={13} className="text-[#A507FA]" />
               <span className="hidden sm:inline">Probar Alarma & Voz</span>
             </>
           )}
@@ -517,7 +517,7 @@ export function AdminSalesNotificationListener() {
               <div className="pt-1 flex items-center justify-center">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[11px] font-bold border border-emerald-500/20">
                   <Volume2 size={13} className="animate-pulse" />
-                  Flor Co-Pilot anunciando por voz en vivo
+                  Sofía Co-Pilot anunciando por voz en vivo
                 </span>
               </div>
             </div>

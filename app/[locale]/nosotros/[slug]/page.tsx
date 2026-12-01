@@ -15,18 +15,18 @@ export async function generateMetadata({
 
   if (!res.success || !res.data) {
     return {
-      title: "Artículo no encontrado | Bonbon Flowers Houston",
-      description: "El artículo solicitado no fue encontrado en Bonbon Flowers."
+      title: "Artículo no encontrado | La Mega Tienda del Colchón",
+      description: "El artículo solicitado no fue encontrado en La Mega Tienda del Colchón."
     };
   }
 
   const post = res.data;
 
   return {
-    title: `${post.title} | Bonbon Flowers Houston`,
+    title: `${post.title} | La Mega Tienda del Colchón`,
     description: post.excerpt || post.title,
     openGraph: {
-      title: `${post.title} | Bonbon Flowers`,
+      title: `${post.title} | La Mega Tienda del Colchón`,
       description: post.excerpt || post.title,
       type: "article",
       publishedTime: post.createdAt ? new Date(post.createdAt).toISOString() : undefined,

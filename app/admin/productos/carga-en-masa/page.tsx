@@ -150,7 +150,7 @@ export default function CargaEnMasaAdmin() {
     let clean = filename.replace(/\.[^/.]+$/, "");
     clean = clean.replace(/[-_]/g, " ");
     clean = clean.replace(/\b\w/g, (char) => char.toUpperCase());
-    return clean.trim() || "Arreglo Floral Exclusivo";
+    return clean.trim() || "Colchón Exclusivo";
   };
 
   // Manejador de selección múltiple de archivos con subida concurrente y tokens individuales
@@ -268,7 +268,7 @@ export default function CargaEnMasaAdmin() {
                   price: 50,
                   category: "Rosas de Lujo",
                   isCustomCategory: false,
-                  description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en Bonbon Flowers.",
+                  description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
                   stock: 10,
                   images: [imageUrl],
                   badge: "",
@@ -365,7 +365,7 @@ export default function CargaEnMasaAdmin() {
       price: 50,
       category: "Rosas de Lujo",
       isCustomCategory: false,
-      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en Bonbon Flowers.",
+      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
       stock: 10,
       images: [manualUrl.trim()],
       badge: "",
@@ -380,11 +380,11 @@ export default function CargaEnMasaAdmin() {
   const handleAddBlankCard = () => {
     const newItem: UploadDraftItem = {
       id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
-      name: "Nuevo Arreglo Floral",
+      name: "Nuevo Colchón",
       price: 50,
       category: "Rosas de Lujo",
       isCustomCategory: false,
-      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en Bonbon Flowers.",
+      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
       stock: 10,
       images: ["https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=800"],
       badge: "",

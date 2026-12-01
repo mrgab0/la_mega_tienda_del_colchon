@@ -61,7 +61,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
   };
 
   const handleReset = () => {
-    if (confirm("¿Deseas restaurar la paleta de colores oficial original de Bonbon Flowers?")) {
+    if (confirm("¿Deseas restaurar la paleta de colores oficial original de La Mega Tienda del Colchón?")) {
       setTheme({ ...DEFAULT_THEME_CONFIG });
       setSaveStatus({
         type: "success",
@@ -134,7 +134,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
             type="button"
             onClick={handleSave}
             disabled={isPending}
-            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[#163422] hover:bg-[#1F452E] text-white text-xs font-extrabold transition-all shadow-md active:scale-95 disabled:opacity-50"
+            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[#8B09CD] hover:bg-[#1F452E] text-white text-xs font-extrabold transition-all shadow-md active:scale-95 disabled:opacity-50"
           >
             {isPending ? (
               <>
@@ -194,7 +194,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               key={preset.id}
               type="button"
               onClick={() => handleApplyPreset(preset.theme)}
-              className="text-left p-3.5 rounded-2xl border border-stone-200 dark:border-stone-800 hover:border-[#163422] dark:hover:border-[#5EEAD4] bg-stone-50/60 dark:bg-stone-900/60 hover:bg-stone-50 transition-all group flex flex-col justify-between space-y-3 relative overflow-hidden"
+              className="text-left p-3.5 rounded-2xl border border-stone-200 dark:border-stone-800 hover:border-[#8B09CD] dark:hover:border-[#5EEAD4] bg-stone-50/60 dark:bg-stone-900/60 hover:bg-stone-50 transition-all group flex flex-col justify-between space-y-3 relative overflow-hidden"
             >
               <div>
                 <div className="flex items-center justify-between mb-1.5">
@@ -384,7 +384,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Color del Texto & Logotipo"
                   help="Texto de los enlaces de navegación"
-                  value={theme.headerText || "#163422"}
+                  value={theme.headerText || "#8B09CD"}
                   onChange={(val) => handleColorChange("headerText", val)}
                 />
               </div>
@@ -405,7 +405,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Botón Primario (Fondo)"
                   help="El botón más importante de compra"
-                  value={theme.buttonPrimaryBg || "#163422"}
+                  value={theme.buttonPrimaryBg || "#8B09CD"}
                   onChange={(val) => handleColorChange("buttonPrimaryBg", val)}
                 />
 
@@ -435,7 +435,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     <ColorPickerRow
                       label="Botón Secundario (Fondo Rosa)"
                       help="Utilizado en badges y botones alternativos"
-                      value={theme.buttonSecondaryBg || "#FF97A4"}
+                      value={theme.buttonSecondaryBg || "#A507FA"}
                       onChange={(val) => handleColorChange("buttonSecondaryBg", val)}
                     />
 
@@ -471,7 +471,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
 
                 <ColorPickerRow
                   label="Fondo de la Tarjeta de Producto"
-                  help="Color de la tarjeta donde se muestra el arreglo floral"
+                  help="Color de la tarjeta donde se muestra el colchón"
                   value={theme.cardBg || "#ffffff"}
                   onChange={(val) => handleColorChange("cardBg", val)}
                 />
@@ -486,7 +486,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Color del Precio ($ USD)"
                   help="Precio en números y cifras destacadas"
-                  value={theme.priceColor || "#163422"}
+                  value={theme.priceColor || "#8B09CD"}
                   onChange={(val) => handleColorChange("priceColor", val)}
                 />
 
@@ -502,7 +502,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     <ColorPickerRow
                       label="Fondo de la Insignia"
                       help="Fondo del chip en la esquina superior de la foto"
-                      value={theme.badgeBg || "#FF97A4"}
+                      value={theme.badgeBg || "#A507FA"}
                       onChange={(val) => handleColorChange("badgeBg", val)}
                     />
 
@@ -532,7 +532,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Títulos Principales (Headings)"
                   help="Tipografía Playfair Display de títulos grandes"
-                  value={theme.headingColor || "#163422"}
+                  value={theme.headingColor || "#8B09CD"}
                   onChange={(val) => handleColorChange("headingColor", val)}
                 />
 
@@ -546,7 +546,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Texto Cursivo Especial ('feel loved ♡')"
                   help="Tipografía Great Vibes en banners y hero"
-                  value={theme.scriptTextColor || "#163422"}
+                  value={theme.scriptTextColor || "#8B09CD"}
                   onChange={(val) => handleColorChange("scriptTextColor", val)}
                 />
               </div>
@@ -581,7 +581,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <ColorPickerRow
                   label="Color de Acentos del Footer"
                   help="Títulos de sección y detalles destacados"
-                  value={theme.footerAccent || "#163422"}
+                  value={theme.footerAccent || "#8B09CD"}
                   onChange={(val) => handleColorChange("footerAccent", val)}
                 />
               </div>
@@ -646,7 +646,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               }}
             >
               <Truck size={12} />
-              <span>SAME DAY DELIVERY HOUSTON • (346) 739-2730</span>
+              <span>SAME DAY DELIVERY HOUSTON • 0414-1584360</span>
             </div>
 
             {/* Trust bar complementaria */}
@@ -675,7 +675,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               className="px-4 py-3 flex items-center justify-between border-b border-black/10 transition-colors shadow-xs"
               style={{
                 backgroundColor: theme.headerBg || "#ffffff",
-                color: theme.headerText || "#163422",
+                color: theme.headerText || "#8B09CD",
               }}
             >
               <div className="flex items-center gap-2">
@@ -688,12 +688,12 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <div>
                   <span
                     className="font-serif font-black text-sm block tracking-tight leading-none"
-                    style={{ color: theme.headingColor || "#163422" }}
+                    style={{ color: theme.headingColor || "#8B09CD" }}
                   >
-                    Bonbon Flowers
+                    La Mega Tienda del Colchón
                   </span>
                   <span className="text-[8px] uppercase tracking-widest text-stone-500 block">
-                    Houston, TX
+                    Barinas, Venezuela
                   </span>
                 </div>
               </div>
@@ -708,7 +708,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               {/* Botón de Carrito del Header */}
               <div
                 className="w-8 h-8 rounded-full flex items-center justify-center text-white text-xs shadow-sm cursor-pointer"
-                style={{ backgroundColor: theme.buttonPrimaryBg || "#163422" }}
+                style={{ backgroundColor: theme.buttonPrimaryBg || "#8B09CD" }}
               >
                 <ShoppingBag size={14} />
               </div>
@@ -720,13 +720,13 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               <div className="text-center space-y-2">
                 <span
                   className="font-script-custom text-3xl sm:text-4xl italic block"
-                  style={{ color: theme.scriptTextColor || "#163422" }}
+                  style={{ color: theme.scriptTextColor || "#8B09CD" }}
                 >
                   feel loved ♡
                 </span>
                 <h2
                   className="text-xl sm:text-2xl font-serif font-black tracking-tight"
-                  style={{ color: theme.headingColor || "#163422" }}
+                  style={{ color: theme.headingColor || "#8B09CD" }}
                 >
                   Diseños Florales Exclusivos de Lujo
                 </h2>
@@ -756,7 +756,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                   <span
                     className="absolute top-2.5 left-2.5 text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full shadow-sm"
                     style={{
-                      backgroundColor: theme.badgeBg || theme.buttonSecondaryBg || "#FF97A4",
+                      backgroundColor: theme.badgeBg || theme.buttonSecondaryBg || "#A507FA",
                       color: theme.badgeText || theme.buttonSecondaryText || "#ffffff",
                     }}
                   >
@@ -776,7 +776,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     <div>
                       <h4
                         className="text-sm font-black font-serif"
-                        style={{ color: theme.headingColor || "#163422" }}
+                        style={{ color: theme.headingColor || "#8B09CD" }}
                       >
                         Ramo Buchón 100 Rosas Rojas
                       </h4>
@@ -789,7 +789,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     </div>
                     <span
                       className="text-sm font-black font-serif"
-                      style={{ color: theme.priceColor || theme.headingColor || "#163422" }}
+                      style={{ color: theme.priceColor || theme.headingColor || "#8B09CD" }}
                     >
                       $290.00
                     </span>
@@ -801,7 +801,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                       type="button"
                       className="w-full py-2 px-3 rounded-xl text-xs font-bold transition-all shadow-xs flex items-center justify-center gap-1.5"
                       style={{
-                        backgroundColor: theme.buttonSecondaryBg || "#FF97A4",
+                        backgroundColor: theme.buttonSecondaryBg || "#A507FA",
                         color: theme.buttonSecondaryText || "#ffffff",
                       }}
                     >
@@ -812,7 +812,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                       type="button"
                       className="w-full py-2 px-3 rounded-xl text-xs font-black transition-all shadow-md flex items-center justify-center gap-1.5"
                       style={{
-                        backgroundColor: theme.buttonPrimaryBg || "#163422",
+                        backgroundColor: theme.buttonPrimaryBg || "#8B09CD",
                         color: theme.buttonPrimaryText || "#ffffff",
                       }}
                     >
@@ -836,21 +836,21 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <div>
                   <h5
                     className="font-serif font-black uppercase tracking-wider text-xs"
-                    style={{ color: theme.footerAccent || "#163422" }}
+                    style={{ color: theme.footerAccent || "#8B09CD" }}
                   >
-                    Bonbon Flowers Houston
+                    La Mega Tienda del Colchón
                   </h5>
                   <p className="opacity-80 text-[10px]">Lunes a Sábado • Entrega el mismo día</p>
                 </div>
                 <span
                   className="font-script-custom text-lg italic"
-                  style={{ color: theme.footerAccent || "#163422" }}
+                  style={{ color: theme.footerAccent || "#8B09CD" }}
                 >
                   thank you ♡
                 </span>
               </div>
               <p className="text-[9px] opacity-60 text-center pt-2 border-t border-black/5">
-                © {new Date().getFullYear()} Bonbon Flowers Houston. Todos los derechos reservados.
+                © {new Date().getFullYear()} La Mega Tienda del Colchón. Todos los derechos reservados.
               </p>
             </div>
           </div>

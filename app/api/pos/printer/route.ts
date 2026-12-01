@@ -55,10 +55,10 @@ export async function GET(req: NextRequest) {
     if (isTest) {
       const testOrder = {
         orderId: "TEST-STAR-80MM",
-        customerName: "Cliente de Prueba (Bonbon Flowers)",
-        customerPhone: "+1 (346) 739-2730",
-        customerEmail: "info@bonbonflowershouston.com",
-        address: "1000 Main St, Suite 400, Houston, TX 77002",
+        customerName: "Cliente de Prueba (La Mega Tienda del Colchón)",
+        customerPhone: "0414-1584360",
+        customerEmail: "info@lamegatiendadelcolchon.com",
+        address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
         deliveryMethod: "Hand Delivery (Houston)",
         cardMessage: "¡Feliz Aniversario! Que este hermoso arreglo llene su día de amor. Con cariño, Familia Martínez. 🌸💖",
         items: [
@@ -251,10 +251,10 @@ export async function POST(req: NextRequest) {
         // Ticket de prueba calibrador
         payload = buildStarRasterPayload({
           orderId: "TEST-STAR-80MM",
-          customerName: "Cliente de Prueba (Bonbon Flowers)",
-          customerPhone: "+1 (346) 739-2730",
-          customerEmail: "info@bonbonflowershouston.com",
-          address: "1000 Main St, Suite 400, Houston, TX 77002",
+          customerName: "Cliente de Prueba (La Mega Tienda del Colchón)",
+          customerPhone: "0414-1584360",
+          customerEmail: "info@lamegatiendadelcolchon.com",
+          address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
           deliveryMethod: "Hand Delivery (Houston)",
           cardMessage: "¡Prueba de Impresión Star Graphic Raster 576 dots OK! 🌹",
           items: [{ name: "Ramo de Rosas Test 80mm", price: 99.99, quantity: 1 }],

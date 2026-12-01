@@ -12,12 +12,12 @@ interface HomeProductShowcaseProps {
 
 export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
   const pathname = usePathname();
-  const isSpanish = pathname?.startsWith("/es");
+  const isEnglish = pathname?.startsWith("/en");
+  const isSpanish = !isEnglish;
   const allLabel = isSpanish ? "TODOS" : "ALL";
 
-  const [selectedCategory, setSelectedCategory] = useState<string>("ALL");
+  const [selectedCategory, setSelectedCategory] = useState<string>(allLabel);
 
-  // Obtener categorías únicas dinámicas de los productos + opciones sugeridas
   const filterCategories = useMemo(() => {
     const set = new Set<string>();
     products.forEach((p) => {
@@ -28,7 +28,6 @@ export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
     return [allLabel, ...Array.from(set)];
   }, [products, allLabel]);
 
-  // Filtrar productos de acuerdo a la selección
   const filteredProducts = useMemo(() => {
     if (selectedCategory === "ALL" || selectedCategory === "TODOS") {
       return products;
@@ -42,37 +41,36 @@ export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
       data-purpose="product-collection"
       id="catalogo"
     >
-      {/* Encabezado Editorial Stitch */}
+      {/* Encabezado Editorial */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div className="space-y-2">
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#C5A059] animate-pulse" />
-            <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#C5A059] dark:text-[#E6C98B]">
-              M O S T &nbsp; L O V E D
+            <span className="w-2 h-2 rounded-full bg-[#8B09CD] animate-pulse" />
+            <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8B09CD] dark:text-[#D8B4FE]">
+              {isSpanish ? "M Á S   V E N D I D O S" : "B E S T   S E L L E R S"}
             </span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-stone-900 dark:text-white tracking-tight">
-            {isSpanish ? "Composiciones Esculturales" : "Sculptural Arrangements"}
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-[#12021E] dark:text-white tracking-tight">
+            {isSpanish ? "Colchones & Descanso de Lujo" : "Mattresses & Sleep Collection"}
           </h2>
 
-          <p className="text-xs sm:text-sm text-stone-500 dark:text-gray-400 max-w-2xl leading-relaxed font-medium">
+          <p className="text-xs sm:text-sm text-stone-600 dark:text-purple-200/80 max-w-2xl leading-relaxed font-medium">
             {isSpanish
-              ? "Bouquets monumentales y cajas couture preparadas a mano por nuestros floristas principales en Houston."
-              : "Monumental bouquets and couture boxes handcrafted by our master florists in Houston."}
+              ? "Colchones ortopédicos, resortes pocket, memory foam, almohadas y combos con entrega directa desde nuestra tienda en Avenida Sucre, Barinas."
+              : "Orthopedic, pocket spring, memory foam mattresses, pillows and sleep combos shipped directly from our Barinas showroom."}
           </p>
         </div>
 
-        {/* Chip de Disponibilidad en Línea */}
-        <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold shrink-0 self-start md:self-auto">
+        <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FAF2FF] dark:bg-[#1A032A] border border-purple-200 dark:border-purple-800/60 text-[#8B09CD] dark:text-[#D8B4FE] text-xs font-bold shrink-0 self-start md:self-auto">
           <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-          <span className="font-mono">{filteredProducts.length}/{products.length} {isSpanish ? "EN LÍNEA" : "ONLINE"}</span>
-          <span className="text-stone-400 dark:text-gray-500">•</span>
-          <span className="hidden sm:inline">{isSpanish ? "Disponibilidad Inmediata" : "Immediate Availability"}</span>
+          <span className="font-mono">{filteredProducts.length}/{products.length} {isSpanish ? "EN STOCK" : "IN STOCK"}</span>
+          <span className="text-purple-300 dark:text-purple-600">•</span>
+          <span className="hidden sm:inline">{isSpanish ? "Despacho Inmediato" : "Immediate Dispatch"}</span>
         </div>
       </div>
 
-      {/* Chips de Filtro Interactivo en Tiempo Real */}
+      {/* Chips de Filtro Interactivo */}
       {filterCategories.length > 1 && (
         <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 scrollbar-none">
           {filterCategories.map((cat) => {
@@ -84,8 +82,8 @@ export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider whitespace-nowrap transition-all duration-300 active:scale-95 shadow-sm ${
                   isActive
-                    ? "bg-[#163422] text-white dark:bg-[#163422] dark:text-[#E6C98B] dark:border dark:border-[#E6C98B]/60 shadow-md scale-105"
-                    : "bg-stone-100 hover:bg-stone-200 text-stone-700 dark:bg-[#141A16] dark:text-stone-300 dark:hover:bg-[#1E2620] border border-stone-200/80 dark:border-white/10"
+                    ? "bg-[#8B09CD] text-white dark:bg-[#A507FA] dark:text-white shadow-md scale-105"
+                    : "bg-[#FAF2FF] hover:bg-purple-100 text-[#12021E] dark:bg-[#1A032A] dark:text-purple-200 dark:hover:bg-purple-900/50 border border-purple-200/80 dark:border-purple-800/60"
                 }`}
               >
                 {cat}
@@ -107,21 +105,23 @@ export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
               price={product.price}
               category={product.category}
               badge={product.badge}
+              mattressSize={product.mattressSize}
+              firmness={product.firmness}
               image={product.images && product.images.length > 0 ? product.images[0] : ""}
               secondaryImage={product.images && product.images.length > 1 ? product.images[1] : undefined}
             />
           ))
         ) : (
-          <div className="col-span-full text-center py-16 bg-stone-50 dark:bg-[#141A16] rounded-3xl border border-stone-200/60 dark:border-white/10 p-8">
-            <Sparkles className="w-10 h-10 text-stone-300 dark:text-gray-600 mx-auto mb-3" />
-            <p className="text-stone-600 dark:text-gray-400 font-semibold text-sm">
-              {isSpanish ? "No hay arreglos en esta categoría por el momento." : "No arrangements in this category at the moment."}
+          <div className="col-span-full text-center py-16 bg-[#FAF2FF] dark:bg-[#1A032A] rounded-3xl border border-purple-200/60 dark:border-purple-800/40 p-8">
+            <Sparkles className="w-10 h-10 text-[#8B09CD]/50 dark:text-purple-400 mx-auto mb-3" />
+            <p className="text-stone-700 dark:text-purple-200 font-semibold text-sm">
+              {isSpanish ? "No hay productos en esta categoría por el momento." : "No products in this category at the moment."}
             </p>
             <button
               onClick={() => setSelectedCategory(allLabel)}
-              className="mt-4 px-4 py-2 rounded-full bg-stone-900 text-white text-xs font-bold uppercase tracking-wider hover:bg-black transition-colors"
+              className="mt-4 px-5 py-2 rounded-full bg-[#8B09CD] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#7405AD] transition-colors"
             >
-              {isSpanish ? "Ver Todas las Colecciones" : "View All Collections"}
+              {isSpanish ? "Ver Todo el Catálogo" : "View Full Catalog"}
             </button>
           </div>
         )}
@@ -130,13 +130,13 @@ export function HomeProductShowcase({ products }: HomeProductShowcaseProps) {
       {/* Botón Ver Todo el Catálogo */}
       <div className="mt-14 text-center">
         <Link
-          href={isSpanish ? "/es/productos" : "/productos"}
-          className="inline-flex items-center gap-2 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 text-xs font-bold tracking-widest uppercase px-10 py-4 transition-all duration-300 rounded-full shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 group"
+          href={isEnglish ? "/en/productos" : "/productos"}
+          className="inline-flex items-center gap-2 bg-[#8B09CD] hover:bg-[#7405AD] dark:bg-[#A507FA] dark:hover:bg-[#8B09CD] text-white text-xs font-bold tracking-widest uppercase px-10 py-4 transition-all duration-300 rounded-full shadow-lg shadow-[#8B09CD]/30 hover:shadow-xl hover:scale-105 active:scale-95 group"
         >
           <span>
             {isSpanish
-              ? `VER TODAS LAS COLECCIONES (${products.length} ARREGLOS)`
-              : `VIEW ALL COLLECTIONS (${products.length} ARRANGEMENTS)`}
+              ? `VER TODO EL CATÁLOGO (${products.length} PRODUCTOS)`
+              : `VIEW FULL CATALOG (${products.length} PRODUCTS)`}
           </span>
           <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
         </Link>

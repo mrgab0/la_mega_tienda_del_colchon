@@ -5,11 +5,11 @@ import { Metadata } from "next";
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: "Nosotros & Blog Floral | Bonbon Flowers Houston",
-  description: "Conoce la historia de Bonbon Flowers Houston en Houston, TX. Arreglos florales de lujo, ramos buchones y guías de cuidado de flores.",
+  title: "Nosotros & Blog Floral | La Mega Tienda del Colchón",
+  description: "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Arreglos florales de lujo, colchones ortopédicos y guías de cuidado de flores.",
   openGraph: {
-    title: "Nosotros & Blog Floral | Bonbon Flowers Houston",
-    description: "Boutique floral de lujo en Houston, Texas. Descubre nuestra historia y blog floral.",
+    title: "Nosotros & Blog Floral | La Mega Tienda del Colchón",
+    description: "Boutique floral de lujo en Barinas, Venezuela. Descubre nuestra historia y blog floral.",
     images: ["https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=1200"]
   }
 };

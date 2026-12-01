@@ -9,7 +9,7 @@ export const DEFAULT_DOORDASH_CONFIG: IDoorDashConfig = {
   keyId: "",
   signingSecret: "",
   storeId: "",
-  pickupInstructions: "Recoger arreglo floral en el mostrador. Manipular en posición vertical dentro del vehículo.",
+  pickupInstructions: "Recoger colchón en el mostrador. Manipular en posición vertical dentro del vehículo.",
   leadTimeMinutes: 30,
   environment: "production",
   autoDispatchEnabled: false,

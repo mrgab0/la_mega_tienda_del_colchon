@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { Radio, Play, Pause, Volume2, VolumeX, ExternalLink, Sparkles, ChevronDown, ChevronUp, Music } from "lucide-react";
 
 interface RadioColchonPlayerProps {
@@ -14,12 +15,17 @@ export function RadioColchonPlayer({
   title = "Radio Colchón",
   description = "Frecuencias y Música para Dormir",
 }: RadioColchonPlayerProps) {
+  const pathname = usePathname();
   const [isPlaying, setIsPlaying] = useState(false);
   const [volume, setVolume] = useState(0.7);
   const [isMuted, setIsMuted] = useState(false);
-  const [isMinimized, setIsMinimized] = useState(false);
+  const [isMinimized, setIsMinimized] = useState(true);
   const [audioError, setAudioError] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  if (pathname?.startsWith("/admin")) {
+    return null;
+  }
 
   // Fallback relaxing binaural sleep audio streams / tone generator
   // If streaming server direct stream is available, use it; otherwise fallback to relaxing ambient sleep audio

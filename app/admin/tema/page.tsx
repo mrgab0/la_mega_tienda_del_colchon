@@ -4,7 +4,7 @@ import { getThemeConfigAction } from "@/lib/actions/theme";
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "Editor de Tema & Colores | Bonbon Flowers Admin",
+  title: "Editor de Tema & Colores | La Mega Tienda del Colchón Admin",
   description: "Personaliza los colores de la barra de anuncios, cabecera, botones, textos y pie de página de la boutique.",
 };
 

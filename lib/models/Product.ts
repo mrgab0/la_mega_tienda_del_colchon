@@ -1,6 +1,6 @@
 import mongoose, { Schema, Document } from 'mongoose';
 
-// Interface para el Producto
+// Interface para el Producto (Colchones, Almohadas, Bases, Combos)
 export interface IProduct extends Document {
   name: string;
   slug: string;
@@ -10,7 +10,14 @@ export interface IProduct extends Document {
   price: number;
   images: string[];
   stock: number;
-  category: string;
+  category: string; // 'Colchones', 'Almohadas', 'Bases y Somieres', 'Protectores y Lencería', 'Combos Descanso'
+  mattressSize?: string; // 'Individual', 'Matrimonial', 'Queen Size', 'King Size'
+  firmness?: string; // 'Suave', 'Media', 'Firme', 'Ortopédico', 'Extra Firme'
+  structureType?: string; // 'Resortes Pocket', 'Resortes Bonnell', 'Espuma Alta Densidad', 'Memory Foam', 'Híbrido'
+  warrantyYears?: number;
+  pillowTop?: string;
+  heightCm?: number;
+  brand?: string;
   flowerType?: string;
   dimensions?: string;
   careInstructions?: string;
@@ -43,6 +50,13 @@ const ProductSchema: Schema = new Schema({
   images: [{ type: String }],
   stock: { type: Number, default: 0 },
   category: { type: String, required: true },
+  mattressSize: { type: String, default: "" },
+  firmness: { type: String, default: "" },
+  structureType: { type: String, default: "" },
+  warrantyYears: { type: Number, default: 5 },
+  pillowTop: { type: String, default: "" },
+  heightCm: { type: Number, default: 28 },
+  brand: { type: String, default: "La Mega Tienda del Colchón" },
   flowerType: { type: String, default: "" },
   dimensions: { type: String, default: "" },
   careInstructions: { type: String, default: "" },
@@ -56,7 +70,7 @@ const ProductSchema: Schema = new Schema({
   bouquetType: { type: String, default: "" },
   availableColors: [{ type: String }],
   stemTiers: [{ label: String, stems: Number, price: Number }],
-  pricePerExtraRose: { type: Number, default: 3.50 },
+  pricePerExtraRose: { type: Number, default: 0 },
   features: [{ label: String, value: String }],
   seo: {
     title: { type: String },
@@ -65,7 +79,6 @@ const ProductSchema: Schema = new Schema({
   createdAt: { type: Date, default: Date.now }
 });
 
-// Índices de Base de Datos para Consultas Ultrarrápidas y Menor Consumo de RAM (slug ya es único en el esquema)
 ProductSchema.index({ category: 1, isActive: 1 });
 ProductSchema.index({ isActive: 1, createdAt: -1 });
 
@@ -73,16 +86,15 @@ export function slugify(text: string) {
   return text
     .toString()
     .toLowerCase()
-    .normalize('NFD') // Normaliza acentos
-    .replace(/[\u0300-\u036f]/g, '') // Elimina acentos
-    .replace(/\s+/g, '-') // Reemplaza espacios por -
-    .replace(/[^\w\-]+/g, '') // Elimina caracteres especiales
-    .replace(/\-\-+/g, '-') // Evita guiones múltiples --
-    .replace(/^-+/, '') // Quita guiones iniciales
-    .replace(/-+$/, ''); // Quita guiones finales
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/[^\w\-]+/g, '')
+    .replace(/\-\-+/g, '-')
+    .replace(/^-+/, '')
+    .replace(/-+$/, '');
 }
 
-// Middleware para generar slug si cambia el nombre
 ProductSchema.pre('save', function(next) {
   if (this.isModified('name')) {
     const name = this.get('name') as string;

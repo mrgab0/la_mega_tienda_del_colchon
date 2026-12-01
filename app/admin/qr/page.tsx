@@ -14,7 +14,7 @@ export default function AdminQrPage() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-gray-200 dark:border-gray-800 pb-5">
         <div>
           <div className="flex items-center gap-2.5">
-            <div className="p-2.5 bg-gradient-to-br from-[#FF97A4] to-[#B0004A] text-white rounded-xl shadow-md">
+            <div className="p-2.5 bg-gradient-to-br from-[#A507FA] to-[#B0004A] text-white rounded-xl shadow-md">
               <QrCode className="w-6 h-6" />
             </div>
             <div>

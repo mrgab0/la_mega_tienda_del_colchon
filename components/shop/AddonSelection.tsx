@@ -169,7 +169,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
         }}
         className={`relative bg-white dark:bg-[#141A16] rounded-2xl border transition-all duration-300 flex flex-col justify-between overflow-hidden cursor-pointer group shadow-xs ${
           isSelected
-            ? "border-[#163422] dark:border-[#E6C98B] ring-2 ring-[#E6C98B]/40 shadow-md"
+            ? "border-[#8B09CD] dark:border-[#E6C98B] ring-2 ring-[#E6C98B]/40 shadow-md"
             : "border-gray-200 dark:border-white/10 hover:border-gray-300 dark:hover:border-white/20"
         }`}
       >
@@ -183,7 +183,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
 
           {/* Badge de Selección / Check */}
           <div className={`absolute top-2 right-2 w-6 h-6 rounded-full flex items-center justify-center transition-all ${
-            isSelected ? "bg-[#163422] text-[#E6C98B] border border-[#E6C98B]/50 shadow-md scale-105" : "bg-white/80 dark:bg-black/60 text-gray-400 border border-gray-200 dark:border-white/20"
+            isSelected ? "bg-[#8B09CD] text-[#E6C98B] border border-[#E6C98B]/50 shadow-md scale-105" : "bg-white/80 dark:bg-black/60 text-gray-400 border border-gray-200 dark:border-white/20"
           }`}>
             {isSelected ? <Check size={14} strokeWidth={3} /> : <Plus size={14} />}
           </div>
@@ -196,7 +196,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
 
         {/* Información y Explicación */}
         <div className="p-3 space-y-1">
-          <span className="text-[9px] font-bold uppercase tracking-wider text-[#FF97A4] block">
+          <span className="text-[9px] font-bold uppercase tracking-wider text-[#A507FA] block">
             {translateAddonCategory(addon.category, !!isSpanish)}
           </span>
           <h4 className="font-bold text-xs text-gray-900 dark:text-white line-clamp-1 leading-snug">
@@ -220,7 +220,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
                     onClick={() => handleSelectOption(addon, selectedObj?.value === opt ? "" : opt)}
                     className={`px-2 py-1 rounded-lg text-[10px] font-bold border transition-all ${
                       selectedObj?.value === opt
-                        ? "bg-[#163422] text-white border-[#163422]"
+                        ? "bg-[#8B09CD] text-white border-[#8B09CD]"
                         : "bg-gray-50 dark:bg-[#1E2620] text-gray-600 dark:text-stone-300 border-gray-200 dark:border-white/10"
                     }`}
                   >
@@ -234,7 +234,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
           {/* Si está seleccionado: campo opcional de personalización */}
           {isSelected && (
             <div className="pt-2 border-t border-gray-100 dark:border-gray-800 mt-2 space-y-1" onClick={(e) => e.stopPropagation()}>
-              <label className="text-[10px] font-bold text-[#FF97A4] flex items-center gap-1">
+              <label className="text-[10px] font-bold text-[#A507FA] flex items-center gap-1">
                 <MessageSquare size={11} />
                 <span>{isSpanish ? "Mensaje personalizado:" : "Custom message:"}</span>
               </label>
@@ -243,7 +243,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
                 value={selectedObj?.customText || ""}
                 onChange={(e) => handleCustomTextChange(addonIdStr, e.target.value)}
                 placeholder={isSpanish ? "Ej: Feliz Cumpleaños..." : "e.g. Happy Birthday..."}
-                className="w-full p-1.5 border border-pink-200 dark:border-white/20 rounded-lg text-[11px] dark:bg-[#0D110F] dark:text-white focus:outline-none focus:ring-1 focus:ring-[#FF97A4]"
+                className="w-full p-1.5 border border-pink-200 dark:border-white/20 rounded-lg text-[11px] dark:bg-[#0D110F] dark:text-white focus:outline-none focus:ring-1 focus:ring-[#A507FA]"
               />
             </div>
           )}
@@ -269,7 +269,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
             onClick={() => setActiveCategory("all")}
             className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all whitespace-nowrap flex items-center gap-1.5 border ${
               activeCategory === "all"
-                ? "bg-[#163422] text-white border-[#163422] shadow-sm"
+                ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-sm"
                 : "bg-white dark:bg-[#141A16] text-gray-700 dark:text-stone-300 border-gray-200 dark:border-white/10 hover:border-gray-400"
             }`}
           >
@@ -289,7 +289,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
                 onClick={() => setActiveCategory(cat)}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all whitespace-nowrap flex items-center gap-1.5 border ${
                   isCatActive
-                    ? "bg-[#163422] text-white border-[#163422] shadow-sm"
+                    ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-sm"
                     : "bg-white dark:bg-[#141A16] text-gray-700 dark:text-stone-300 border-gray-200 dark:border-white/10 hover:border-gray-400"
                 }`}
               >
@@ -311,7 +311,7 @@ export const AddonSelection = React.memo(({ addons, onSelectionChange }: AddonSe
               <div key={category} className="space-y-2.5">
                 <div className="flex items-center justify-between pb-1 border-b border-gray-100 dark:border-gray-800">
                   <div className="flex items-center gap-1.5">
-                    <HeaderIcon size={14} className="text-[#FF97A4]" />
+                    <HeaderIcon size={14} className="text-[#A507FA]" />
                     <h4 className="text-xs font-black uppercase tracking-wider text-gray-800 dark:text-gray-200">
                       {translateAddonCategory(category, !!isSpanish)}
                     </h4>

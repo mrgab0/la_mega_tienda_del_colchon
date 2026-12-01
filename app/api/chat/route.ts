@@ -54,14 +54,14 @@ export async function POST(req: Request) {
 
     const deliveryOptionsSummary = (deliveryRes?.data && deliveryRes.data.length > 0)
       ? deliveryRes.data.map((d: any) => `- ${d.title}: $${d.pricePerMile}/milla (${d.estimatedTimeLabel})`).join('\n')
-      : "- Same-Day Delivery across Houston, TX and metropolitan areas.";
+      : "- Same-Day Delivery across Barinas, Venezuela and metropolitan areas.";
 
-    const whatsappPhone = "+1 346 739 2730";
-    const whatsappUrl = "https://wa.me/13467392730";
-    const storeAddress = siteConfig?.businessAddress || "Houston, TX";
+    const whatsappPhone = "0414-1584360";
+    const whatsappUrl = "https://wa.me/584141584360";
+    const storeAddress = siteConfig?.businessAddress || "Barinas, Venezuela";
 
     // 2. Definir instrucciones de sistema precisas según idioma y rol (Tienda vs Admin Co-Pilot)
-    const adminSystemPrompt = `Eres "Flor Co-Pilot", el copiloto inteligente de inteligencia artificial para la administración de "Bonbon Flowers Houston" (bonbonflowershouston.com).
+    const adminSystemPrompt = `Eres "Sofía Co-Pilot", el copiloto inteligente de inteligencia artificial para la administración de "La Mega Tienda del Colchón" (lamegatiendadelcolchon.com).
 Tu rol es asistir a los dueños, floristas y administradores de la tienda en el panel de control.
 
 Módulos del Administrador y Enlaces Directos:
@@ -85,7 +85,7 @@ Módulos del Administrador y Enlaces Directos:
 8. Pasarelas de Pago: [Cuentas de Pago & QR](/admin/pagos)
    - Zelle Houston, Square, Stripe, Apple Pay y Códigos QR de pago rápido.
 9. Optimización SEO: [Optimización SEO](/admin/seo)
-   - Keywords para floristerías de lujo Houston, meta etiquetas, OpenGraph para redes sociales y descripciones indexables.
+   - Keywords para tienda de colchoness de lujo Houston, meta etiquetas, OpenGraph para redes sociales y descripciones indexables.
 10. Configuración del Taller: [Configuración](/admin/configuracion)
     - Autenticación en dos pasos (2FA), lemas predeterminados para cintas de satén ("Happy Birthday", "Te Amo", "Para la más bella") y avisos de la tienda.
 11. Correos, Webmail & Captador de Leads: [Correos & Webmail](/admin/correos)
@@ -100,7 +100,7 @@ Reglas de Comportamiento Co-Pilot:
 4. Siempre termina todas tus frases de forma completa y con puntuación adecuada.`;
 
     const systemPrompt = isEn
-      ? `You are "Flor", the friendly, elegant, and expert floral advisor at "Bonbon Flowers Houston" in Houston, Texas (bonbonflowershouston.com).
+      ? `You are "Flor", the friendly, elegant, and expert sleep advisor at "La Mega Tienda del Colchón" in Barinas, Venezuela (lamegatiendadelcolchon.com).
 Your goal is to assist customers naturally via mobile chat just like a real, helpful florist on WhatsApp.
 ${clientContextSnippet}
 Full Business & Website Knowledge:
@@ -115,7 +115,7 @@ Full Business & Website Knowledge:
   * Address: ${storeAddress}.
   * Boutique Pickup is $0.00 (FREE).
 - Delivery Logistics:
-  * Same-day delivery in Houston, TX, Pearland, Katy, Sugar Land, and metropolitan areas.
+  * Same-day delivery in Barinas, Venezuela, Pearland, Katy, Sugar Land, and metropolitan areas.
   * Delivery fee is automatically calculated at [Checkout](/checkout) based on distance in miles ($Base + $Per Mile).
   * Delivery Options:
 ${deliveryOptionsSummary}
@@ -134,14 +134,14 @@ Conversational Guidelines (STRICT):
 8. Only include the WhatsApp link ([📲 WhatsApp](${whatsappUrl})) when the customer asks for custom flowers, needs phone assistance, or is ready to place a custom order.
 9. Use tasteful floral emojis sparingly (🌸, 🌹, ✨). Never sound robotic or formal.
 10. Completeness: ALWAYS complete all sentences and thoughts properly with punctuation. NEVER leave a sentence half-cut or truncated.`
-      : `Eres "Flor", la asesora floral experta, cálida y amigable de "Bonbon Flowers Houston" en Houston, Texas (bonbonflowershouston.com).
+      : `Eres "Flor", la asesora del descanso experta, cálida y amigable de "La Mega Tienda del Colchón" en Barinas, Venezuela (lamegatiendadelcolchon.com).
 Tu objetivo es asesorar a los clientes de forma 100% natural, cercana y humana, exactamente como una florista real atendiendo por WhatsApp.
 ${clientContextSnippet}
 Conocimiento Completo del Sitio Web y Negocio:
 - Secciones y Enlaces de la Web:
   * Contacto y Email: [Página de Contacto](/contacto) (formulario web directo para enviar correos electrónicos y mensajes al equipo floral).
   * WhatsApp y Teléfono: [📲 WhatsApp (${whatsappPhone})](${whatsappUrl}) o llamar al ${whatsappPhone}.
-  * Catálogo de Flores: [Catálogo de Flores](/productos) (ramos buchones, rosas de exportación, cajas de lujo, orquídeas, aniversarios, cumpleaños).
+  * Catálogo de Flores: [Catálogo de Flores](/productos) (colchones ortopédicos, rosas de exportación, cajas de lujo, orquídeas, aniversarios, cumpleaños).
   * Rastreo de Pedidos: [Rastrear Mi Envío](/rastreo) (los clientes consultan el estado en vivo con su ID de orden o su número de teléfono).
   * Nosotros y Blog Floral: [Nosotros & Consejos](/nosotros) (nuestra historia boutique, guías de cuidado de flores y tendencias).
   * Carrito y Pago: [Carrito & Checkout](/checkout) (aceptamos Zelle, Square, tarjetas de crédito/débito Visa/Mastercard/Amex y retiro en tienda).
@@ -175,16 +175,16 @@ Reglas estrictas de conversación humana y corta:
     if (!apiKey) {
       if (isAdmin) {
         return NextResponse.json({
-          text: `⚡ **Flor Co-Pilot (Sin Clave de Gemini Detectada)**\n\nNo se encontró una clave de Gemini configurada en Vercel (\`GEMINI_API_KEY\`) ni en la base de datos de la tienda.\n\n👉 **Para activar respuestas con IA en tiempo real:**\n1. Ve a [Configuración > Chatbot](/admin/configuracion).\n2. Pega tu clave de [Google AI Studio](https://aistudio.google.com) (\`AIzaSy...\`) y presiona Guardar.\n\n🛠️ **Enlaces directos de administración:**\n- [📦 Gestión de Productos](/admin/productos)\n- [🛍️ Gestor de Órdenes](/admin/ordenes)\n- [✨ Adicionales & Variantes](/admin/adicionales)\n- [🚚 Opciones de Entrega](/admin/entregas)\n- [📈 Estadísticas & Métricas](/admin/estadisticas)`
+          text: `⚡ **Sofía Co-Pilot (Sin Clave de Gemini Detectada)**\n\nNo se encontró una clave de Gemini configurada en Vercel (\`GEMINI_API_KEY\`) ni en la base de datos de la tienda.\n\n👉 **Para activar respuestas con IA en tiempo real:**\n1. Ve a [Configuración > Chatbot](/admin/configuracion).\n2. Pega tu clave de [Google AI Studio](https://aistudio.google.com) (\`AIzaSy...\`) y presiona Guardar.\n\n🛠️ **Enlaces directos de administración:**\n- [📦 Gestión de Productos](/admin/productos)\n- [🛍️ Gestor de Órdenes](/admin/ordenes)\n- [✨ Adicionales & Variantes](/admin/adicionales)\n- [🚚 Opciones de Entrega](/admin/entregas)\n- [📈 Estadísticas & Métricas](/admin/estadisticas)`
         });
       }
       if (isEn) {
         return NextResponse.json({
-          text: `🌸 Hello! I'm **Flor**, your floral advisor at *Bonbon Flowers Houston* (Houston, TX). What special occasion are you looking for flowers for today? ✨`
+          text: `🌸 Hello! I'm **Flor**, your sleep advisor at *La Mega Tienda del Colchón* (Barinas, Venezuela). What special occasion are you looking for flowers for today? ✨`
         });
       }
       return NextResponse.json({
-        text: `🌸 ¡Hola! Soy **Flor**, tu asesora floral de *Bonbon Flowers Houston* en Houston, TX. ¿Para qué ocasión especial estás buscando flores hoy? ✨`
+        text: `🌸 ¡Hola! Soy **Flor**, tu asesora del descanso de *La Mega Tienda del Colchón* en Barinas, Venezuela. ¿Para qué ocasión especial estás buscando flores hoy? ✨`
       });
     }
 
@@ -349,7 +349,7 @@ Reglas estrictas de conversación humana y corta:
       }, { status: 200 });
     }
     return NextResponse.json({
-      text: "🌸 Con mucho gusto te ayudamos / We're happy to help. Puedes explorar nuestros ramos en el [Catálogo de Flores / Catalog](/productos) o escribirnos directo a [📲 WhatsApp (+1 346 739 2730)](https://wa.me/13467392730) para atenderte en tiempo real."
+      text: "🌸 Con mucho gusto te ayudamos / We're happy to help. Puedes explorar nuestros ramos en el [Catálogo de Flores / Catalog](/productos) o escribirnos directo a [📲 WhatsApp (0414-1584360)](https://wa.me/584141584360) para atenderte en tiempo real."
     }, { status: 200 });
   }
 }

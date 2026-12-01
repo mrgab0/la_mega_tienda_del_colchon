@@ -13,46 +13,46 @@
   --text-main: #1A1A1A;
   --text-body: #44403C;
   --text-muted: #78716C;
-  --text-accent: #163422;
+  --text-accent: #8B09CD;
 }
 
 .dark {
-  /* TEMA OSCURO BOTÁNICO DE ALTA COSTURA (ESENCIA BONBON FLOWERS) */
+  /* TEMA OSCURO NOCTURNO DE DESCANSO PROFUNDO (ESENCIA LA MEGA TIENDA DEL COLCHÓN) */
   --foreground-rgb: 255, 255, 255;
   --background-start-rgb: 13, 17, 15;
   --background-end-rgb: 13, 17, 15;
 
-  --bg-main: #0D110F;
-  --bg-card: #141A16;
-  --bg-card-hover: #1A221D;
+  --bg-main: #0D0115;
+  --bg-card: #12021E;
+  --bg-card-hover: #1A032A;
 
   /* Tipografía de Alto Contraste WCAG AAA */
   --text-main: #FFFFFF;        /* Blanco Puro (Títulos y textos primarios, contraste > 18:1) */
   --text-body: #E2E8F0;        /* Perla Suave (Párrafos y lectura, contraste > 14:1) */
   --text-muted: #94A3B8;       /* Gris Platino (Subtítulos, fechas, notas, contraste > 7:1) */
-  --text-accent: #E6C98B;      /* Oro Champagne (Acentos de lujo, contraste > 12:1) */
-  --text-accent-secondary: #FF97A4; /* Rosa Característico Bonbon (contraste > 8.5:1) */
+  --text-accent: #F59E0B;      /* Lavanda Luminoso & Dorado (Acentos de lujo, contraste > 12:1) */
+  --text-accent-secondary: #A507FA; /* Morado Eléctrico Mega Colchón (contraste > 8.5:1) */
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-gold: rgba(230, 201, 139, 0.35);
+  --border-gold: rgba(245, 158, 11, 0.35);
 
   /* Sobrescrituras para variables del Theme Editor en Modo Oscuro */
-  --theme-page-bg: #0D110F;
-  --theme-card-bg: #141A16;
+  --theme-page-bg: #0D0115;
+  --theme-card-bg: #12021E;
   --theme-card-border: rgba(255, 255, 255, 0.08);
   --theme-header-bg: rgba(14, 20, 16, 0.95);
   --theme-header-text: #FFFFFF;
   --theme-heading: #FFFFFF;
   --theme-body: #E2E8F0;
-  --theme-script: #E6C98B;
-  --theme-footer-bg: #0A0D0B;
+  --theme-script: #F59E0B;
+  --theme-footer-bg: #09000F;
   --theme-footer-text: #E2E8F0;
-  --theme-footer-accent: #E6C98B;
-  --theme-price-color: #E6C98B;
-  --theme-announcement-bg: #141E17;
+  --theme-footer-accent: #F59E0B;
+  --theme-price-color: #F59E0B;
+  --theme-announcement-bg: #1A032A;
   --theme-announcement-text: #FFFFFF;
-  --theme-btn-primary-bg: #163422;
+  --theme-btn-primary-bg: #8B09CD;
   --theme-btn-primary-text: #FFFFFF;
-  --theme-btn-secondary-bg: #FF97A4;
+  --theme-btn-secondary-bg: #A507FA;
   --theme-btn-secondary-text: #FFFFFF;
 }
 
@@ -64,19 +64,19 @@ body {
 }
 
 .dark body {
-  background-color: #0B0C10 !important;
-  color: #E6F7F0 !important;
+  background-color: #0D0115 !important;
+  color: #FAF2FF !important;
 }
 
 html:not(.dark) .admin-panel-container {
-  background-color: #163422 !important;
+  background-color: #8B09CD !important;
   box-shadow: 8px 8px 24px rgba(0,0,0,0.15) !important;
 }
 html.dark .admin-panel-container {
-  background-color: #0F1015 !important;
+  background-color: #12021E !important;
 }
 html.dark .admin-panel-container a {
-  background-color: #161822 !important;
+  background-color: #1A032A !important;
   box-shadow: inset -4px -4px 8px rgba(0,0,0,0.6), inset 4px 4px 8px rgba(255,255,255,0.08), 6px 6px 20px rgba(0,0,0,0.5) !important;
 }
 html.dark .admin-panel-container a:hover {
@@ -119,7 +119,7 @@ html:not(.dark) .chatbot-chip-btn {
 }
 html:not(.dark) .chatbot-chip-btn:hover {
   color: #ffffff !important;
-  background-color: #163422 !important;
+  background-color: #8B09CD !important;
 }
 html:not(.dark) .chatbot-input {
   color: #000000 !important;
@@ -153,31 +153,31 @@ html:not(.dark) h6:not(.preserve-color) {
 }
 
 /* Reemplazo global de acentos vinotinto a Forest Green / Black */
-html:not(.dark) .text-\[\#8B0024\],
-html:not(.dark) .text-\[\#80273B\],
-html:not(.dark) .text-\[\#2a0002\],
-html:not(.dark) .text-\[\#2B0002\] {
-  color: #163422 !important;
+html:not(.dark) .text-\[\#8B09CD\],
+html:not(.dark) .text-\[\#7405AD\],
+html:not(.dark) .text-\[\#12021E\],
+html:not(.dark) .text-\[\#12021E\] {
+  color: #8B09CD !important;
 }
 
-html:not(.dark) .border-\[\#8B0024\],
-html:not(.dark) .border-\[\#80273B\] {
-  border-color: #163422 !important;
+html:not(.dark) .border-\[\#8B09CD\],
+html:not(.dark) .border-\[\#7405AD\] {
+  border-color: #8B09CD !important;
 }
 
-html:not(.dark) .bg-\[\#8B0024\],
-html:not(.dark) .bg-\[\#80273B\],
-html:not(.dark) .bg-\[\#2a0002\],
-html:not(.dark) .bg-\[\#2B0002\] {
-  background-color: #163422 !important;
+html:not(.dark) .bg-\[\#8B09CD\],
+html:not(.dark) .bg-\[\#7405AD\],
+html:not(.dark) .bg-\[\#12021E\],
+html:not(.dark) .bg-\[\#12021E\] {
+  background-color: #8B09CD !important;
 }
 
-html:not(.dark) .hover\:bg-\[\#8B0024\]:hover,
-html:not(.dark) .hover\:bg-\[\#80273B\]:hover {
-  background-color: #1B2E22 !important;
+html:not(.dark) .hover\:bg-\[\#8B09CD\]:hover,
+html:not(.dark) .hover\:bg-\[\#7405AD\]:hover {
+  background-color: #7405AD !important;
 }
 
-/* --- SECCIÓN NOSOTROS Y BLOG EDITORIAL: MODO CLARO (NEGRO) VS MODO OSCURO (MENTA-TEAL) --- */
+/* --- SECCIÓN NOSOTROS Y BLOG EDITORIAL: MODO CLARO (NEGRO) VS MODO OSCURO (MORADO ELÉCTRICO) --- */
 html:not(.dark) .nosotros-page-root,
 html:not(.dark) .nosotros-page-root h1,
 html:not(.dark) .nosotros-page-root h2,
@@ -199,7 +199,7 @@ html.dark .nosotros-page-root h3,
 html.dark .nosotros-page-root h4,
 html.dark .nosotros-page-root h5,
 html.dark .nosotros-page-root h6 {
-  color: #E6F7F0 !important;
+  color: #FAF2FF !important;
 }
 
 html.dark .nosotros-page-root p,
@@ -207,29 +207,29 @@ html.dark .nosotros-page-root strong,
 html.dark .nosotros-page-root li,
 html.dark .nosotros-page-root em,
 html.dark .nosotros-page-root blockquote {
-  color: #B9E6D3 !important;
+  color: #E9D5FF !important;
 }
 
 html.dark .nosotros-page-root span:not(.preserve-color) {
-  color: #E6F7F0 !important;
+  color: #FAF2FF !important;
 }
 
 html.dark .nosotros-page-root a {
-  color: #5EEAD4 !important;
+  color: #D8B4FE !important;
 }
 
-.nosotros-page-root .text-\[\#8B0024\],
-.nosotros-page-root a.text-\[\#8B0024\],
-html:not(.dark) .nosotros-page-root .text-\[\#8B0024\] {
-  color: #163422 !important;
+.nosotros-page-root .text-\[\#8B09CD\],
+.nosotros-page-root a.text-\[\#8B09CD\],
+html:not(.dark) .nosotros-page-root .text-\[\#8B09CD\] {
+  color: #8B09CD !important;
 }
 
-html.dark .nosotros-page-root .text-\[\#8B0024\],
-html.dark .nosotros-page-root a.text-\[\#8B0024\] {
-  color: #5EEAD4 !important;
+html.dark .nosotros-page-root .text-\[\#8B09CD\],
+html.dark .nosotros-page-root a.text-\[\#8B09CD\] {
+  color: #D8B4FE !important;
 }
 
-/* --- FOOTER GLOBAL: MODO CLARO VS MODO OSCURO MENTA-TEAL --- */
+/* --- FOOTER GLOBAL: MODO CLARO VS MODO OSCURO MORADO ELÉCTRICO --- */
 html:not(.dark) footer {
   background-color: #FFFFFF !important;
 }
@@ -246,28 +246,28 @@ html:not(.dark) footer .footer-text {
   color: #000000 !important;
 }
 
-html:not(.dark) footer .text-\[\#163422\] {
-  color: #163422 !important;
+html:not(.dark) footer .text-\[\#8B09CD\] {
+  color: #8B09CD !important;
 }
 
 html.dark footer {
-  background-color: #0B0C10 !important;
-  color: #B9E6D3 !important;
+  background-color: #0D0115 !important;
+  color: #E9D5FF !important;
 }
 html.dark footer h1,
 html.dark footer h2,
 html.dark footer h3,
 html.dark footer h4 {
-  color: #E6F7F0 !important;
+  color: #FAF2FF !important;
 }
 html.dark footer p {
-  color: #B9E6D3 !important;
+  color: #E9D5FF !important;
 }
 html.dark footer a {
   color: #E2E8F0 !important;
 }
 html.dark footer a:hover {
-  color: #E6C98B !important;
+  color: #F59E0B !important;
 }
 
 /* --- REGLAS MAESTRAS DE TIPOGRAFÍA Y CONTRASTE EN MODO OSCURO (WCAG AAA) --- */
@@ -283,17 +283,17 @@ html.dark h6:not(.preserve-color) {
 
 /* Tipografía script cursiva ("feel loved ♡") */
 html.dark .font-script-custom:not(.preserve-color) {
-  color: #E6C98B !important;
-  text-shadow: 0 0 20px rgba(230, 201, 139, 0.35);
+  color: #F59E0B !important;
+  text-shadow: 0 0 20px rgba(245, 158, 11, 0.35);
 }
 
-/* Transformación de textos oscuros o de acento a Oro Champagne (#E6C98B) */
-html.dark .text-\[\#163422\],
-html.dark .text-\[\#1B2E22\],
-html.dark .text-\[\#2a0002\],
-html.dark .text-\[\#2B0002\],
+/* Transformación de textos oscuros o de acento a Lavanda Luminoso & Dorado (#F59E0B) */
+html.dark .text-\[\#8B09CD\],
+html.dark .text-\[\#7405AD\],
+html.dark .text-\[\#12021E\],
+html.dark .text-\[\#12021E\],
 html.dark .text-\[\#0f2417\] {
-  color: #E6C98B !important;
+  color: #F59E0B !important;
 }
 
 /* CERO TEXTO OSCURO: Todo texto neutro oscuro se convierte en Blanco Puro (#FFFFFF) */
@@ -349,27 +349,27 @@ html.dark header a:not(.preserve-color) {
 }
 html.dark nav a:hover,
 html.dark header a:hover:not(.preserve-color) {
-  color: #FF97A4 !important;
-  border-color: rgba(255, 151, 164, 0.4) !important;
+  color: #A507FA !important;
+  border-color: rgba(165, 7, 250, 0.4) !important;
 }
 
-/* Botones #163422 sin variante oscura explícita: Mantener bosque con borde dorado */
-html.dark .bg-\[\#163422\]:not([class*="dark:bg-"]) {
-  background-color: #163422 !important;
+/* Botones #8B09CD sin variante oscura explícita: Mantener bosque con borde dorado */
+html.dark .bg-\[\#8B09CD\]:not([class*="dark:bg-"]) {
+  background-color: #8B09CD !important;
   color: #FFFFFF !important;
-  border: 1px solid rgba(230, 201, 139, 0.35) !important;
+  border: 1px solid rgba(245, 158, 11, 0.35) !important;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
 }
-html.dark .bg-\[\#163422\]:not([class*="dark:bg-"]):hover {
-  background-color: #1F452E !important;
-  border-color: #E6C98B !important;
-  box-shadow: 0 0 18px rgba(230, 201, 139, 0.25) !important;
+html.dark .bg-\[\#8B09CD\]:not([class*="dark:bg-"]):hover {
+  background-color: #A507FA !important;
+  border-color: #F59E0B !important;
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.25) !important;
 }
 
 /* Badges e Insignias */
 html.dark .bg-stone-100,
 html.dark .bg-gray-100 {
-  background-color: #1A221D !important;
+  background-color: #1A032A !important;
   color: #FFFFFF !important;
   border-color: rgba(255, 255, 255, 0.08) !important;
 }
@@ -378,12 +378,12 @@ html.dark .bg-gray-100 {
 .dark main,
 .dark .bg-gray-100,
 .dark .bg-gray-200 {
-  background-color: #0D110F !important;
+  background-color: #0D0115 !important;
   color: #FFFFFF !important;
 }
 
 .dark .bg-white {
-  background-color: #141A16 !important;
+  background-color: #12021E !important;
   color: #FFFFFF !important;
   border-color: rgba(255, 255, 255, 0.08) !important;
 }
@@ -393,7 +393,7 @@ html.dark .bg-gray-100 {
 .dark .bg-\[\#FAFAF9\],
 .dark .bg-\[\#FAF7F5\],
 .dark .bg-\[\#FDFBF7\] {
-  background-color: #0D110F !important;
+  background-color: #0D0115 !important;
   color: #FFFFFF !important;
 }
 
@@ -401,7 +401,7 @@ html.dark .bg-gray-100 {
 .dark .bg-gray-50\/50,
 .dark .bg-gray-50\/80,
 .dark .bg-stone-50 {
-  background-color: #141A16 !important;
+  background-color: #12021E !important;
   border-color: rgba(255, 255, 255, 0.08) !important;
 }
 
@@ -427,9 +427,9 @@ html:not(.dark) textarea::placeholder {
 .dark input,
 .dark textarea,
 .dark select {
-  background-color: #12131A !important;
-  color: #E6F7F0 !important;
-  border-color: rgba(94, 234, 212, 0.2) !important;
+  background-color: #1A032A !important;
+  color: #FAF2FF !important;
+  border-color: rgba(165, 7, 250, 0.2) !important;
 }
 .dark input::placeholder,
 .dark textarea::placeholder {
@@ -438,22 +438,22 @@ html:not(.dark) textarea::placeholder {
 .dark input:focus,
 .dark textarea:focus,
 .dark select:focus {
-  border-color: #5EEAD4 !important;
-  box-shadow: 0 0 0 2px rgba(94, 234, 212, 0.25) !important;
+  border-color: #D8B4FE !important;
+  box-shadow: 0 0 0 2px rgba(165, 7, 250, 0.25) !important;
 }
 
 .dark table,
 .dark tr,
 .dark td,
 .dark th {
-  background-color: #181922 !important;
-  color: #E6F7F0 !important;
-  border-color: rgba(94, 234, 212, 0.15) !important;
+  background-color: #1A032A !important;
+  color: #FAF2FF !important;
+  border-color: rgba(165, 7, 250, 0.15) !important;
 }
 
 .dark header {
   background-color: rgba(24, 25, 34, 0.92) !important;
-  border-color: rgba(94, 234, 212, 0.18) !important;
+  border-color: rgba(165, 7, 250, 0.18) !important;
 }
 
 /* Script font and luxury styling from flor.zip */
@@ -517,14 +517,14 @@ html:not(.dark) textarea::placeholder {
 
 /* Utilidades del tema dinámico */
 .theme-btn-primary {
-  background-color: var(--theme-btn-primary-bg, #163422);
+  background-color: var(--theme-btn-primary-bg, #8B09CD);
   color: var(--theme-btn-primary-text, #ffffff);
 }
 .theme-btn-primary:hover {
-  background-color: var(--theme-btn-primary-hover, #1F452E);
+  background-color: var(--theme-btn-primary-hover, #A507FA);
 }
 .theme-btn-secondary {
-  background-color: var(--theme-btn-secondary-bg, #FF97A4);
+  background-color: var(--theme-btn-secondary-bg, #A507FA);
   color: var(--theme-btn-secondary-text, #ffffff);
 }
 

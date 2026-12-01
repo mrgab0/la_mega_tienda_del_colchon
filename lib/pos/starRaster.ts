@@ -272,8 +272,8 @@ export function buildStarRasterPayload(order: TicketOrderData, lang: "es" | "en"
   const isEs = lang === "es";
 
   // ENCABEZADO BOUTIQUE ULTRA-COMPACTO
-  y = canvas.drawCenteredText("BONBON FLOWERS HOUSTON", y, { scaleX: 2, scaleY: 2, bold: true }) + 2;
-  y = canvas.drawCenteredText("High Floral Design • Tel: (346) 739-2730", y, { scaleX: 1, scaleY: 2 }) + 4;
+  y = canvas.drawCenteredText("LA MEGA TIENDA DEL COLCHÓN HOUSTON", y, { scaleX: 2, scaleY: 2, bold: true }) + 2;
+  y = canvas.drawCenteredText("High Floral Design • Tel: 0414-1584360", y, { scaleX: 1, scaleY: 2 }) + 4;
 
   canvas.drawDoubleLine(y);
   y += 5;
@@ -372,7 +372,7 @@ export function buildStarRasterPayload(order: TicketOrderData, lang: "es" | "en"
   ) + 4;
 
   // PIE DE RECIBO AL RAS DEL CORTE
-  y = canvas.drawCenteredText("¡Gracias por su compra! ♡ bonbonflowershouston.com", y, { scaleX: 1, scaleY: 2, bold: true }) + 2;
+  y = canvas.drawCenteredText("¡Gracias por su compra! ♡ lamegatiendadelcolchon.com", y, { scaleX: 1, scaleY: 2, bold: true }) + 2;
 
   return canvas.exportStarRasterBuffer();
 }

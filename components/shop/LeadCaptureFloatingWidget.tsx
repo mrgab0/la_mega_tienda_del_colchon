@@ -85,7 +85,7 @@ export function LeadCaptureFloatingWidget() {
         {!isExpanded && !successCoupon ? (
           <button
             onClick={() => setIsExpanded(true)}
-            className="flex items-center gap-2.5 bg-[#163422] text-white px-4 py-3 rounded-full shadow-2xl border-2 border-[#C5A059] hover:scale-105 active:scale-95 transition-all group"
+            className="flex items-center gap-2.5 bg-[#8B09CD] text-white px-4 py-3 rounded-full shadow-2xl border-2 border-[#C5A059] hover:scale-105 active:scale-95 transition-all group"
           >
             <span className="w-8 h-8 rounded-full bg-[#C5A059] text-stone-950 flex items-center justify-center font-bold shadow-xs">
               <Gift size={16} className="group-hover:rotate-12 transition-transform" />
@@ -109,7 +109,7 @@ export function LeadCaptureFloatingWidget() {
             </button>
           </button>
         ) : (
-          <div className="bg-[#163422] text-white p-5 rounded-3xl shadow-2xl border-2 border-[#C5A059] relative space-y-3.5">
+          <div className="bg-[#8B09CD] text-white p-5 rounded-3xl shadow-2xl border-2 border-[#C5A059] relative space-y-3.5">
             <button
               onClick={handleClose}
               className="absolute top-3.5 right-3.5 text-white/60 hover:text-white p-1 rounded-full"
@@ -192,8 +192,8 @@ export function LeadCaptureFloatingWidget() {
           </button>
 
           <img
-            src="https://bonbonflowershouston.com/logo.png"
-            alt="Bonbon Flowers"
+            src="/images/logo-mega.jpg"
+            alt="La Mega Tienda del Colchón"
             className="w-16 h-16 rounded-full mx-auto border-2 border-[#C5A059] shadow-md object-cover"
           />
 
@@ -219,7 +219,7 @@ export function LeadCaptureFloatingWidget() {
               </strong>
               <button
                 onClick={handleCopyCoupon}
-                className="w-full py-3 bg-[#163422] text-white border border-[#C5A059] rounded-xl font-bold text-xs uppercase tracking-wider"
+                className="w-full py-3 bg-[#8B09CD] text-white border border-[#C5A059] rounded-xl font-bold text-xs uppercase tracking-wider"
               >
                 {copied ? (isSpanish ? "✓ Copiado al portapapeles" : "✓ Copied to clipboard") : (isSpanish ? "Copiar Cupón y Comprar" : "Copy Coupon & Shop")}
               </button>
@@ -237,7 +237,7 @@ export function LeadCaptureFloatingWidget() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3.5 bg-[#163422] hover:bg-[#1B2E22] text-white border border-[#C5A059] rounded-xl font-bold text-xs uppercase tracking-wider shadow-lg transition-all"
+                className="w-full py-3.5 bg-[#8B09CD] hover:bg-[#1B2E22] text-white border border-[#C5A059] rounded-xl font-bold text-xs uppercase tracking-wider shadow-lg transition-all"
               >
                 {loading ? (isSpanish ? "Generando Cupón..." : "Generating Coupon...") : (isSpanish ? "Obtener 10% de Regalo Ahora" : "Get 10% Gift Now")}
               </button>
@@ -254,7 +254,7 @@ export function LeadCaptureFloatingWidget() {
   return (
     <div className="fixed bottom-24 sm:bottom-6 right-4 sm:right-6 z-40 max-w-xs bg-white dark:bg-[#141A16] text-stone-900 dark:text-white p-5 rounded-2xl border border-gray-200 dark:border-white/10 shadow-2xl space-y-3 animate-in slide-in-from-bottom-6">
       <div className="flex justify-between items-start">
-        <span className="text-[10px] font-black uppercase tracking-wider text-[#163422] dark:text-[#E6C98B] flex items-center gap-1.5">
+        <span className="text-[10px] font-black uppercase tracking-wider text-[#8B09CD] dark:text-[#E6C98B] flex items-center gap-1.5">
           <Gift size={12} /> {isSpanish ? "Regalo Especial" : "Special Gift"}
         </span>
         <button onClick={handleClose} className="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">
@@ -271,7 +271,7 @@ export function LeadCaptureFloatingWidget() {
           <strong className="text-lg font-mono tracking-wider">{successCoupon}</strong>
           <button
             onClick={handleCopyCoupon}
-            className="w-full py-1.5 bg-[#163422] text-white rounded-lg text-xs font-bold"
+            className="w-full py-1.5 bg-[#8B09CD] text-white rounded-lg text-xs font-bold"
           >
             {copied ? (isSpanish ? "Copiado" : "Copied") : (isSpanish ? "Copiar" : "Copy")}
           </button>
@@ -289,7 +289,7 @@ export function LeadCaptureFloatingWidget() {
           <button
             type="submit"
             disabled={loading}
-            className="px-3 py-2 bg-[#163422] hover:bg-[#1B2E22] text-white rounded-lg text-xs font-bold whitespace-nowrap"
+            className="px-3 py-2 bg-[#8B09CD] hover:bg-[#1B2E22] text-white rounded-lg text-xs font-bold whitespace-nowrap"
           >
             {loading ? "..." : (isSpanish ? "Obtener" : "Get")}
           </button>

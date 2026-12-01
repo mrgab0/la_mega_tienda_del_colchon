@@ -69,15 +69,15 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
 
       <main className="nosotros-page-root flex-1">
         
-        {/* HERO EDITORIAL: HISTORIA DE BONBON FLOWERS HOUSTON */}
+        {/* HERO EDITORIAL: HISTORIA DE LA MEGA TIENDA DEL COLCHÓN HOUSTON */}
         <section className="relative overflow-hidden py-16 md:py-24 bg-gradient-to-b from-[#fff0ef]/60 via-transparent to-transparent dark:from-[#141A16]/60 dark:via-transparent dark:to-transparent border-b border-[#D4AF37]/20">
           <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto text-center space-y-4">
               
               {/* Kicker */}
-              <div className="inline-flex items-center gap-2 bg-stone-100 dark:bg-stone-900/80 text-[#163422] dark:text-[#E6C98B] border border-[#D4AF37]/40 dark:border-[#E6C98B]/30 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-[0.2em] shadow-sm">
-                <Sparkles size={13} className="text-[#163422] dark:text-[#E6C98B]" />
-                <span>{isEn ? "Floral Boutique & Storytelling" : "Boutique Floral & Storytelling"}</span>
+              <div className="inline-flex items-center gap-2 bg-stone-100 dark:bg-stone-900/80 text-[#8B09CD] dark:text-[#E6C98B] border border-[#D4AF37]/40 dark:border-[#E6C98B]/30 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-[0.2em] shadow-sm">
+                <Sparkles size={13} className="text-[#8B09CD] dark:text-[#E6C98B]" />
+                <span>{isEn ? "Floral Boutique & Storytelling" : "Mega Tienda del Colchón & Storytelling"}</span>
               </div>
 
               {/* Título Principal */}
@@ -89,18 +89,18 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
               <p className="text-base sm:text-lg text-stone-700 dark:text-[#CBD5E1] leading-relaxed font-medium pt-2">
                 {isEn ? (
                   <>
-                    At <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">Bonbon Flowers Houston</strong>, we were born in Houston, Texas with a single mission: to transform every emotion into an unforgettable floral work of art. We handpick the freshest premium export roses to craft luxury buchón bouquets, signature boxes, and exclusive arrangements that celebrate life, love, and timeless memories.
+                    At <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">La Mega Tienda del Colchón</strong>, we were born in Barinas, Venezuela with a single mission: to transform every emotion into an unforgettable floral work of art. We handpick the freshest premium export roses to craft luxury buchón bouquets, signature boxes, and exclusive arrangements that celebrate life, love, and timeless memories.
                   </>
                 ) : (
                   <>
-                    En <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">Bonbon Flowers Houston</strong>, nacimos en Houston, Texas con un solo propósito: transformar cada sentimiento en una obra de arte floral inolvidable. Seleccionamos las rosas y flores más frescas de exportación para confeccionar ramos buchones, cajas de lujo y arreglos exclusivos que celebran la vida, el amor y los momentos que perduran.
+                    En <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">La Mega Tienda del Colchón</strong>, nacimos en Barinas, Venezuela con un solo propósito: transformar cada sentimiento en una obra de arte floral inolvidable. Seleccionamos las rosas y flores más frescas de exportación para confeccionar colchones ortopédicos, cajas de lujo y arreglos exclusivos que celebran la vida, el amor y los momentos que perduran.
                   </>
                 )}
               </p>
 
               <div className="flex flex-wrap justify-center items-center gap-4 text-xs font-bold text-stone-500 dark:text-[#94A3B8] pt-2">
                 <span className="flex items-center gap-1">
-                  <MapPin size={15} className="text-[#163422] dark:text-[#E6C98B]" /> Houston, TX
+                  <MapPin size={15} className="text-[#8B09CD] dark:text-[#E6C98B]" /> Barinas, Venezuela
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1">
@@ -108,7 +108,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1">
-                  <Heart size={15} className="text-[#163422] dark:text-[#E6C98B]" /> {isEn ? "Master Florists" : "Floristas Expertos"}
+                  <Heart size={15} className="text-[#8B09CD] dark:text-[#E6C98B]" /> {isEn ? "Master Florists" : "Floristas Expertos"}
                 </span>
               </div>
 
@@ -118,7 +118,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto mt-14">
               
               <div className="bg-white/80 dark:bg-[#141A16]/80 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-stone-200 dark:border-[#E6C98B]/20 shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-lg hover:border-[#E6C98B]/40 hover:-translate-y-1 transition-all">
-                <div className="w-12 h-12 rounded-2xl bg-stone-100 dark:bg-emerald-950/60 text-[#163422] dark:text-[#E6C98B] flex items-center justify-center mb-4 shadow-sm border border-stone-200 dark:border-[#E6C98B]/30">
+                <div className="w-12 h-12 rounded-2xl bg-stone-100 dark:bg-emerald-950/60 text-[#8B09CD] dark:text-[#E6C98B] flex items-center justify-center mb-4 shadow-sm border border-stone-200 dark:border-[#E6C98B]/30">
                   <Heart size={24} />
                 </div>
                 <h3 className="font-serif font-black text-lg text-stone-900 dark:text-[#FFFFFF] mb-2">
@@ -136,7 +136,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                   <Sparkles size={24} />
                 </div>
                 <h3 className="font-serif font-black text-lg text-stone-900 dark:text-[#FFFFFF] mb-2">
-                  {isEn ? "Haute Floral Couture" : "Diseño de Alta Floristería"}
+                  {isEn ? "Haute Floral Couture" : "Diseño de Descanso Ortopédico"}
                 </h3>
                 <p className="text-xs text-stone-600 dark:text-[#CBD5E1] leading-relaxed font-medium">
                   {isEn
@@ -171,8 +171,8 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
             {/* Cabecera del Blog */}
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-stone-200 dark:border-stone-800 pb-6">
               <div className="space-y-2">
-                <div className="inline-flex items-center gap-2 bg-stone-100 dark:bg-stone-900/80 border border-stone-200 dark:border-[#E6C98B]/20 text-[#163422] dark:text-[#E6C98B] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider">
-                  <BookOpen size={14} className="text-[#163422] dark:text-[#E6C98B]" />
+                <div className="inline-flex items-center gap-2 bg-stone-100 dark:bg-stone-900/80 border border-stone-200 dark:border-[#E6C98B]/20 text-[#8B09CD] dark:text-[#E6C98B] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider">
+                  <BookOpen size={14} className="text-[#8B09CD] dark:text-[#E6C98B]" />
                   <span>{isEn ? "Blog & Floral Insights" : "Blog & Consejos Florales"}</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-serif font-black text-stone-900 dark:text-[#FFFFFF]">
@@ -193,8 +193,8 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                     onClick={() => setSelectedTag(tag.id)}
                     className={`px-4 py-2 rounded-full text-xs font-black transition-all whitespace-nowrap border ${
                       selectedTag === tag.id
-                        ? "bg-[#163422] dark:bg-[#163422] text-white dark:text-white border-[#163422] dark:border-[#E6C98B]/50 shadow-sm"
-                        : "bg-white dark:bg-stone-900 text-stone-800 dark:text-[#CBD5E1] border-stone-200 dark:border-stone-800 hover:border-[#E6C98B]/40 hover:text-[#163422] dark:hover:text-[#E6C98B]"
+                        ? "bg-[#8B09CD] dark:bg-[#8B09CD] text-white dark:text-white border-[#8B09CD] dark:border-[#E6C98B]/50 shadow-sm"
+                        : "bg-white dark:bg-stone-900 text-stone-800 dark:text-[#CBD5E1] border-stone-200 dark:border-stone-800 hover:border-[#E6C98B]/40 hover:text-[#8B09CD] dark:hover:text-[#E6C98B]"
                     }`}
                   >
                     {tag.label}
@@ -227,7 +227,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                       />
                       <div className="absolute top-4 left-4">
                         <span className="bg-[#1A1C1C]/80 backdrop-blur-md text-white text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">
-                          {isEn ? "Floral Boutique" : "Boutique Floral"}
+                          {isEn ? "Floral Boutique" : "Mega Tienda del Colchón"}
                         </span>
                       </div>
                     </Link>
@@ -236,14 +236,14 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                     <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                       <div className="space-y-2.5">
                         <div className="flex items-center gap-2 text-[11px] text-stone-500 dark:text-[#94A3B8] font-bold">
-                          <Calendar size={13} className="text-[#163422] dark:text-[#E6C98B]" />
+                          <Calendar size={13} className="text-[#8B09CD] dark:text-[#E6C98B]" />
                           <span>{new Date(post.createdAt || Date.now()).toLocaleDateString(isEn ? "en-US" : "es-ES", { month: "short", day: "numeric", year: "numeric" })}</span>
                           <span>•</span>
                           <span>{isEn ? "3 min read" : "3 min de lectura"}</span>
                         </div>
 
                         <Link href={isEn ? `/nosotros/${post.slug}` : `/es/nosotros/${post.slug}`}>
-                          <h3 className="font-serif font-black text-lg text-stone-900 dark:text-[#FFFFFF] group-hover:text-[#163422] dark:group-hover:text-[#E6C98B] transition-colors line-clamp-2 leading-snug">
+                          <h3 className="font-serif font-black text-lg text-stone-900 dark:text-[#FFFFFF] group-hover:text-[#8B09CD] dark:group-hover:text-[#E6C98B] transition-colors line-clamp-2 leading-snug">
                             {post.title}
                           </h3>
                         </Link>
@@ -257,10 +257,10 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                       <div className="pt-3 border-t border-stone-100 dark:border-stone-800">
                         <Link
                           href={isEn ? `/nosotros/${post.slug}` : `/es/nosotros/${post.slug}`}
-                          className="inline-flex items-center gap-1.5 text-xs font-black text-stone-800 dark:text-[#E6C98B] hover:text-[#163422] dark:hover:text-[#2DD4BF] group-hover:translate-x-1 transition-transform"
+                          className="inline-flex items-center gap-1.5 text-xs font-black text-stone-800 dark:text-[#E6C98B] hover:text-[#8B09CD] dark:hover:text-[#2DD4BF] group-hover:translate-x-1 transition-transform"
                         >
                           <span>{isEn ? "Read Full Article" : "Leer Artículo Completo"}</span>
-                          <ArrowRight size={14} className="text-[#163422] dark:text-[#E6C98B]" />
+                          <ArrowRight size={14} className="text-[#8B09CD] dark:text-[#E6C98B]" />
                         </Link>
                       </div>
                     </div>
@@ -280,25 +280,25 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
             </h2>
             <p className="text-sm text-stone-600 dark:text-[#CBD5E1] max-w-xl mx-auto font-medium leading-relaxed">
               {isEn
-                ? "Browse our exclusive online catalog with same-day delivery in Houston, TX or contact our floral designers to create a custom arrangement."
-                : "Conoce nuestro catálogo con entregas en Houston, TX o comunícate directamente con nuestros floristas para diseñar un ramo a tu medida."}
+                ? "Browse our exclusive online catalog with same-day delivery in Barinas, Venezuela or contact our floral designers to create a custom arrangement."
+                : "Conoce nuestro catálogo con entregas en Barinas, Venezuela o comunícate directamente con nuestros floristas para diseñar un ramo a tu medida."}
             </p>
             <div className="flex flex-wrap justify-center items-center gap-3 pt-2">
               <Link
                 href={isEn ? "/productos" : "/es/productos"}
-                className="bg-[#163422] hover:bg-[#1B2E22] text-white px-7 py-3.5 rounded-full font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-2"
+                className="bg-[#8B09CD] hover:bg-[#1B2E22] text-white px-7 py-3.5 rounded-full font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-2"
               >
                 <Gift size={16} />
                 <span>{isEn ? "Explore Flower Catalog" : "Explorar Catálogo de Flores"}</span>
               </Link>
               <a
-                href={isEn ? "https://wa.me/13467392730?text=Hello!%20I%20am%20visiting%20your%20About%20page%20and%20would%20like%20to%20order%20a%20custom%20flower%20arrangement." : "https://wa.me/13467392730?text=¡Hola!%20Leí%20su%20página%20de%20Nosotros%20y%20quisiera%20cotizar%20un%20arreglo%20floral%20personalizado."}
+                href={isEn ? "https://wa.me/584141584360?text=Hello!%20I%20am%20visiting%20your%20About%20page%20and%20would%20like%20to%20order%20a%20custom%20flower%20arrangement." : "https://wa.me/584141584360?text=¡Hola!%20Leí%20su%20página%20de%20Nosotros%20y%20quisiera%20cotizar%20un%20arreglo%20floral%20personalizado."}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-emerald-600 hover:bg-emerald-700 text-white px-7 py-3.5 rounded-full font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-2"
               >
                 <MessageCircle size={16} />
-                <span>{isEn ? "Chat on WhatsApp (+1 346 739 2730)" : "Hablar por WhatsApp (+1 346 739 2730)"}</span>
+                <span>{isEn ? "Chat on WhatsApp (0414-1584360)" : "Hablar por WhatsApp (0414-1584360)"}</span>
               </a>
             </div>
           </div>

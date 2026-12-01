@@ -102,7 +102,7 @@ export default function AdminLoginPage() {
         {step === "password" && (
           <>
             <div className="text-center space-y-3">
-              <div className="w-16 h-16 bg-[#FF97A4]/15 text-[#FF97A4] rounded-2xl mx-auto flex items-center justify-center border border-[#FF97A4]/30 shadow-inner">
+              <div className="w-16 h-16 bg-[#A507FA]/15 text-[#A507FA] rounded-2xl mx-auto flex items-center justify-center border border-[#A507FA]/30 shadow-inner">
                 <Lock size={28} />
               </div>
               <h1 className="text-2xl font-serif font-black text-[#1A1C1C]">Acceso al Panel Admin</h1>
@@ -120,14 +120,14 @@ export default function AdminLoginPage() {
             <form onSubmit={handlePasswordSubmit} className="space-y-5">
               <div className="space-y-1.5">
                 <label className="text-xs font-bold uppercase tracking-wider text-gray-500 flex items-center gap-1.5">
-                  <ShieldCheck size={14} className="text-[#FF97A4]" /> Contraseña de Administración
+                  <ShieldCheck size={14} className="text-[#A507FA]" /> Contraseña de Administración
                 </label>
                 <div className="relative">
                   <input
                     type={showPassword ? "text" : "password"}
                     name="password"
                     placeholder="••••••••••••"
-                    className="w-full p-4 pr-12 border-2 rounded-2xl text-sm font-medium focus:outline-none focus:border-[#FF97A4] focus:ring-2 focus:ring-[#FF97A4]/20 transition-all text-stone-900"
+                    className="w-full p-4 pr-12 border-2 rounded-2xl text-sm font-medium focus:outline-none focus:border-[#A507FA] focus:ring-2 focus:ring-[#A507FA]/20 transition-all text-stone-900"
                     required
                     autoFocus
                   />
@@ -145,7 +145,7 @@ export default function AdminLoginPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full bg-[#FF97A4] text-white py-4 rounded-full font-bold text-sm hover:bg-[#B0004A] transition-all shadow-lg shadow-[#FF97A4]/20 disabled:bg-gray-300 flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full bg-[#A507FA] text-white py-4 rounded-full font-bold text-sm hover:bg-[#B0004A] transition-all shadow-lg shadow-[#A507FA]/20 disabled:bg-gray-300 flex items-center justify-center gap-2 cursor-pointer"
               >
                 {loading ? (
                   <span>Verificando credenciales...</span>
@@ -191,7 +191,7 @@ export default function AdminLoginPage() {
                   value={twoFactorCode}
                   onChange={(e) => setTwoFactorCode(e.target.value.replace(/\D/g, ""))}
                   placeholder="0 0 0 0 0 0"
-                  className="w-full p-4 border-2 border-purple-200 rounded-2xl text-center font-mono text-2xl font-black tracking-[0.5em] focus:outline-none focus:border-[#FF97A4] focus:ring-2 focus:ring-[#FF97A4]/20 text-stone-900"
+                  className="w-full p-4 border-2 border-purple-200 rounded-2xl text-center font-mono text-2xl font-black tracking-[0.5em] focus:outline-none focus:border-[#A507FA] focus:ring-2 focus:ring-[#A507FA]/20 text-stone-900"
                   required
                   autoFocus
                 />
@@ -212,7 +212,7 @@ export default function AdminLoginPage() {
                 type="button"
                 onClick={handleRequestRescueEmail}
                 disabled={sendingRescue}
-                className="text-xs text-[#FF97A4] font-bold hover:underline flex items-center justify-center gap-1.5 mx-auto cursor-pointer"
+                className="text-xs text-[#A507FA] font-bold hover:underline flex items-center justify-center gap-1.5 mx-auto cursor-pointer"
               >
                 <Mail size={14} />
                 {sendingRescue ? "Enviando correo de auxilio..." : "¿Problemas con tu 2FA? Enviar Código de Rescate por Email"}
@@ -232,7 +232,7 @@ export default function AdminLoginPage() {
         {step === "rescue" && (
           <div className="space-y-5 animate-in fade-in duration-300">
             <div className="text-center space-y-2">
-              <div className="w-16 h-16 bg-pink-50 text-[#FF97A4] rounded-2xl mx-auto flex items-center justify-center border border-pink-100 shadow-inner">
+              <div className="w-16 h-16 bg-pink-50 text-[#A507FA] rounded-2xl mx-auto flex items-center justify-center border border-pink-100 shadow-inner">
                 <Mail size={28} />
               </div>
               <h1 className="text-2xl font-serif font-black text-[#1A1C1C]">Rescate de Emergencia 🔑</h1>
@@ -261,7 +261,7 @@ export default function AdminLoginPage() {
                   value={rescueCode}
                   onChange={(e) => setRescueCode(e.target.value.replace(/\D/g, ""))}
                   placeholder="0 0 0 0 0 0"
-                  className="w-full p-4 border-2 border-pink-300 rounded-2xl text-center font-mono text-2xl font-black tracking-[0.5em] focus:outline-none focus:border-[#FF97A4] text-stone-900"
+                  className="w-full p-4 border-2 border-pink-300 rounded-2xl text-center font-mono text-2xl font-black tracking-[0.5em] focus:outline-none focus:border-[#A507FA] text-stone-900"
                   required
                   autoFocus
                 />
@@ -270,7 +270,7 @@ export default function AdminLoginPage() {
               <button
                 type="submit"
                 disabled={loading || rescueCode.length < 6}
-                className="w-full bg-[#FF97A4] text-white py-4 rounded-full font-bold text-sm hover:bg-[#B0004A] transition-all shadow-md disabled:bg-gray-300 flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full bg-[#A507FA] text-white py-4 rounded-full font-bold text-sm hover:bg-[#B0004A] transition-all shadow-md disabled:bg-gray-300 flex items-center justify-center gap-2 cursor-pointer"
               >
                 {loading ? "Validando Rescate..." : "Ingreso de Emergencia 🚀"}
               </button>
@@ -281,7 +281,7 @@ export default function AdminLoginPage() {
                 type="button"
                 onClick={handleRequestRescueEmail}
                 disabled={sendingRescue}
-                className="text-gray-500 font-bold hover:text-[#FF97A4] flex items-center gap-1 cursor-pointer"
+                className="text-gray-500 font-bold hover:text-[#A507FA] flex items-center gap-1 cursor-pointer"
               >
                 <RefreshCw size={12} /> Reenviar Correo
               </button>
@@ -300,7 +300,7 @@ export default function AdminLoginPage() {
         <div className="pt-4 border-t text-center">
           <a
             href="/"
-            className="text-xs font-bold text-gray-400 hover:text-[#FF97A4] transition-colors flex items-center justify-center gap-1.5"
+            className="text-xs font-bold text-gray-400 hover:text-[#A507FA] transition-colors flex items-center justify-center gap-1.5"
           >
             <Flower2 size={14} /> Volver a la Tienda Pública
           </a>

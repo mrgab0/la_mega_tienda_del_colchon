@@ -10,8 +10,8 @@ interface InquiryModalProps {
 export const InquiryModal = ({ isOpen, onClose }: InquiryModalProps) => {
   if (!isOpen) return null;
 
-  const phone = "13467392730";
-  const defaultMessage = "¡Hola! 🌸 Me gustaría recibir asesoría personalizada para elegir el arreglo floral ideal. ¿Me podrían ayudar?";
+  const phone = "584141584360";
+  const defaultMessage = "¡Hola! 🌸 Me gustaría recibir asesoría personalizada para elegir el colchón ideal. ¿Me podrían ayudar?";
   const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(defaultMessage)}`;
 
   return (

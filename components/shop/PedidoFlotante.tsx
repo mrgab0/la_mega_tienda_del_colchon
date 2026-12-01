@@ -27,7 +27,7 @@ export const PedidoFlotante = () => {
       href={isSpanish ? `/es/checkout/confirmacion?orderId=${orderId}` : `/checkout/confirmacion?orderId=${orderId}`}
       className="fixed top-20 left-4 z-[100] flex items-center gap-2 bg-[#1A1C1C] text-white px-4 py-2 rounded-full shadow-lg hover:bg-black transition-all animate-bounce"
     >
-      <Truck size={16} className="text-[#FF97A4]" />
+      <Truck size={16} className="text-[#A507FA]" />
       <span className="text-xs font-bold uppercase tracking-widest">{isSpanish ? "Pedido en camino" : "Order on the way"}</span>
     </Link>
   );

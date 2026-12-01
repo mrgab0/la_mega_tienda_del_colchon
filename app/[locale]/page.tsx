@@ -29,7 +29,7 @@ export const revalidate = 60;
 
 export default async function LocalizedHome({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale });
+  await getTranslations({ locale });
 
   let products: any[] = [];
   let siteConfig: any = null;
@@ -49,7 +49,6 @@ export default async function LocalizedHome({ params }: { params: Promise<{ loca
     products = uniqueProducts.slice(0, 24);
     siteConfig = siteConfigRes?.data;
 
-    // Resolución de candidatos para el Hero Showcase según configuración
     const mode = siteConfig?.heroProductMode || "popular";
     if (mode === "single" && siteConfig?.heroProductId) {
       const match = plainProducts.find((p: any) => String(p._id) === String(siteConfig.heroProductId));
@@ -60,24 +59,20 @@ export default async function LocalizedHome({ params }: { params: Promise<{ loca
       if (matched.length > 0) heroProducts = matched;
     }
 
-    // Modo "popular" o fallback seguro
     if (heroProducts.length === 0) {
       const count = Number(siteConfig?.heroPopularCount) || 10;
       heroProducts = plainProducts.slice(0, count);
     }
   } catch (err) {
-    console.warn("Aviso: No se pudo conectar a la base de datos durante el pre-renderizado estático de [locale]/page. Usando valores seguros.", err);
+    console.warn("Aviso: No se pudo conectar a la base de datos durante el pre-renderizado estático de [locale]/page.", err);
   }
 
   return (
-    <main className="min-h-screen bg-white dark:bg-[#0B0C10] text-stone-800 dark:text-gray-100 transition-colors duration-300 relative overflow-x-hidden">
-      {/* Cabecera, Navegación, Hero 2-Columnas y 5 Categorías Circulares Stitch 1:1 */}
+    <main className="min-h-screen bg-white dark:bg-[#0D0115] text-stone-800 dark:text-gray-100 transition-colors duration-300 relative overflow-x-hidden">
       <StitchMobileHeaderAndHero siteConfig={siteConfig} heroProducts={heroProducts} locale={locale} />
 
-      {/* 4 Pilares de Excelencia (Entrega Mismo Día, Tarjeta Caligrafiada, Rosas Ecuador, White Glove) */}
       <PillarsOfExcellence />
 
-      {/* Módulo iFrame Personalizado (si está activo en el Administrador) */}
       {siteConfig?.enableCustomIframe && (
         <CustomIframeSection
           title={siteConfig.customIframeTitle}
@@ -85,23 +80,19 @@ export default async function LocalizedHome({ params }: { params: Promise<{ loca
         />
       )}
 
-      {/* Vitrina "Composiciones Esculturales / Most Loved" con Filtros Interactivos */}
       <HomeProductShowcase products={products} />
 
-      {/* Banner de Entregas y Zonas de Cobertura en Houston (River Oaks, Galleria, Katy, Woodlands) */}
       <HoustonDeliveryBanner
-        phone="(346) 739-2730"
-        whatsappUrl="https://wa.me/13467392730?text=Hola!%20Quisiera%20pedir%20flores%20en%20Houston."
+        phone="0414-1584360"
+        whatsappUrl="https://wa.me/584141584360?text=Hola!%20Quisiera%20informaci%C3%B3n%20sobre%20colchones%20en%20Barinas."
       />
 
-      {/* Sección de Ubicación y Cobertura en Houston (Mapa estilizado y tarjeta flotante) */}
       <StoreLocationSection
-        phone="(346) 739-2730"
-        email="contacto@bonbonflowershouston.com"
-        whatsappUrl="https://wa.me/13467392730?text=Hola!%20Quisiera%20pedir%20flores%20en%20Houston."
+        phone="0414-1584360"
+        email="contacto@lamegatiendadelcolchon.com"
+        whatsappUrl="https://wa.me/584141584360?text=Hola!%20Quisiera%20informaci%C3%B3n%20sobre%20colchones%20en%20Barinas."
       />
 
-      {/* Secciones de Reseñas y Feed de Instagram */}
       <SocialAndReviewsSection
         enableReviews={siteConfig?.enableReviewsSection !== false}
         reviewsTitle={siteConfig?.reviewsTitle}
@@ -109,14 +100,12 @@ export default async function LocalizedHome({ params }: { params: Promise<{ loca
         countText={siteConfig?.reviewsCountText}
         trustpilotWidgetHtml={siteConfig?.trustpilotWidgetHtml}
         enableSocialFeed={siteConfig?.enableSocialFeed !== false}
-        socialTitle={siteConfig?.socialFeedTitle || "Síguenos en Instagram 📸"}
+        socialTitle={siteConfig?.socialFeedTitle || "Síguenos en Instagram @lamegatiendadelcolchon 📸"}
         embedHtml={siteConfig?.socialEmbedHtml}
-        instagramUrl={siteConfig?.instagramUrl || "https://www.instagram.com/bonbonflowers__?stkn=MXBnc3hsbHVlM3psMQ=="}
+        instagramUrl={siteConfig?.instagramUrl || "https://www.instagram.com/lamegatiendadelcolchon/reels/"}
       />
 
-      {/* Footer de Lujo */}
       <Footer siteConfig={siteConfig} />
     </main>
   );
 }
-

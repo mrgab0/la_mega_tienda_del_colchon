@@ -82,9 +82,9 @@ export function ProductFloralConfigurator({
     <div className="bg-white dark:bg-[#12131A] p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 space-y-6">
       <div className="border-b pb-3 border-gray-100 dark:border-gray-800 flex items-center justify-between">
         <h2 className="text-sm font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 flex items-center gap-2">
-          <Sparkles size={18} className="text-[#FF97A4]" /> Configurador Floral (Colores & Volúmenes Stitch)
+          <Sparkles size={18} className="text-[#A507FA]" /> Configurador Floral (Colores & Volúmenes Stitch)
         </h2>
-        <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-pink-50 dark:bg-pink-950/60 text-[#FF97A4] border border-pink-200 dark:border-pink-900/50">
+        <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-pink-50 dark:bg-pink-950/60 text-[#A507FA] border border-pink-200 dark:border-pink-900/50">
           Atelier Interactivo
         </span>
       </div>
@@ -112,7 +112,7 @@ export function ProductFloralConfigurator({
                 onClick={() => toggleColor(preset.name)}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-2 border ${
                   isSelected
-                    ? "bg-[#163422] text-white border-[#163422] shadow-sm ring-2 ring-[#FF97A4]/40"
+                    ? "bg-[#8B09CD] text-white border-[#8B09CD] shadow-sm ring-2 ring-[#A507FA]/40"
                     : "bg-gray-50 dark:bg-gray-900 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:border-gray-400"
                 }`}
               >
@@ -143,7 +143,7 @@ export function ProductFloralConfigurator({
               }
             }}
             placeholder="Añadir otro color (ej. Coral Velvet)..."
-            className="p-2.5 border rounded-xl text-xs flex-1 dark:bg-gray-900 dark:text-white dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+            className="p-2.5 border rounded-xl text-xs flex-1 dark:bg-gray-900 dark:text-white dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
           />
           <button
             type="button"
@@ -175,7 +175,7 @@ export function ProductFloralConfigurator({
                   <span className="font-extrabold text-xs text-gray-900 dark:text-white block">
                     {tier.label}
                   </span>
-                  <span className="text-[11px] text-[#163422] dark:text-[#5EEAD4] font-bold">
+                  <span className="text-[11px] text-[#8B09CD] dark:text-[#5EEAD4] font-bold">
                     {tier.stems} tallos • ${tier.price.toFixed(2)} USD
                   </span>
                 </div>
@@ -223,7 +223,7 @@ export function ProductFloralConfigurator({
           <button
             type="button"
             onClick={addStemTier}
-            className="bg-[#163422] text-white py-2.5 px-3 rounded-xl text-xs font-bold hover:bg-black transition-colors flex items-center justify-center gap-1 shadow-sm"
+            className="bg-[#8B09CD] text-white py-2.5 px-3 rounded-xl text-xs font-bold hover:bg-black transition-colors flex items-center justify-center gap-1 shadow-sm"
           >
             <Plus size={14} /> Añadir Tier
           </button>
@@ -233,7 +233,7 @@ export function ProductFloralConfigurator({
       {/* 3. INFORMACIÓN SOBRE EL MODIFICADOR DE ROSA EXTRA */}
       <div className="pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs bg-pink-50/50 dark:bg-pink-950/20 p-3.5 rounded-xl border border-pink-100 dark:border-pink-900/30">
         <div className="flex items-center gap-2.5">
-          <Sparkles size={16} className="text-[#FF97A4] flex-shrink-0" />
+          <Sparkles size={16} className="text-[#A507FA] flex-shrink-0" />
           <div>
             <span className="font-bold text-gray-800 dark:text-gray-200 block">
               Modificador de Rosa Extra Activo

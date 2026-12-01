@@ -63,12 +63,12 @@ export function FlashSaleCollectionsSection() {
             {/* Encabezado del Flash Sale & Contador */}
             <div className="space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 bg-[#163422] text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-md animate-pulse">
+                <span className="inline-flex items-center gap-1.5 bg-[#8B09CD] text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-md animate-pulse">
                   <Tag size={12} />
                   <span>Oferta Flash • -25% OFF</span>
                 </span>
                 <span className="text-xs font-bold text-gray-500 dark:text-gray-400 flex items-center gap-1">
-                  <Clock size={13} className="text-[#163422] dark:text-[#C5A059]" />
+                  <Clock size={13} className="text-[#8B09CD] dark:text-[#C5A059]" />
                   <span>Termina en:</span>
                 </span>
               </div>
@@ -94,7 +94,7 @@ export function FlashSaleCollectionsSection() {
                   <span className="text-[10px] uppercase font-extrabold text-gray-700 dark:text-gray-200 tracking-wider">Min</span>
                 </div>
                 <div className="bg-stone-50 dark:bg-gray-800/80 p-3 rounded-2xl border border-gray-200/80 dark:border-gray-700 shadow-sm">
-                  <span className="font-serif font-black text-2xl sm:text-3xl text-[#163422] dark:text-[#C5A059] block">
+                  <span className="font-serif font-black text-2xl sm:text-3xl text-[#8B09CD] dark:text-[#C5A059] block">
                     {String(timeLeft.seconds).padStart(2, '0')}
                   </span>
                   <span className="text-[10px] uppercase font-extrabold text-gray-700 dark:text-gray-200 tracking-wider">Seg</span>
@@ -112,7 +112,7 @@ export function FlashSaleCollectionsSection() {
                   decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <span className="absolute top-2 left-2 bg-[#163422] text-white text-[10px] font-black px-2.5 py-0.5 rounded-full">
+                <span className="absolute top-2 left-2 bg-[#8B09CD] text-white text-[10px] font-black px-2.5 py-0.5 rounded-full">
                   🔥 Más Vendido
                 </span>
               </div>
@@ -140,7 +140,7 @@ export function FlashSaleCollectionsSection() {
                   price: 119.99,
                   image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500&auto=format&fit=crop&q=80"
                 })}
-                className="w-full inline-flex items-center justify-center gap-2 bg-[#163422] hover:bg-[#1B2E22] dark:bg-[#163422] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-3.5 px-6 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-lg active:scale-95"
+                className="w-full inline-flex items-center justify-center gap-2 bg-[#8B09CD] hover:bg-[#1B2E22] dark:bg-[#8B09CD] dark:hover:bg-[#1E432C] text-white dark:text-white dark:border dark:border-[#E6C98B]/50 py-3.5 px-6 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-lg active:scale-95"
               >
                 <ShoppingBag size={16} />
                 <span>Aprovechar Oferta Flash Ahora</span>
@@ -163,7 +163,7 @@ export function FlashSaleCollectionsSection() {
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors" />
               <Link
                 href="/productos?cat=rosas"
-                className="relative z-10 bg-white text-stone-900 hover:bg-[#163422] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
+                className="relative z-10 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
               >
                 Rosas de Lujo ↗
               </Link>
@@ -181,7 +181,7 @@ export function FlashSaleCollectionsSection() {
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors" />
               <Link
                 href="/productos?cat=bouquets"
-                className="relative z-10 bg-white text-stone-900 hover:bg-[#163422] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
+                className="relative z-10 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
               >
                 Bouquets Mixtos ↗
               </Link>
@@ -199,7 +199,7 @@ export function FlashSaleCollectionsSection() {
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors" />
               <Link
                 href="/productos?cat=cajas"
-                className="relative z-10 bg-white text-stone-900 hover:bg-[#163422] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
+                className="relative z-10 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
               >
                 Cajas Velvet ↗
               </Link>
@@ -217,7 +217,7 @@ export function FlashSaleCollectionsSection() {
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors" />
               <Link
                 href="/productos?cat=adicionales"
-                className="relative z-10 bg-white text-stone-900 hover:bg-[#163422] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
+                className="relative z-10 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
               >
                 Regalos & Extras ↗
               </Link>

@@ -13,30 +13,30 @@ import { revalidatePath } from "next/cache";
 const DEFAULT_CORPORATE_ACCOUNTS: ICorporateAccount[] = [
   {
     id: "contacto",
-    email: "contacto@bonbonflowershouston.com",
-    name: "Bonbon Flowers Houston",
+    email: "contacto@lamegatiendadelcolchon.com",
+    name: "La Mega Tienda del Colchón",
     role: "Atención al Cliente",
-    color: "#163422",
+    color: "#8B09CD",
     isDefault: true,
-    signature: "Bonbon Flowers Houston • Boutique Digital de Flores de Lujo",
+    signature: "La Mega Tienda del Colchón • Boutique Digital de Flores de Lujo",
   },
   {
     id: "sales",
-    email: "sales@bonbonflowershouston.com",
+    email: "sales@lamegatiendadelcolchon.com",
     name: "Ventas & Pedidos VIP",
     role: "Ventas y Cotizaciones",
     color: "#C5A059",
     isDefault: false,
-    signature: "Equipo de Ventas • Bonbon Flowers Houston",
+    signature: "Equipo de Ventas • La Mega Tienda del Colchón",
   },
   {
     id: "ceo",
-    email: "ceo@bonbonflowershouston.com",
+    email: "ceo@lamegatiendadelcolchon.com",
     name: "Dirección Ejecutiva",
     role: "Gerencia General",
     color: "#0F1210",
     isDefault: false,
-    signature: "Dirección Ejecutiva • Bonbon Flowers Houston",
+    signature: "Dirección Ejecutiva • La Mega Tienda del Colchón",
   },
 ];
 
@@ -188,7 +188,7 @@ export async function sendCustomEmailAction(data: {
       data.attachments && data.attachments.length > 0
         ? `
         <div style="margin-top: 24px; padding: 16px; background-color: #F8FAF9; border: 1px solid rgba(22, 52, 34, 0.12); border-radius: 12px;">
-          <strong style="color: #163422; font-size: 13px;">📎 Archivos y Fotos Adjuntas (${data.attachments.length}):</strong>
+          <strong style="color: #8B09CD; font-size: 13px;">📎 Archivos y Fotos Adjuntas (${data.attachments.length}):</strong>
           <div style="margin-top: 10px;">
             ${data.attachments
               .map((att) => {
@@ -200,14 +200,14 @@ export async function sendCustomEmailAction(data: {
                   <div style="margin-bottom: 12px;">
                     <a href="${att.url}" target="_blank" style="text-decoration: none;">
                       <img src="${att.url}" alt="${att.filename}" style="max-width: 100%; max-height: 280px; border-radius: 10px; border: 1px solid #E5E7EB; display: block; object-fit: cover;" />
-                      <span style="font-size: 11px; color: #163422; font-weight: bold; display: block; margin-top: 6px;">🔍 Clic para ampliar: ${att.filename}</span>
+                      <span style="font-size: 11px; color: #8B09CD; font-weight: bold; display: block; margin-top: 6px;">🔍 Clic para ampliar: ${att.filename}</span>
                     </a>
                   </div>
                 `;
                 }
                 return `
                 <div style="margin-bottom: 6px;">
-                  <a href="${att.url}" target="_blank" style="color: #163422; font-size: 12px; font-weight: bold; text-decoration: underline;">
+                  <a href="${att.url}" target="_blank" style="color: #8B09CD; font-size: 12px; font-weight: bold; text-decoration: underline;">
                     📄 Descargar: ${att.filename}
                   </a>
                 </div>
@@ -224,7 +224,7 @@ export async function sendCustomEmailAction(data: {
       preheader: data.subject.trim(),
       bodyHtml: `
         <div>
-          ${data.customerName ? `<p style="font-size: 15px; font-weight: bold; color: #163422; margin-bottom: 16px;">Estimado/a ${data.customerName},</p>` : ""}
+          ${data.customerName ? `<p style="font-size: 15px; font-weight: bold; color: #8B09CD; margin-bottom: 16px;">Estimado/a ${data.customerName},</p>` : ""}
           <div style="font-size: 14px; line-height: 1.7; color: #2D3748;">
             ${data.bodyHtml}
           </div>
@@ -455,7 +455,7 @@ export async function saveCorporateAccountsAction(accounts: ICorporateAccount[])
         email,
         name,
         role: acc.role?.trim() || "General",
-        color: acc.color || "#163422",
+        color: acc.color || "#8B09CD",
         isDefault: Boolean(acc.isDefault),
         signature: acc.signature || "",
       };

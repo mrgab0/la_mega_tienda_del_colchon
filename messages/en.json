@@ -1,23 +1,23 @@
 {
   "Index": {
-    "title": "Bonbon Flowers Houston",
-    "description": "We transform the art of gifting into a modern boutique experience. Vibrant designs that breathe sophistication.",
-    "exploreButton": "Explore Collection",
+    "title": "La Mega Tienda del Colchón",
+    "description": "Orthopedic, pillow top, memory foam mattresses and sleep essentials in Barinas, Venezuela.",
+    "exploreButton": "Explore Mattresses",
     "premiumSelection": "Premium Selection",
-    "ourFlowers": "Our Flowers",
+    "ourFlowers": "Our Mattresses",
     "viewCatalog": "View full catalog",
-    "noProducts": "No products available at the moment."
+    "noProducts": "No mattresses available at the moment."
   },
   "Nav": {
     "home": "Home",
-    "catalog": "Catalog",
+    "catalog": "Mattresses",
     "about": "About Us",
     "contact": "Contact",
     "cart": "Cart"
   },
   "nav": {
     "home": "Home",
-    "catalog": "Catalog",
+    "catalog": "Mattresses",
     "tracking": "📦 Tracking",
     "about": "About Us",
     "contact": "Contact",
@@ -28,13 +28,13 @@
     "added": "Added!"
   },
   "Catalog": {
-    "headerBadge": "🌸 Full Catalog & Addons",
+    "headerBadge": "🛏️ Full Mattress & Sleep Catalog",
     "headerTitle": "Explore Our Entire Collection",
-    "headerDesc": "Discover signature floral arrangements and add special details like chocolates, balloons, teddy bears, and butterflies to craft the perfect gift.",
+    "headerDesc": "Discover orthopedic mattresses, pocket springs, memory foam, cooling pillows and bases to upgrade your sleep.",
     "allTab": "🌐 All Items",
-    "flowersTab": "🌹 Flowers",
-    "addonsTab": "✨ Addons",
-    "searchPlaceholder": "Search bouquets, roses, chocolates, balloons...",
+    "flowersTab": "🛏️ Mattresses",
+    "addonsTab": "✨ Accessories",
+    "searchPlaceholder": "Search orthopedic, queen, king, pillow...",
     "sortBy": "Sort by:",
     "featured": "Featured 🌟",
     "priceLowHigh": "Price: Low to High ($)",
@@ -46,41 +46,41 @@
     "noResultsTitle": "No results found for that search",
     "noResultsDesc": "Try changing keywords or selecting \"All\" in categories.",
     "viewAllBtn": "View Entire Catalog",
-    "addonBadge": "Addon",
+    "addonBadge": "Accessory",
     "addToCart": "Add to Cart",
     "added": "Added!"
   },
   "ProductDetail": {
-    "includesTitle": "What's included in this arrangement?",
-    "addonsTitle": "Complete your Gift (Optional)",
-    "descriptionTitle": "Details & Description",
+    "includesTitle": "What's included in this product?",
+    "addonsTitle": "Complete Your Sleep Setup (Optional)",
+    "descriptionTitle": "Details & Specifications",
     "addToCart": "Add to Cart",
     "addedToCart": "Added to Cart! ✓",
-    "flowerCount": "Flowers",
-    "bouquetType": "Presentation",
-    "inStock": "In Stock & available for delivery",
+    "flowerCount": "Height",
+    "bouquetType": "Firmness",
+    "inStock": "In Stock & ready for dispatch",
     "backToCatalog": "Back to Catalog",
-    "customMessage": "Optional custom message",
+    "customMessage": "Optional delivery note",
     "selectOptions": "Select options"
   },
   "Cart": {
-    "title": "Your Gift Cart",
+    "title": "Your Sleep Cart",
     "emptyTitle": "Your cart is empty",
-    "emptyDesc": "Explore our floral collection and add unique arrangements or special addons.",
-    "exploreBtn": "Explore Collection",
+    "emptyDesc": "Explore our mattress collection and add orthopedic mattresses or sleep accessories.",
+    "exploreBtn": "Explore Mattresses",
     "subtotal": "Subtotal",
     "checkoutBtn": "Proceed to Checkout",
-    "addonsLabel": "Included addons"
+    "addonsLabel": "Included options"
   },
   "Checkout": {
     "title": "Complete Your Order",
     "subtitle": "Enter delivery details and select your preferred payment method.",
     "deliveryInfo": "Delivery Information",
     "recipientName": "Recipient Full Name",
-    "recipientPhone": "Contact Phone Number",
+    "recipientPhone": "Contact Phone / WhatsApp",
     "address": "Full Delivery Address",
     "deliveryDate": "Desired Delivery Date",
-    "cardMessage": "Gift Card Custom Message",
+    "cardMessage": "Delivery Instructions",
     "paymentMethod": "Payment Method",
     "orderSummary": "Order Summary",
     "subtotal": "Subtotal",
@@ -90,38 +90,38 @@
     "applyCoupon": "Apply",
     "discount": "Coupon Discount",
     "placeOrder": "Confirm & Place Order",
-    "manualVerificationNote": "Manual payment verification. Upon confirmation, you will see payment instructions on screen & WhatsApp."
+    "manualVerificationNote": "Fast payment verification. Upon confirmation, you will see payment instructions on screen & WhatsApp."
   },
   "Reviews": {
     "badge": "100% Verified Reviews",
-    "title": "What Our Houston Customers Say ⭐⭐⭐⭐⭐",
+    "title": "What Our Barinas Customers Say ⭐⭐⭐⭐⭐",
     "score": "4.9 / 5.0",
     "countText": "+180 Verified Reviews",
     "verifiedPurchase": "Verified Purchase",
-    "rev1": "Simply spectacular! The bouquet of red roses arrived flawless in under 45 minutes. My husband was thrilled with the custom printed card.",
-    "rev1Name": "Carolina M.",
-    "rev1Location": "Houston, TX (77087)",
+    "rev1": "Amazing orthopedic mattress! Back pain gone and same-day delivery in Barinas.",
+    "rev1Name": "Carlos M.",
+    "rev1Location": "Alto Barinas, Barinas",
     "rev1Date": "2 days ago",
-    "rev2": "Same-day delivery service was outstanding. The app autocompleted my address in 1 second using fingerprint. Highly recommended!",
+    "rev2": "Bought a Queen combo with cooling pillows at Av. Sucre showroom. Outstanding service.",
     "rev2Name": "Alejandro V.",
-    "rev2Location": "Katy / West Houston",
+    "rev2Location": "Barinas Centro",
     "rev2Date": "4 days ago",
-    "rev3": "Top quality fresh flowers and the presentation in the boutique pink box looks super elegant. The best flower delivery service in Houston.",
+    "rev3": "Top quality fabric and real factory warranty. Best mattress store in Barinas!",
     "rev3Name": "Mariana R.",
-    "rev3Location": "The Woodlands, TX",
+    "rev3Location": "Barinas, VE",
     "rev3Date": "1 week ago"
   },
   "Footer": {
-    "address1": "Houston, TX",
-    "address2": "Same-Day Delivery",
-    "boutique": "Digital Boutique",
-    "copyright": "© 2026 Bonbon Flowers Houston. All rights reserved.",
+    "address1": "Avenida Sucre, Barinas",
+    "address2": "Local & Nationwide Delivery",
+    "boutique": "La Mega Tienda del Colchón",
+    "copyright": "© 2026 La Mega Tienda del Colchón. All rights reserved.",
     "accept": "We accept:",
-    "cards": "Visa • MC • Amex • Discover"
+    "cards": "Pago Móvil • Zelle • Cash • Cards"
   },
   "WhatsApp": {
-    "message": "Hi! I'd like more information.",
-    "vip": "VIP Support",
-    "consultation": "Floral Consultation"
+    "message": "Hi! I'd like help choosing a mattress.",
+    "vip": "Direct Support",
+    "consultation": "Sleep Advice"
   }
 }

@@ -47,7 +47,7 @@ export function DynamicQrEditor() {
   // Form inputs
   const [title, setTitle] = useState("");
   const [customCode, setCustomCode] = useState("");
-  const [destinationUrl, setDestinationUrl] = useState("https://bonbonflowerhouston.com/productos");
+  const [destinationUrl, setDestinationUrl] = useState("https://lamegatiendadelcolchon.com/productos");
   const [description, setDescription] = useState("");
   const [isSaving, setIsSaving] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -58,7 +58,7 @@ export function DynamicQrEditor() {
   // Design config
   const [designConfig, setDesignConfig] = useState<QrDesignConfig>({
     stylePreset: "luxury", // Luxury as default for dynamic
-    fgColor: "#163422",
+    fgColor: "#8B09CD",
     bgColor: "#FFFFFF",
     eyeColor: "#D4AF37",
     includeLogo: true, // PALOMITA ACTIVADA POR DEFECTO
@@ -89,7 +89,7 @@ export function DynamicQrEditor() {
   }, []);
 
   // Compute live redirect URL for the QR currently being created/previewed
-  const currentDomain = typeof window !== "undefined" ? window.location.origin : "https://bonbonflowerhouston.com";
+  const currentDomain = typeof window !== "undefined" ? window.location.origin : "https://lamegatiendadelcolchon.com";
   
   const livePreviewUrl = useMemo(() => {
     if (selectedForPreview) {
@@ -187,7 +187,7 @@ export function DynamicQrEditor() {
   const resetForm = () => {
     setTitle("");
     setCustomCode("");
-    setDestinationUrl("https://bonbonflowerhouston.com/productos");
+    setDestinationUrl("https://lamegatiendadelcolchon.com/productos");
     setDescription("");
     setIsEditing(false);
     setEditingId(null);
@@ -199,15 +199,15 @@ export function DynamicQrEditor() {
       setDesignConfig((prev) => ({
         ...prev,
         stylePreset: "floral",
-        fgColor: "#163422",
+        fgColor: "#8B09CD",
         bgColor: "#FFF5F7",
-        eyeColor: "#FF97A4",
+        eyeColor: "#A507FA",
       }));
     } else if (preset === "luxury") {
       setDesignConfig((prev) => ({
         ...prev,
         stylePreset: "luxury",
-        fgColor: "#163422",
+        fgColor: "#8B09CD",
         bgColor: "#FFFFFF",
         eyeColor: "#D4AF37",
       }));
@@ -305,7 +305,7 @@ export function DynamicQrEditor() {
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="Ej: Tarjeta Ramo Rosas San Valentín"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
               </div>
 
@@ -323,7 +323,7 @@ export function DynamicQrEditor() {
                     value={customCode}
                     onChange={(e) => setCustomCode(e.target.value)}
                     placeholder="rosas-madres (o vacío para autogenerar)"
-                    className="w-full px-3 py-2.5 rounded-r-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4] disabled:opacity-50"
+                    className="w-full px-3 py-2.5 rounded-r-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA] disabled:opacity-50"
                   />
                 </div>
               </div>
@@ -339,8 +339,8 @@ export function DynamicQrEditor() {
                 required
                 value={destinationUrl}
                 onChange={(e) => setDestinationUrl(e.target.value)}
-                placeholder="https://bonbonflowerhouston.com/productos/ramo-rosas"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+                placeholder="https://lamegatiendadelcolchon.com/productos/ramo-rosas"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
               />
               <p className="text-[11px] text-gray-400 mt-1">
                 Puedes apuntar a tu tienda, un video de agradecimiento, encuesta o WhatsApp.
@@ -391,11 +391,11 @@ export function DynamicQrEditor() {
                       includeLogo: e.target.checked,
                     }))
                   }
-                  className="w-5 h-5 rounded text-[#B0004A] focus:ring-[#FF97A4] border-gray-300 cursor-pointer accent-[#B0004A]"
+                  className="w-5 h-5 rounded text-[#B0004A] focus:ring-[#A507FA] border-gray-300 cursor-pointer accent-[#B0004A]"
                 />
                 <label htmlFor="includeLogoDyn" className="cursor-pointer select-none">
                   <span className="font-bold text-xs sm:text-sm text-gray-900 dark:text-gray-100 block">
-                    Incluir Logo Oficial de Bonbon Flowers
+                    Incluir Logo Oficial de La Mega Tienda del Colchón
                   </span>
                   <span className="text-[11px] text-gray-500 dark:text-gray-400">
                     Añade el logo corporativo centrado y protegido.
@@ -483,7 +483,7 @@ export function DynamicQrEditor() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Buscar por nombre o enlace..."
-              className="w-full pl-9 pr-3 py-2 text-xs rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+              className="w-full pl-9 pr-3 py-2 text-xs rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
             />
           </div>
         </div>

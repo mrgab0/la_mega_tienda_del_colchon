@@ -34,17 +34,17 @@ export default function AdminSeoPage() {
     const { data } = await getSiteConfig();
     if (data) {
       setConfig(data);
-      setTitle(data.seoTitle || "Bonbon Flowers Houston | Boutique Digital de Alta Floristería");
-      setDescription(data.seoDescription || "Floristería exclusiva con arreglos florales de lujo, rosas y detalles personalizados a domicilio con entrega express en Houston, TX.");
-      setKeywords(data.seoKeywords || "floristeria, flores a domicilio, arreglos florales, rosas, ramos de flores, regalos, houston tx, bonbon flowers");
-      setOgImage(data.ogImage || "https://bonbonflowershouston.com/logo.png");
+      setTitle(data.seoTitle || "La Mega Tienda del Colchón | Boutique Digital de Descanso Ortopédico");
+      setDescription(data.seoDescription || "Tienda de Colchones exclusiva con colchones y descanso de lujo, rosas y detalles personalizados a domicilio con entrega express en Barinas, Venezuela.");
+      setKeywords(data.seoKeywords || "floristeria, flores a domicilio, colchones y descanso, rosas, ramos de flores, regalos, houston tx, bonbon flowers");
+      setOgImage(data.ogImage || "/images/logo-mega.jpg");
       setGoogleVerification(data.googleSiteVerification || "");
       setBingVerification(data.bingSiteVerification || "");
       setAnalyticsId(data.googleAnalyticsId || "");
-      setBusinessName(data.businessName || "Bonbon Flowers");
-      setBusinessPhone(data.businessPhone || "+1 (346) 739-2730");
-      setBusinessAddress(data.businessAddress || "Houston, TX");
-      setBusinessCity(data.businessCity || "Houston, TX");
+      setBusinessName(data.businessName || "La Mega Tienda del Colchón");
+      setBusinessPhone(data.businessPhone || "0414-1584360");
+      setBusinessAddress(data.businessAddress || "Barinas, Venezuela");
+      setBusinessCity(data.businessCity || "Barinas, Venezuela");
     }
     setLoading(false);
   }
@@ -152,7 +152,7 @@ export default function AdminSeoPage() {
                     name="seoTitle"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
-                    placeholder="Ej: Bonbon Flowers Houston | Boutique Digital de Alta Floristería"
+                    placeholder="Ej: La Mega Tienda del Colchón | Boutique Digital de Descanso Ortopédico"
                     className="p-3 border rounded-2xl text-xs font-bold text-[#1A1C1C] dark:text-white dark:bg-gray-900 border-gray-200 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
@@ -182,7 +182,7 @@ export default function AdminSeoPage() {
                     name="seoKeywords"
                     value={keywords}
                     onChange={(e) => setKeywords(e.target.value)}
-                    placeholder="Ej: floristeria, flores a domicilio, arreglos florales, rosas"
+                    placeholder="Ej: floristeria, flores a domicilio, colchones y descanso, rosas"
                     className="p-3 border rounded-2xl text-xs font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-900 border-gray-200 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   />
                 </div>
@@ -211,7 +211,7 @@ export default function AdminSeoPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 <div className="flex flex-col gap-1">
-                  <label className="text-xs font-bold text-gray-700 dark:text-gray-300">Nombre de la Floristería</label>
+                  <label className="text-xs font-bold text-gray-700 dark:text-gray-300">Nombre de la Tienda de Colchones</label>
                   <input
                     name="businessName"
                     value={businessName}
@@ -286,14 +286,14 @@ export default function AdminSeoPage() {
 
                 <div className="p-4 bg-gray-50 dark:bg-gray-900/80 rounded-2xl border border-gray-200 dark:border-gray-800 space-y-1">
                   <div className="flex items-center gap-2 text-[11px] text-gray-600 dark:text-gray-400">
-                    <span className="w-4 h-4 rounded-full bg-pink-100 text-[#FF97A4] flex items-center justify-center font-bold text-[9px]">B</span>
-                    <span>https://bonbonflowershouston.com</span>
+                    <span className="w-4 h-4 rounded-full bg-pink-100 text-[#A507FA] flex items-center justify-center font-bold text-[9px]">B</span>
+                    <span>https://lamegatiendadelcolchon.com</span>
                   </div>
                   <h3 className="text-sm font-bold text-blue-700 dark:text-blue-400 hover:underline cursor-pointer leading-snug">
-                    {title || "Bonbon Flowers Houston | Boutique Digital de Alta Floristería"}
+                    {title || "La Mega Tienda del Colchón | Boutique Digital de Descanso Ortopédico"}
                   </h3>
                   <p className="text-xs text-gray-600 dark:text-gray-300 line-clamp-2 leading-relaxed">
-                    {description || "Floristería exclusiva con arreglos florales de lujo, rosas y detalles personalizados a domicilio con entrega express en Houston, TX."}
+                    {description || "Tienda de Colchones exclusiva con colchones y descanso de lujo, rosas y detalles personalizados a domicilio con entrega express en Barinas, Venezuela."}
                   </p>
                 </div>
               </div>

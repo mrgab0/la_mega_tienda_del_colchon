@@ -53,7 +53,7 @@ export async function POST(req: Request) {
         if (p.images && p.images.length > 0 && p.images[0]) {
           availableImages.push({
             url: p.images[0],
-            alt: `${p.name} - Bonbon Flowers Houston`
+            alt: `${p.name} - La Mega Tienda del Colchón`
           });
         }
       });
@@ -65,12 +65,12 @@ export async function POST(req: Request) {
     const contentImg2 = shuffled[2] || CURATED_FLORAL_IMAGES[2];
     const contentImg3 = shuffled[3] || CURATED_FLORAL_IMAGES[3];
 
-    const systemPrompt = `Eres el redactor jefe y especialista en SEO de contenidos para "Bonbon Flowers Houston", una prestigiosa boutique floral de lujo ubicada en Houston, Texas (bonbonflowershouston.com).
+    const systemPrompt = `Eres el redactor jefe y especialista en SEO de contenidos para "La Mega Tienda del Colchón", una prestigiosa tienda de colchones de lujo ubicada en Barinas, Venezuela (lamegatiendadelcolchon.com).
 Tu objetivo es generar artículos de blog cautivadores, elegantes, informativos y altamente optimizados para los algoritmos de búsqueda de Google (SEO local en Houston y SEO floral e-commerce).
 
 Información del negocio para incluir naturalmente en el post:
-- Nombre: Bonbon Flowers Houston
-- Especialidad: Rosas de lujo, ramos buchones, cajas florales premium, orquídeas, arreglos de aniversario, cumpleaños y fechas románticas.
+- Nombre: La Mega Tienda del Colchón
+- Especialidad: Rosas de lujo, colchones ortopédicos, cajas florales premium, orquídeas, arreglos de aniversario, cumpleaños y fechas románticas.
 - Cobertura de Entrega: Houston, Pearland, Sugar Land, Katy, The Woodlands y áreas metropolitanas de Texas.
 - Servicios: Entrega el mismo día, flores frescas garantizadas, complementos como chocolates finos, globos y dedicatorias de lujo.
 
@@ -84,7 +84,7 @@ Instrucciones estrictas de estructura y formateo tipográfico:
 4. FORMATO DE PUNTOS Y VARIEDADES:
    - Cuando enumeres variedades o puntos clave (1., 2., 3.): resalta el nombre en negrita y cursiva al inicio (ejemplo: '1. ***Rosa damascena* (Rosa de Damasco):** Es la reina indiscutible de las aplicaciones terapéuticas...').
    - Cuando uses viñetas con guiones (-): inicia siempre con el concepto en negrita (ejemplo: '- **Poder antioxidante superior:** Neutraliza los radicales libres...').
-5. CIERRE CON LLAMADO A LA ACCIÓN: La última sección '## Ordena tu experiencia floral en Houston con Bonbon Flowers' debe invitar a visitar la tienda online bonbonflowershouston.com o escribir a WhatsApp (+1 346 739 2730).
+5. CIERRE CON LLAMADO A LA ACCIÓN: La última sección '## Ordena tu experiencia floral en Houston con La Mega Tienda del Colchón' debe invitar a visitar la tienda online lamegatiendadelcolchon.com o escribir a WhatsApp (0414-1584360).
 6. Debes responder ÚNICAMENTE con un objeto JSON válido, sin bloques de código markdown adicionales fuera del JSON, con la siguiente estructura exacta:
 {
   "title": "Título SEO atractivo, elegante y magnético (máximo 70 caracteres)",
@@ -223,9 +223,9 @@ function parseAiJsonSafely(rawText: string, fallbackImage: string) {
       .replace(/\\\\/g, '\\');
 
     return {
-      title: titleMatch ? titleMatch[1] : "Arreglos Florales Exclusivos en Houston",
+      title: titleMatch ? titleMatch[1] : "Colchones y Descanso Exclusivos en Houston",
       slug: slugMatch ? slugMatch[1] : `guia-floral-houston-${Date.now()}`,
-      excerpt: excerptMatch ? excerptMatch[1] : "Guía y recomendaciones de flores finas para ocasiones especiales en Houston, Texas.",
+      excerpt: excerptMatch ? excerptMatch[1] : "Guía y recomendaciones de flores finas para ocasiones especiales en Barinas, Venezuela.",
       content: unescapedContent,
       tags: ["Flores Houston", "Rosas de Lujo", "Regalos Especiales"],
       suggestedImage: fallbackImage

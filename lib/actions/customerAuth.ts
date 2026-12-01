@@ -9,7 +9,7 @@ import {
   verifyAuthenticationResponse
 } from "@simplewebauthn/server";
 
-const RP_NAME = "Bonbon Flowers Houston";
+const RP_NAME = "La Mega Tienda del Colchón";
 
 function resolveRpID(domainFromClient?: string) {
   if (domainFromClient && domainFromClient.trim()) {

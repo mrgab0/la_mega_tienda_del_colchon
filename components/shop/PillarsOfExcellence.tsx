@@ -1,54 +1,55 @@
 "use client";
 
 import React from "react";
-import { Clock, PenTool, Sparkles, UserCheck } from "lucide-react";
+import { Truck, ShieldCheck, Layers, Headphones } from "lucide-react";
 import { usePathname } from "next/navigation";
 
 export function PillarsOfExcellence() {
   const pathname = usePathname();
-  const isSpanish = pathname?.startsWith("/es");
+  const isEnglish = pathname?.startsWith("/en");
+  const isSpanish = !isEnglish;
 
   const pillars = [
     {
-      id: "mismo-dia",
-      title: isSpanish ? "Entrega Mismo Día" : "Same-Day Delivery",
+      id: "despacho-rapido",
+      title: isSpanish ? "Despacho Rápido" : "Fast Dispatch",
       description: isSpanish
-        ? "Ordenando antes de la 1:00 PM con ventana garantizada."
-        : "Order before 1:00 PM with guaranteed window.",
-      icon: Clock,
-      badge: "SAME DAY",
+        ? "Entregas el mismo día en Barinas y envíos a nivel nacional."
+        : "Same-day delivery in Barinas and nationwide shipping.",
+      icon: Truck,
+      badge: "BARINAS & VE",
     },
     {
-      id: "tarjeta-lujo",
-      title: isSpanish ? "Tarjeta de Lujo" : "Luxury Gift Card",
+      id: "garantia-fabrica",
+      title: isSpanish ? "Garantía Directa" : "Factory Warranty",
       description: isSpanish
-        ? "Mensaje personalizado caligrafiado sin costo adicional."
-        : "Complimentary handwritten custom message.",
-      icon: PenTool,
-      badge: isSpanish ? "INCLUIDO" : "INCLUDED",
+        ? "Respaldo certificado de 5 a 10 años en todos nuestros colchones."
+        : "Certified 5 to 10 year factory warranty on all mattresses.",
+      icon: ShieldCheck,
+      badge: isSpanish ? "CERTIFICADA" : "CERTIFIED",
     },
     {
-      id: "rosas-frescas",
-      title: isSpanish ? "Rosas Frescas 100% Naturales" : "100% Natural Fresh Roses",
+      id: "tecnologia-ortopedica",
+      title: isSpanish ? "Tecnología Ortopédica" : "Orthopedic Tech",
       description: isSpanish
-        ? "Corte selecto de exportación con máxima apertura y aroma."
-        : "Select export-grade cut with maximum bloom and fragrance.",
-      icon: Sparkles,
-      badge: isSpanish ? "CALIDAD VIP" : "VIP QUALITY",
+        ? "Resortes Pocket, espuma HD y Memory Foam antiácaros."
+        : "Pocket springs, HD foam and hypoallergenic memory foam.",
+      icon: Layers,
+      badge: isSpanish ? "CONFORT VIP" : "VIP COMFORT",
     },
     {
-      id: "white-glove",
-      title: "White-Glove Service",
+      id: "asesoria-experta",
+      title: isSpanish ? "Asesoría Personalizada" : "Sleep Specialists",
       description: isSpanish
-        ? "Entrega presencial con chofer capacitado y confirmación."
-        : "Hand delivery with trained driver and photo confirmation.",
-      icon: UserCheck,
-      badge: isSpanish ? "HOUSTON CHOFER" : "HOUSTON DRIVER",
+        ? "Te ayudamos a elegir medida y firmeza ideal vía WhatsApp."
+        : "We help you choose the ideal mattress size and firmness.",
+      icon: Headphones,
+      badge: isSpanish ? "ATENCIÓN 1:1" : "1:1 SUPPORT",
     },
   ];
 
   return (
-    <section className="w-full bg-[#FAF7F5] dark:bg-[#0E0F15] py-8 sm:py-10 border-b border-stone-200/60 dark:border-gray-800/80 transition-colors select-none">
+    <section className="w-full bg-[#FAF2FF]/60 dark:bg-[#12021E] py-8 sm:py-10 border-b border-purple-100 dark:border-purple-900/50 transition-colors select-none">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {pillars.map((pillar) => {
@@ -56,18 +57,16 @@ export function PillarsOfExcellence() {
             return (
               <div
                 key={pillar.id}
-                className="group p-5 rounded-2xl bg-white dark:bg-[#15161F] border border-stone-200/80 dark:border-gray-800 shadow-sm hover:shadow-md transition-all duration-300 flex items-start gap-4 hover:-translate-y-0.5"
+                className="group p-5 rounded-2xl bg-white dark:bg-[#1A032A] border border-purple-100 dark:border-purple-800/60 shadow-sm hover:shadow-md hover:border-[#8B09CD]/40 transition-all duration-300 flex items-start gap-4 hover:-translate-y-0.5"
               >
-                <div className="w-12 h-12 rounded-xl bg-pink-50 dark:bg-pink-950/40 border border-[#FF97A4]/20 flex items-center justify-center text-[#B0004A] dark:text-[#FF97A4] shrink-0 group-hover:scale-110 transition-transform">
+                <div className="w-12 h-12 rounded-xl bg-[#FAF2FF] dark:bg-purple-950/80 border border-purple-200 dark:border-purple-700/50 flex items-center justify-center text-[#8B09CD] dark:text-[#D8B4FE] shrink-0 group-hover:scale-110 transition-transform">
                   <Icon size={22} strokeWidth={1.8} />
                 </div>
                 <div className="space-y-1 min-w-0">
-                  <div className="flex items-center gap-2">
-                    <h3 className="font-bold text-xs sm:text-sm text-stone-900 dark:text-white uppercase tracking-wider truncate">
-                      {pillar.title}
-                    </h3>
-                  </div>
-                  <p className="text-xs text-stone-500 dark:text-gray-400 leading-relaxed line-clamp-2">
+                  <h3 className="font-bold text-xs sm:text-sm text-[#12021E] dark:text-white uppercase tracking-wider truncate">
+                    {pillar.title}
+                  </h3>
+                  <p className="text-xs text-stone-600 dark:text-purple-200/80 leading-relaxed line-clamp-2">
                     {pillar.description}
                   </p>
                 </div>

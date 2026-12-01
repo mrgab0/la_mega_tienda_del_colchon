@@ -94,7 +94,7 @@ export function QrCanvasPreview({
         : 0;
 
       // 3. Draw Body Modules (Skipping Finder patterns & logo area)
-      ctx.fillStyle = config.fgColor || "#163422";
+      ctx.fillStyle = config.fgColor || "#8B09CD";
 
       for (let r = 0; r < size; r++) {
         for (let c = 0; c < size; c++) {
@@ -150,7 +150,7 @@ export function QrCanvasPreview({
         const eyeY = offset + startRow * cellSize;
         const eyeW = 7 * cellSize;
 
-        ctx.fillStyle = config.eyeColor || config.fgColor || "#163422";
+        ctx.fillStyle = config.eyeColor || config.fgColor || "#8B09CD";
 
         if (config.stylePreset === "floral") {
           // Rounded flower eye
@@ -180,7 +180,7 @@ export function QrCanvasPreview({
           ctx.fill();
 
           // Center pink/brand pupil
-          ctx.fillStyle = config.eyeColor || "#FF97A4";
+          ctx.fillStyle = config.eyeColor || "#A507FA";
           ctx.beginPath();
           ctx.arc(
             eyeX + 3.5 * cellSize,
@@ -448,14 +448,14 @@ export function QrCanvasPreview({
           <style>
             body { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; margin: 0; }
             img { max-width: 320px; border: 1px solid #eee; border-radius: 12px; }
-            h2 { margin-bottom: 8px; color: #163422; }
+            h2 { margin-bottom: 8px; color: #8B09CD; }
             p { color: #666; font-size: 14px; margin-top: 4px; }
           </style>
         </head>
         <body>
           <h2>${title}</h2>
           <img src="${dataUrl}" />
-          <p>Bonbon Flowers - Houston, TX</p>
+          <p>La Mega Tienda del Colchón - Barinas, Venezuela</p>
           <script>window.onload = function() { window.print(); window.close(); }</script>
         </body>
       </html>
@@ -468,7 +468,7 @@ export function QrCanvasPreview({
       {/* Canvas Card */}
       <div className="relative p-6 bg-white dark:bg-[#1A1D24] rounded-2xl shadow-xl border border-pink-100 dark:border-gray-800 flex flex-col items-center">
         {/* Decorative Badge */}
-        <div className="absolute -top-3.5 px-3 py-1 bg-gradient-to-r from-[#FF97A4] to-[#B0004A] text-white text-xs font-bold rounded-full shadow-md flex items-center gap-1.5">
+        <div className="absolute -top-3.5 px-3 py-1 bg-gradient-to-r from-[#A507FA] to-[#B0004A] text-white text-xs font-bold rounded-full shadow-md flex items-center gap-1.5">
           <Sparkles className="w-3.5 h-3.5" />
           {config.stylePreset === "floral" && "Romántico Floral"}
           {config.stylePreset === "luxury" && "Boutique Esmeralda"}
@@ -496,7 +496,7 @@ export function QrCanvasPreview({
           <select
             value={downloadRes}
             onChange={(e) => setDownloadRes(Number(e.target.value))}
-            className="px-3 py-2 text-xs font-semibold rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 focus:outline-none focus:ring-2 focus:ring-[#FF97A4]"
+            className="px-3 py-2 text-xs font-semibold rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
             title="Resolución de exportación"
           >
             <option value={512}>512px (Web)</option>
@@ -507,9 +507,9 @@ export function QrCanvasPreview({
           <button
             onClick={handleDownloadPng}
             disabled={isRendering}
-            className="flex-1 py-2.5 px-4 bg-[#163422] hover:bg-[#1f4930] text-white rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all"
+            className="flex-1 py-2.5 px-4 bg-[#8B09CD] hover:bg-[#1f4930] text-white rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all"
           >
-            <Download className="w-4 h-4 text-[#FF97A4]" />
+            <Download className="w-4 h-4 text-[#A507FA]" />
             Descargar PNG
           </button>
         </div>

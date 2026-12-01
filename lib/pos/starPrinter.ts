@@ -61,10 +61,10 @@ export function formatTicketText(order: TicketOrderData, lang: "es" | "en" = "es
   const dashLine = "-".repeat(LINE_WIDTH);
 
   let out = "";
-  out += centerText("BONBON FLOWERS HOUSTON") + "\n";
+  out += centerText("LA MEGA TIENDA DEL COLCHÓN HOUSTON") + "\n";
   out += centerText("High Floral Design Boutique") + "\n";
-  out += centerText("Houston, Texas & Metropolitan Areas") + "\n";
-  out += centerText("Tel / WhatsApp: +1 (346) 739-2730") + "\n";
+  out += centerText("Barinas, Venezuela & Metropolitan Areas") + "\n";
+  out += centerText("Tel / WhatsApp: 0414-1584360") + "\n";
   out += divider + "\n";
 
   out += justifyRow(isEs ? "ORDEN #" : "ORDER #", order.orderId) + "\n";
@@ -125,7 +125,7 @@ export function formatTicketText(order: TicketOrderData, lang: "es" | "en" = "es
   out += divider + "\n";
 
   out += centerText(isEs ? "¡Gracias por su preferencia!" : "Thank you for your order!") + "\n";
-  out += centerText("www.bonbonflowershouston.com") + "\n\n\n";
+  out += centerText("www.lamegatiendadelcolchon.com") + "\n\n\n";
 
   return out;
 }
@@ -160,13 +160,13 @@ export function buildStarLineModePayload(order: TicketOrderData, lang: "es" | "e
 
   // Doble altura y anchura para el nombre de la tienda (GS ! 0x11)
   chunks.push(Buffer.from([GS, 0x21, 0x11]));
-  chunks.push(Buffer.from("BONBON FLOWERS\n", "latin1"));
+  chunks.push(Buffer.from("LA MEGA TIENDA DEL COLCHÓN\n", "latin1"));
 
   // Tamaño normal (GS ! 0x00)
   chunks.push(Buffer.from([GS, 0x21, 0x00]));
   chunks.push(Buffer.from("HOUSTON\n", "latin1"));
   chunks.push(Buffer.from("High Floral Design Boutique\n", "latin1"));
-  chunks.push(Buffer.from("Houston, TX - Tel: +1 (346) 739-2730\n", "latin1"));
+  chunks.push(Buffer.from("Barinas, Venezuela - Tel: 0414-1584360\n", "latin1"));
   chunks.push(Buffer.from("================================================\n", "latin1"));
 
   // Alineación izquierda (ESC a 0)
@@ -242,7 +242,7 @@ export function buildStarLineModePayload(order: TicketOrderData, lang: "es" | "e
 
   // Centrar agradecimiento
   chunks.push(Buffer.from([ESC, 0x61, 0x01]));
-  chunks.push(Buffer.from("www.bonbonflowershouston.com\n", "latin1"));
+  chunks.push(Buffer.from("www.lamegatiendadelcolchon.com\n", "latin1"));
   chunks.push(Buffer.from("Flores que inspiran sonrisas\n", "latin1"));
 
   // Alimentar 4 líneas para que salga después de la cuchilla

@@ -41,16 +41,16 @@ export async function POST(req: Request) {
     }
 
     const isTargetEn = targetLanguage === 'en';
-    const systemPrompt = `You are a master bilingual copywriter and luxury floral SEO specialist for "Bonbon Flowers Houston" (bonbonflowershouston.com) in Houston, Texas.
+    const systemPrompt = `You are a master bilingual copywriter and luxury floral SEO specialist for "La Mega Tienda del Colchón" (lamegatiendadelcolchon.com) in Barinas, Venezuela.
 Your job is to translate and elevate the provided blog post into natural, sophisticated ${isTargetEn ? "American English (Texas luxury market)" : "Mexican/Latin American Spanish"}.
 
 Rules:
-1. Preserve the luxury, emotional, and boutique tone of Bonbon Flowers Houston.
+1. Preserve the luxury, emotional, and boutique tone of La Mega Tienda del Colchón.
 2. PRESERVE ALL MARKDOWN STRUCTURE:
    - Subheadings (## and ###) must be preserved and translated.
    - Preserved numbered items (1., 2., 3.) and bullet lists (-).
    - PRESERVE EXACT IMAGE URLS in ![alt text](url) markdown tags, but translate the alt text.
-   - Mention Houston, TX, Pearland, Sugar Land, Katy, and same-day delivery naturally.
+   - Mention Barinas, Venezuela, Pearland, Sugar Land, Katy, and same-day delivery naturally.
 3. Generate a clean URL slug in ${isTargetEn ? "English" : "Spanish"} with lowercase letters and hyphens (e.g., 'the-rose-in-medicine-healing-secrets-and-elegance').
 4. The output must be PURE JSON without markdown backticks:
 {

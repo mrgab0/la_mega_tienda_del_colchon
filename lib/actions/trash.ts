@@ -107,7 +107,7 @@ export async function getTrashItemsAction(params?: {
           subtitle: p.category ? `Categoría: ${p.category}` : undefined,
           details: p.sku ? `SKU: ${p.sku}` : undefined,
           image: Array.isArray(p.images) && p.images.length > 0 ? p.images[0] : (typeof p.images === "string" ? p.images : undefined),
-          badge: p.category || "Floristería",
+          badge: p.category || "Tienda de Colchones",
           price: typeof p.price === "number" ? p.price : undefined,
           deletedAt: p.deletedAt ? new Date(p.deletedAt).toISOString() : new Date().toISOString(),
           createdAt: p.createdAt ? new Date(p.createdAt).toISOString() : undefined,

@@ -18,7 +18,14 @@ export async function createProduct(formData: FormData) {
     const stock = parseInt(formData.get("stock") as string) || 0;
     const sku = formData.get("sku") as string || "";
     
-    // Nuevos campos
+    // Campos de Colchón & Descanso + Compatibilidad
+    const mattressSize = (formData.get("mattressSize") as string) || "";
+    const firmness = (formData.get("firmness") as string) || "";
+    const structureType = (formData.get("structureType") as string) || "";
+    const warrantyYears = parseInt(formData.get("warrantyYears") as string) || 5;
+    const pillowTop = (formData.get("pillowTop") as string) || "";
+    const heightCm = parseInt(formData.get("heightCm") as string) || 28;
+    const brand = (formData.get("brand") as string) || "La Mega Tienda del Colchón";
     const flowerCount = parseInt(formData.get("flowerCount") as string) || 0;
     const bouquetType = formData.get("bouquetType") as string || "";
     const badge = formData.get("badge") as string || "";
@@ -27,13 +34,11 @@ export async function createProduct(formData: FormData) {
     const variantsRaw = formData.getAll("variants") as string[];
     const variants = variantsRaw.filter((v) => v && typeof v === 'string' && v.trim() !== "");
 
-    // Configurador Floral (Colores y Volúmenes de Rosas)
     const availableColorsRaw = (formData.get("availableColors") as string) || "";
     const availableColors = availableColorsRaw
       .split(",")
       .map((c) => c.trim())
-      .filter((c) => c.length > 0)
-      .map((c) => (c.toLowerCase() === "sweet beat" ? "Be Sweet" : c));
+      .filter((c) => c.length > 0);
     const stemTiersJson = (formData.get("stemTiers") as string) || "";
     let stemTiers: any[] = [];
     if (stemTiersJson) {
@@ -41,8 +46,8 @@ export async function createProduct(formData: FormData) {
         stemTiers = JSON.parse(stemTiersJson);
       } catch (e) {}
     }
-    const parsedExtraRosePrice = parseFloat((formData.get("pricePerExtraRose") as string) || "3.50");
-    const pricePerExtraRose = parsedExtraRosePrice >= 3.50 ? parsedExtraRosePrice : 3.50;
+    const parsedExtraRosePrice = parseFloat((formData.get("pricePerExtraRose") as string) || "0");
+    const pricePerExtraRose = isNaN(parsedExtraRosePrice) ? 0 : parsedExtraRosePrice;
 
     // Procesar características
     const featureLabels = formData.getAll("featureLabels") as string[];
@@ -66,6 +71,13 @@ export async function createProduct(formData: FormData) {
       images,
       stock,
       sku,
+      mattressSize,
+      firmness,
+      structureType,
+      warrantyYears,
+      pillowTop,
+      heightCm,
+      brand,
       flowerCount,
       bouquetType,
       badge,
@@ -130,9 +142,9 @@ export async function createBulkProducts(
       return {
         name,
         price: typeof item.price === 'number' && !isNaN(item.price) ? item.price : 0,
-        category: item.category?.trim() || "General",
-        description: item.description?.trim() || `Hermoso arreglo de ${name} elaborado con flores frescas de la más alta calidad en Bonbon Flowers.`,
-        images: item.images && item.images.length > 0 ? item.images : ["https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=800"],
+        category: item.category?.trim() || "Colchones",
+        description: item.description?.trim() || `Colchón ${name} diseñado con tecnología ergonómica y garantía de La Mega Tienda del Colchón.`,
+        images: item.images && item.images.length > 0 ? item.images : ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800"],
         stock: typeof item.stock === 'number' && !isNaN(item.stock) ? item.stock : 10,
         sku,
         slug,
@@ -244,7 +256,14 @@ export async function updateProduct(id: string, formData: FormData) {
     const stock = parseInt(formData.get("stock") as string) || 0;
     const sku = formData.get("sku") as string || "";
     
-    // Nuevos campos
+    // Campos de Colchón & Descanso + Compatibilidad
+    const mattressSize = (formData.get("mattressSize") as string) || "";
+    const firmness = (formData.get("firmness") as string) || "";
+    const structureType = (formData.get("structureType") as string) || "";
+    const warrantyYears = parseInt(formData.get("warrantyYears") as string) || 5;
+    const pillowTop = (formData.get("pillowTop") as string) || "";
+    const heightCm = parseInt(formData.get("heightCm") as string) || 28;
+    const brand = (formData.get("brand") as string) || "La Mega Tienda del Colchón";
     const flowerCount = parseInt(formData.get("flowerCount") as string) || 0;
     const bouquetType = formData.get("bouquetType") as string || "";
     const badge = formData.get("badge") as string || "";
@@ -253,13 +272,11 @@ export async function updateProduct(id: string, formData: FormData) {
     const variantsRaw = formData.getAll("variants") as string[];
     const variants = variantsRaw.filter((v) => v && typeof v === 'string' && v.trim() !== "");
 
-    // Configurador Floral (Colores y Volúmenes de Rosas)
     const availableColorsRaw = (formData.get("availableColors") as string) || "";
     const availableColors = availableColorsRaw
       .split(",")
       .map((c) => c.trim())
-      .filter((c) => c.length > 0)
-      .map((c) => (c.toLowerCase() === "sweet beat" ? "Be Sweet" : c));
+      .filter((c) => c.length > 0);
     const stemTiersJson = (formData.get("stemTiers") as string) || "";
     let stemTiers: any[] = [];
     if (stemTiersJson) {
@@ -267,8 +284,8 @@ export async function updateProduct(id: string, formData: FormData) {
         stemTiers = JSON.parse(stemTiersJson);
       } catch (e) {}
     }
-    const parsedExtraRosePrice = parseFloat((formData.get("pricePerExtraRose") as string) || "3.50");
-    const pricePerExtraRose = parsedExtraRosePrice >= 3.50 ? parsedExtraRosePrice : 3.50;
+    const parsedExtraRosePrice = parseFloat((formData.get("pricePerExtraRose") as string) || "0");
+    const pricePerExtraRose = isNaN(parsedExtraRosePrice) ? 0 : parsedExtraRosePrice;
 
     // Procesar características
     const featureLabels = formData.getAll("featureLabels") as string[];
@@ -294,6 +311,13 @@ export async function updateProduct(id: string, formData: FormData) {
         images,
         stock,
         sku,
+        mattressSize,
+        firmness,
+        structureType,
+        warrantyYears,
+        pillowTop,
+        heightCm,
+        brand,
         flowerCount,
         bouquetType,
         badge,
