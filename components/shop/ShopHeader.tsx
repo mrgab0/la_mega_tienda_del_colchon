@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { ShoppingCart, Fingerprint, Menu, X } from "lucide-react";
+import { ShoppingCart, Menu, X } from "lucide-react";
 import { useCart } from "@/components/shop/Cart/CartContext";
 import { LanguageSwitcher } from "@/components/shop/LanguageSwitcher";
 import { ThemeToggle } from "@/components/shop/ThemeToggle";
@@ -24,124 +24,87 @@ export const ShopHeader = () => {
 
   const navLinks = [
     { href: isEnglish ? "/en" : "/", label: t("home") },
-    { href: `${langPrefix}/productos`, label: isSpanish ? "Colchones" : "Mattresses" },
+    { href: `${langPrefix}/productos`, label: isSpanish ? "Catálogo" : "Catalog" },
     { href: `${langPrefix}/rastreo`, label: t("tracking") },
-    { href: `${langPrefix}/nosotros`, label: t("about") },
     { href: `${langPrefix}/contacto`, label: t("contact") },
   ];
 
   return (
     <>
-      <header
-        className="sticky top-0 z-40 bg-[#8B09CD] dark:bg-[#12021E] text-white backdrop-blur-md border-b border-purple-400/30 dark:border-purple-900/40 shadow-md transition-all"
-      >
-        <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4 xl:gap-6 relative">
-          {/* Logo Presionable hacia el Home */}
-          <Link href={isEnglish ? "/en" : "/"} className="flex items-center gap-3 group flex-shrink-0 relative z-10">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden border-2 border-[#8B09CD]/50 shadow-md group-hover:scale-105 group-active:scale-95 transition-transform bg-[#8B09CD] flex-shrink-0">
-              <img
-                src="/images/logo-mega.jpg"
-                alt="La Mega Tienda del Colchón Logo"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div className="hidden xl:block flex-shrink-0">
-              <span className="text-base font-serif font-black text-white tracking-tight group-hover:text-amber-300 transition-colors block leading-tight">
-                La Mega Tienda{" "}
-                <span className="text-amber-300">del Colchón</span>
-              </span>
-              <span className="text-[9px] uppercase tracking-widest text-purple-100 font-bold block">
-                Av. Sucre • Barinas, VE
-              </span>
-            </div>
+      {/* Top Editorial Announcement Bar */}
+      <div className="bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <div className="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div className="flex items-center gap-gutter-sm">
+            <span className="inline-block w-2 h-2 rounded-full bg-success" role="status" aria-label="Ofertas activas"></span>
+            <p className="font-price text-label-sm text-dark-on-surface-variant">
+              SEMANA DE MEGA OFERTAS — HASTA 30% OFF + ALMOHADAS EN MODELOS SELECCIONADOS
+            </p>
+          </div>
+          <div className="hidden sm:flex items-center gap-gutter-md">
+            <span className="font-price text-label-sm text-dark-on-surface-variant">AV. SUCRE, BARINAS</span>
+            <a href="#catalogo" className="font-price text-label-sm text-dark-primary hover:underline">VER OFERTAS</a>
+          </div>
+        </div>
+      </div>
+
+      {/* Sticky Editorial Header */}
+      <header className="sticky top-0 z-40 bg-dark-surface/95 backdrop-blur-md border-b border-dark-outline-variant">
+        <div className="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+          <Link href={isEnglish ? "/en" : "/"} className="flex items-center gap-gutter-md shrink-0" aria-label="La Mega Tienda del Colchón">
+            <img
+              src="/images/logo-mega.jpg"
+              alt="Logo La Mega Tienda del Colchón"
+              className="h-11 w-auto rounded-sm border border-dark-outline-variant object-contain"
+            />
           </Link>
 
-          {/* Navegación Central (Escritorio) */}
-          <nav className="hidden lg:flex flex-1 min-w-0 items-stretch justify-center h-full overflow-x-auto whitespace-nowrap [&::-webkit-scrollbar]:hidden font-bold text-[11px] xl:text-xs uppercase tracking-wider 2xl:tracking-[0.14em] px-2 relative z-0">
-            {navLinks.map((link, idx) => (
-              <Link
-                key={idx}
-                href={link.href}
-                className="h-full flex items-center px-3.5 xl:px-5 rounded-none border-y-0 border-r border-white/35 first:border-l first:border-white/35 text-white hover:bg-white/15 hover:text-amber-300 transition-colors duration-200"
-              >
-                {link.label}
-              </Link>
-            ))}
+          <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-gutter-xl">
+            {navLinks.map((link) => {
+              const isActive = pathname === link.href || (link.href === "/" && pathname === "/");
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`font-label text-label-lg transition-colors duration-state-change ${
+                    isActive
+                      ? "text-dark-on-surface border-b-2 border-dark-primary pb-0.5"
+                      : "text-dark-on-surface-variant hover:text-dark-primary"
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
-          {/* Acciones Derecha */}
-          <div className="flex items-center gap-2 flex-shrink-0 relative z-10">
-            <button
-              onClick={() => setIsBioModalOpen(true)}
-              className="flex items-center gap-1.5 bg-[#FAF2FF] dark:bg-[#1A032A] text-[#5B21B6] dark:text-purple-200 border border-purple-200 dark:border-purple-800/60 px-2.5 xl:px-3 py-2 rounded-full text-xs font-bold shadow-xs hover:shadow-md hover:border-[#8B09CD] hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-              title={isSpanish ? "Acceso con Huella / Face ID" : "Biometric Access / Face ID"}
+          <div className="flex items-center gap-gutter-sm">
+            <a
+              href="https://wa.me/584141584360"
+              target="_blank"
+              rel="noopener"
+              className="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-secondary-container text-dark-on-secondary-container border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-dark-surface-container-highest"
             >
-              <Fingerprint size={16} />
-              <span className="hidden 2xl:inline text-[11px]">{isSpanish ? "Huella" : "Passkey"}</span>
-            </button>
+              <span className="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span className="font-label text-label-lg">0414-1584360</span>
+            </a>
 
-            <div className="hover:-translate-y-0.5 active:scale-95 transition-all duration-200">
-              <ThemeToggle />
-            </div>
-            <div className="hover:-translate-y-0.5 active:scale-95 transition-all duration-200">
-              <LanguageSwitcher />
-            </div>
-
-            {/* Cart Button */}
-            <div className="relative ml-1">
-              <Link
-                href={`${langPrefix}/checkout`}
-                className="flex items-center gap-1.5 xl:gap-2 bg-[#8B09CD] hover:bg-[#7405AD] text-white px-3 xl:px-4 2xl:px-5 py-2 2xl:py-2.5 rounded-full font-bold text-xs transition-all shadow-md border border-purple-400/30"
-                style={{
-                  backgroundColor: "var(--theme-btn-primary-bg, #8B09CD)",
-                  color: "var(--theme-btn-primary-text, #ffffff)",
-                }}
+            <button
+              id="open-cart-btn"
+              type="button"
+              aria-label="Abrir carrito de compras"
+              className="relative inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant transition-colors duration-state-change hover:bg-dark-surface-container-high"
+            >
+              <span className="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+              <span
+                id="cart-count-badge"
+                className="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary font-price text-label-sm tabular-nums"
               >
-                <ShoppingCart size={18} />
-                <span className="hidden 2xl:inline">{isSpanish ? "Carrito" : "Cart"}</span>
-                {totalCount > 0 && (
-                  <span className="bg-amber-400 text-[#12021E] text-[10px] font-black px-2 py-0.5 rounded-full">
-                    {totalCount}
-                  </span>
-                )}
-              </Link>
-            </div>
-
-            {/* Botón Toggle de Menú Móvil */}
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 rounded-full bg-[#FAF2FF] dark:bg-[#1A032A] text-[#8B09CD] dark:text-white border border-purple-200 dark:border-purple-800 hover:bg-purple-100 dark:hover:bg-purple-900/40 active:scale-95 transition-all"
-              aria-label={isMobileMenuOpen ? (isSpanish ? "Contraer menú" : "Close menu") : (isSpanish ? "Desplegar menú" : "Open menu")}
-            >
-              {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+                {totalCount}
+              </span>
             </button>
           </div>
         </div>
-
-        {/* MENÚ MÓVIL DESPLEGABLE */}
-        {isMobileMenuOpen && (
-          <div className="lg:hidden border-t border-purple-100 dark:border-purple-900/40 bg-white/98 dark:bg-[#12021E]/98 backdrop-blur-xl px-4 py-4 space-y-2 shadow-lg animate-in fade-in slide-in-from-top-2 duration-200">
-            <nav className="flex flex-col gap-2">
-              {navLinks.map((link, idx) => (
-                <Link
-                  key={idx}
-                  href={link.href}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="flex items-center justify-between px-4 py-3 rounded-2xl bg-[#FAF2FF] dark:bg-[#1A032A] text-stone-900 dark:text-white font-bold text-sm shadow-xs active:scale-[0.98] transition-all hover:bg-[#8B09CD] hover:text-white"
-                >
-                  <span>{link.label}</span>
-                  <span className="text-xs text-[#8B09CD] dark:text-purple-300">→</span>
-                </Link>
-              ))}
-            </nav>
-          </div>
-        )}
       </header>
-
-      <CustomerBiometricModal
-        isOpen={isBioModalOpen}
-        onClose={() => setIsBioModalOpen(false)}
-      />
     </>
   );
 };

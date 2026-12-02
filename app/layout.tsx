@@ -19,7 +19,7 @@ const LeadCaptureFloatingWidget = dynamic(() => import("@/components/shop/LeadCa
 const WebsiteLaunchCelebration = dynamic(() => import("@/components/shop/WebsiteLaunchCelebration").then((m) => m.WebsiteLaunchCelebration));
 const RadioColchonPlayer = dynamic(() => import("@/components/shop/RadioColchonPlayer").then((m) => m.RadioColchonPlayer));
 
-import { Playfair_Display, Montserrat, Plus_Jakarta_Sans, Manrope, Great_Vibes } from "next/font/google";
+import { Playfair_Display, Montserrat, Plus_Jakarta_Sans, Manrope, Great_Vibes, Raleway, Spline_Sans_Mono } from "next/font/google";
 
 const greatVibes = Great_Vibes({
   subsets: ["latin"],
@@ -52,6 +52,20 @@ const manrope = Manrope({
   display: "swap",
 });
 
+const raleway = Raleway({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-raleway",
+  display: "swap",
+});
+
+const splineSansMono = Spline_Sans_Mono({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-spline-sans-mono",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: "La Mega Tienda del Colchón | Barinas, Venezuela",
   description: "Colchones ortopédicos, pillow top, memory foam, almohadas y bases de lujo en Avenida Sucre, Barinas. Envíos a toda Venezuela y Radio Colchón en vivo.",
@@ -79,7 +93,7 @@ export default async function RootLayout({
   const doordashConfig = doorDashRes.config;
 
   return (
-    <html lang="es" className={`${playfair.variable} ${montserrat.variable} ${plusJakarta.variable} ${manrope.variable} ${greatVibes.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`dark ${playfair.variable} ${montserrat.variable} ${plusJakarta.variable} ${manrope.variable} ${greatVibes.variable} ${raleway.variable} ${splineSansMono.variable}`} suppressHydrationWarning>
       <head>
         <link rel="icon" href="/logo.png" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
@@ -213,7 +227,7 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body className="font-sans antialiased">
+      <body className={`font-body antialiased bg-dark-surface text-dark-on-surface`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <NextIntlClientProvider locale="es" messages={esMessages}>
             <CartProvider>
