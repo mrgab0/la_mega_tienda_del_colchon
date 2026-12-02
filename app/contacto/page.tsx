@@ -6,5 +6,9 @@ export const metadata = {
 };
 
 export default function ContactoPage() {
-  return <ContactFormClient />;
+  return (
+    <main className="min-h-screen bg-dark-surface text-dark-on-surface font-body antialiased">
+      <ContactFormClient />
+    </main>
+  );
 }
