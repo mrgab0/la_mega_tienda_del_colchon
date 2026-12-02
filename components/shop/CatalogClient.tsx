@@ -5,7 +5,7 @@ import { useSearchParams, usePathname } from "next/navigation";
 import { ProductCard } from "@/components/shop/ProductCard/ProductCard";
 import { ShopHeader } from "@/components/shop/ShopHeader";
 import { Footer } from "@/components/shop/Footer";
-import { Search, ArrowUpDown, Sparkles, BedDouble, RefreshCw, Package, Check } from "lucide-react";
+import { Search, ArrowUpDown, Sparkles, Package, Check } from "lucide-react";
 import { useCart } from "@/components/shop/Cart/CartContext";
 import { useTranslations } from "next-intl";
 import { WhatsAppButton } from "@/components/shop/WhatsAppButton";
@@ -133,52 +133,52 @@ export function CatalogClient({
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF2FF] dark:bg-[#0D0115] flex flex-col">
+    <div className="min-h-screen bg-dark-surface text-dark-on-surface font-body antialiased flex flex-col">
       <ShopHeader />
 
-      <main className="flex-1 py-10 md:py-16">
-        <div className="container mx-auto px-4 md:px-6 max-w-7xl space-y-8">
+      <main className="flex-1 py-gutter-xl md:py-section">
+        <div className="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin space-y-section">
           {/* Cabecera Principal del Catálogo */}
-          <div className="text-center max-w-3xl mx-auto space-y-3">
-            <span className="text-[#8B09CD] dark:text-[#D8B4FE] text-xs font-black uppercase tracking-[0.25em] bg-white dark:bg-[#1A032A] px-4 py-1.5 rounded-full border border-purple-200 dark:border-purple-800 inline-block shadow-sm">
+          <div className="text-center max-w-[640px] mx-auto space-y-gutter-md">
+            <span className="inline-flex items-center gap-gutter-sm px-gutter-lg py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant font-price text-label-sm text-dark-primary">
               {t('headerBadge')}
             </span>
-            <h1 className="text-4xl md:text-5xl font-serif font-black text-[#12021E] dark:text-white tracking-tight">
+            <h1 className="font-headline text-dark-on-surface text-balance" style={{ fontSize: "56px", lineHeight: "62px", letterSpacing: "-0.5px" }}>
               {t('headerTitle')}
             </h1>
-            <p className="text-stone-600 dark:text-purple-200/80 text-sm md:text-base font-medium leading-relaxed">
+            <p className="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
               {t('headerDesc')}
             </p>
           </div>
 
-          {/* TAB SWITCHER */}
-          <div className="flex justify-center gap-2 max-w-md mx-auto p-1.5 bg-purple-100/80 dark:bg-[#1A032A] rounded-full border border-purple-200 dark:border-purple-800/50">
+          {/* TAB SWITCHER (píldoras moradas estilo Editorial Violet) */}
+          <div className="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-full bg-dark-surface-container-low border border-dark-outline-variant">
             <button
               onClick={() => { setActiveTab("all"); setSelectedCategory("all"); }}
-              className={`flex-1 py-2.5 px-4 rounded-full text-xs font-extrabold transition-all text-center cursor-pointer ${
+              className={`px-gutter-md py-2 rounded-full font-label text-label-lg transition-colors ${
                 activeTab === "all"
-                  ? "bg-[#8B09CD] dark:bg-[#A507FA] text-white shadow-md"
-                  : "text-stone-700 dark:text-purple-200 hover:text-[#8B09CD]"
+                  ? "bg-dark-primary text-dark-on-primary"
+                  : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container"
               }`}
             >
               {t('allTab')} ({combinedItems.length})
             </button>
             <button
               onClick={() => { setActiveTab("products"); setSelectedCategory("all"); }}
-              className={`flex-1 py-2.5 px-4 rounded-full text-xs font-extrabold transition-all text-center cursor-pointer ${
+              className={`px-gutter-md py-2 rounded-full font-label text-label-lg transition-colors ${
                 activeTab === "products"
-                  ? "bg-[#8B09CD] dark:bg-[#A507FA] text-white shadow-md"
-                  : "text-stone-700 dark:text-purple-200 hover:text-[#8B09CD]"
+                  ? "bg-dark-primary text-dark-on-primary"
+                  : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container"
               }`}
             >
               {isSpanish ? "🛏️ Colchones" : "🛏️ Mattresses"} ({initialProducts.length})
             </button>
             <button
               onClick={() => { setActiveTab("addons"); setSelectedCategory("all"); }}
-              className={`flex-1 py-2.5 px-4 rounded-full text-xs font-extrabold transition-all text-center cursor-pointer ${
+              className={`px-gutter-md py-2 rounded-full font-label text-label-lg transition-colors ${
                 activeTab === "addons"
-                  ? "bg-[#8B09CD] dark:bg-[#A507FA] text-white shadow-md"
-                  : "text-stone-700 dark:text-purple-200 hover:text-[#8B09CD]"
+                  ? "bg-dark-primary text-dark-on-primary"
+                  : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container"
               }`}
             >
               {t('addonsTab')} ({initialAddons.length})
@@ -186,35 +186,36 @@ export function CatalogClient({
           </div>
 
           {/* PANEL DE BÚSQUEDA Y FILTROS */}
-          <div className="bg-white dark:bg-[#12021E] p-5 md:p-6 rounded-3xl border border-purple-100 dark:border-purple-900/50 shadow-sm space-y-5">
-            <div className="flex flex-col md:flex-row gap-4 justify-between items-center">
+          <div className="bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl rounded-md space-y-gutter-lg">
+            <div className="flex flex-col md:flex-row gap-gutter-md justify-between items-center">
               <div className="relative w-full md:w-96">
-                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-purple-400" />
+                <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-dark-on-surface-variant label-lg" aria-hidden="true">search</span>
                 <input
                   type="text"
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   placeholder={isSpanish ? "Buscar ortopédico, queen, king, pocket, almohada..." : "Search orthopedic, queen, king, pocket, pillow..."}
-                  className="w-full pl-11 pr-4 py-3 border border-purple-200 dark:border-purple-800 rounded-2xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#8B09CD] transition-all bg-[#FAF2FF]/50 dark:bg-[#1A032A] text-stone-900 dark:text-white"
+                  className="w-full pl-10 pr-gutter-md py-3 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary font-body text-body-md"
                 />
                 {searchTerm && (
                   <button
                     onClick={() => setSearchTerm("")}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-purple-600 bg-purple-100 dark:bg-purple-900 rounded-full w-5 h-5 flex items-center justify-center cursor-pointer"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-dark-primary bg-dark-surface-container-low rounded-full w-6 h-6 flex items-center justify-center cursor-pointer"
                   >
                     ✕
                   </button>
                 )}
               </div>
 
-              <div className="flex items-center gap-3 w-full md:w-auto justify-end">
-                <span className="text-xs font-bold text-stone-500 dark:text-purple-300 flex items-center gap-1.5">
-                  <ArrowUpDown size={14} className="text-[#8B09CD]" /> {t('sortBy')}
+              <div className="flex items-center gap-gutter-sm w-full md:w-auto justify-end">
+                <span className="font-price text-label-sm text-dark-on-surface-variant flex items-center gap-gutter-sm">
+                  <span className="material-symbols-outlined label-lg text-dark-primary" aria-hidden="true">arrow_upward</span>
+                  {t('sortBy')}
                 </span>
                 <select
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value as any)}
-                  className="p-3 border border-purple-200 dark:border-purple-800 rounded-2xl bg-white dark:bg-[#1A032A] text-xs font-bold text-stone-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#8B09CD]"
+                  className="p-3 border border-dark-outline-variant rounded bg-dark-surface-container-low text-dark-on-surface font-body text-body-md focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary"
                 >
                   <option value="featured">{t('featured')}</option>
                   <option value="price-asc">{t('priceLowHigh')}</option>
@@ -223,13 +224,13 @@ export function CatalogClient({
               </div>
             </div>
 
-            <div className="flex items-center gap-2 overflow-x-auto pb-1 pt-2 border-t border-purple-100 dark:border-purple-900/40 scrollbar-none">
+            <div className="flex items-center gap-gutter-xs overflow-x-auto pb-1 pt-2 border-t border-dark-outline-variant scrollbar-none">
               <button
                 onClick={() => setSelectedCategory("all")}
-                className={`px-4 py-2 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer ${
+                className={`px-gutter-md py-2 rounded-full font-label text-label-lg transition-colors whitespace-nowrap cursor-pointer ${
                   selectedCategory === "all"
-                    ? "bg-[#8B09CD] text-white shadow-md"
-                    : "bg-[#FAF2FF] text-stone-700 hover:bg-purple-100 dark:bg-[#1A032A] dark:text-purple-200"
+                    ? "bg-dark-primary text-dark-on-primary"
+                    : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container"
                 }`}
               >
                 {t('allCategories')}
@@ -243,10 +244,10 @@ export function CatalogClient({
                   <button
                     key={cat}
                     onClick={() => setSelectedCategory(cat)}
-                    className={`px-4 py-2 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer ${
+                    className={`px-gutter-md py-2 rounded-full font-label text-label-lg transition-colors whitespace-nowrap cursor-pointer ${
                       isSelected
-                        ? "bg-[#8B09CD] text-white shadow-md"
-                        : "bg-[#FAF2FF] text-stone-700 hover:bg-purple-100 dark:bg-[#1A032A] dark:text-purple-200"
+                        ? "bg-dark-primary text-dark-on-primary"
+                        : "text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container"
                     }`}
                   >
                     {cat} ({count})
@@ -258,9 +259,9 @@ export function CatalogClient({
 
           {/* RESULTADOS DEL CATÁLOGO */}
           <div>
-            <div className="flex justify-between items-center mb-6">
-              <span className="text-xs font-bold text-stone-500 dark:text-purple-300 uppercase tracking-wider">
-                {t('showingItems')} <strong className="text-[#12021E] dark:text-white">{filteredItems.length}</strong> {t('itemsInCatalog')}
+            <div className="flex justify-between items-center mb-gutter-lg">
+              <span className="font-price text-label-sm text-dark-on-surface-variant uppercase tracking-wider">
+                {t('showingItems')} <strong className="text-dark-primary">{filteredItems.length}</strong> {t('itemsInCatalog')}
               </span>
               {(searchTerm || selectedCategory !== "all" || activeTab !== "all") && (
                 <button
@@ -269,15 +270,16 @@ export function CatalogClient({
                     setSelectedCategory("all");
                     setActiveTab("all");
                   }}
-                  className="text-xs font-bold text-[#8B09CD] dark:text-[#D8B4FE] hover:underline flex items-center gap-1 cursor-pointer"
+                  className="font-price text-label-sm text-dark-primary hover:underline flex items-center gap-gutter-sm cursor-pointer"
                 >
-                  <RefreshCw size={12} /> {t('clearFilters')}
+                  <span className="material-symbols-outlined text-label-sm" aria-hidden="true">refresh</span>
+                  {t('clearFilters')}
                 </button>
               )}
             </div>
 
             {filteredItems.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-lg items-stretch">
                 {filteredItems.map((item) => {
                   if (item.itemType === "product") {
                     return (
@@ -301,58 +303,57 @@ export function CatalogClient({
                   return (
                     <div
                       key={item._id}
-                      className="bg-white dark:bg-[#12021E] rounded-3xl p-5 border border-purple-100 dark:border-purple-900/50 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group relative overflow-hidden"
+                      className="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors"
                     >
-                      <div className="space-y-3">
-                        <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-[#FAF2FF] dark:bg-[#1A032A]">
+                      <div className="space-y-gutter-md">
+                        <div className="relative aspect-square w-full rounded-lg overflow-hidden bg-dark-surface-container-low">
                           <img
                             src={item.images[0]}
                             alt={item.name}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover"
                           />
-                          <span className="absolute top-3 left-3 bg-[#8B09CD] text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider flex items-center gap-1 shadow-md">
-                            <Sparkles size={11} /> {t('addonBadge')}
+                          <span className="absolute top-3 left-3 bg-dark-primary text-dark-on-primary text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider shadow-md flex items-center gap-gutter-xs">
+                            <span className="material-symbols-outlined text-label-sm" aria-hidden="true">sparkles</span>
+                            {t('addonBadge')}
                           </span>
                         </div>
 
                         <div>
-                          <span className="text-[11px] font-bold text-[#8B09CD] dark:text-[#D8B4FE] uppercase tracking-wider block">
+                          <span className="font-price text-label-sm text-dark-primary uppercase tracking-wider block">
                             {item.category || t('addonBadge')}
                           </span>
-                          <h3 className="font-bold text-lg text-[#12021E] dark:text-white line-clamp-1 group-hover:text-[#8B09CD] transition-colors">
+                          <h3 className="font-headline text-headline-md text-dark-on-surface line-clamp-1 group-hover:text-dark-primary transition-colors">
                             {item.name}
                           </h3>
                           {item.description && (
-                            <p className="text-xs text-stone-500 dark:text-purple-200/70 line-clamp-2 mt-1 font-medium">
+                            <p className="font-body text-body-md text-dark-on-surface-variant line-clamp-2 mt-gutter-sm font-medium">
                               {item.description}
                             </p>
                           )}
                         </div>
                       </div>
 
-                      <div className="pt-4 mt-3 border-t border-purple-100 dark:border-purple-900/40 flex items-center justify-between">
+                      <div className="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
                         <div>
-                          <span className="text-[10px] text-stone-400 font-bold block uppercase">{isSpanish ? "Precio" : "Price"}</span>
-                          <span className="text-xl font-black text-[#8B09CD] dark:text-white">
-                            ${item.price.toFixed(2)} <span className="text-xs font-bold text-stone-500">USD</span>
-                          </span>
+                          <span className="block font-price text-label-sm text-dark-on-surface-variant uppercase tabular-nums">{isSpanish ? "Precio" : "Price"}</span>
+                          <span className="font-price text-price-lg text-dark-primary tabular-nums">${item.price.toFixed(2)} <span className="text-label-sm text-dark-on-surface-variant">USD</span></span>
                         </div>
 
                         <button
                           onClick={() => handleAddAddonToCart(item)}
-                          className={`px-4 py-2.5 rounded-full font-bold text-xs transition-all flex items-center gap-1.5 shadow-sm cursor-pointer ${
+                          className={`px-gutter-md py-2.5 rounded font-label text-label-lg transition-colors shadow-sm cursor-pointer ${
                             isAdded
-                              ? "bg-emerald-600 text-white"
-                              : "bg-[#8B09CD] hover:bg-[#7405AD] text-white"
+                              ? "bg-success text-dark-on-success"
+                              : "bg-dark-primary hover:bg-dark-on-primary-container text-dark-on-primary"
                           }`}
                         >
                           {isAdded ? (
                             <>
-                              <Check size={14} /> {t('added')}
+                              <span className="material-symbols-outlined label-lg" aria-hidden="true">check</span> {t('added')}
                             </>
                           ) : (
                             <>
-                              <Package size={14} /> {t('addToCart')}
+                              <span className="material-symbols-outlined label-lg" aria-hidden="true">package</span> {t('addToCart')}
                             </>
                           )}
                         </button>
@@ -362,10 +363,10 @@ export function CatalogClient({
                 })}
               </div>
             ) : (
-              <div className="bg-white dark:bg-[#12021E] p-12 rounded-3xl border border-purple-100 dark:border-purple-900/50 text-center space-y-4 max-w-lg mx-auto shadow-sm">
-                <BedDouble size={48} className="mx-auto text-[#8B09CD]/40 dark:text-purple-400/50" />
-                <h3 className="text-xl font-bold text-[#12021E] dark:text-white">{t('noResultsTitle')}</h3>
-                <p className="text-xs text-stone-500 dark:text-purple-200/70">
+              <div className="p-gutter-xl rounded-md border border-dark-outline-variant text-center space-y-gutter-lg max-w-lg mx-auto shadow-sm">
+                <span className="material-symbols-outlined text-dark-on-surface-variant text-display-lg" aria-hidden="true">beddouble</span>
+                <h3 className="font-headline text-headline-lg text-dark-on-surface">{t('noResultsTitle')}</h3>
+                <p className="font-body text-body-md text-dark-on-surface-variant">
                   {t('noResultsDesc')}
                 </p>
                 <button
@@ -374,7 +375,7 @@ export function CatalogClient({
                     setSelectedCategory("all");
                     setActiveTab("all");
                   }}
-                  className="bg-[#8B09CD] text-white px-6 py-2.5 rounded-full font-bold text-xs hover:bg-[#7405AD] transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-on-primary-container transition-colors"
                 >
                   {t('viewAllBtn')}
                 </button>

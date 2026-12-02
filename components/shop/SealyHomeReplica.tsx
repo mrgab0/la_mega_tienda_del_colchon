@@ -130,7 +130,7 @@ export function SealyHomeReplica({
           <div className="flex items-center gap-gutter-sm">
             <a href="https://wa.me/584141584360" target="_blank" rel="noopener"
               className="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-secondary-container text-dark-on-secondary-container border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-container-highest">
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span className="material-symbols-outlined label-lg" aria-hidden="true">chat</span>
               <span className="font-label text-label-lg">0414-1584360</span>
             </a>
             <button id="open-cart-btn" type="button" aria-label="Carrito"
@@ -163,7 +163,7 @@ export function SealyHomeReplica({
           <div className="relative max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div className="lg:col-span-6 flex flex-col gap-gutter-lg">
               <div className="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant">
-                <span className="material-symbols-outlined text-accent-gold text-title-md" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">verified</span>
+                <span className="material-symbols-outlined text-accent-gold label-lg" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">verified</span>
                 <span className="font-price text-label-sm text-dark-on-surface">BARINAS • GARANTÍA DIRECTA DE FÁBRICA</span>
               </div>
               <h1 className="font-headline text-dark-on-surface text-balance" style={{ fontSize: "40px", lineHeight: "46px", letterSpacing: "-0.25px" }}>
@@ -175,11 +175,11 @@ export function SealyHomeReplica({
               <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
                 <a href="#catalogo" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-on-primary-container transition-colors">
                   <span className="font-label text-label-lg">Explorar Colchones</span>
-                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                  <span className="material-symbols-outlined label-lg" aria-hidden="true">arrow_downward</span>
                 </a>
                 <a href="https://wa.me/584141584360" target="_blank" rel="noopener"
                   className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-container-high">
-                  <span className="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">support_agent</span>
+                  <span className="material-symbols-outlined label-lg text-dark-primary" aria-hidden="true">support_agent</span>
                   <span className="font-label text-label-lg">Asesoría Personalizada</span>
                 </a>
               </div>
@@ -209,7 +209,7 @@ export function SealyHomeReplica({
                 <div key={icon} className="py-gutter-lg sm:pr-gutter-lg flex items-center gap-gutter-md">
                   <span className={`material-symbols-outlined text-dark-primary text-headline-md`} aria-hidden="true">{icon}</span>
                   <div>
-                    <p className="font-title text-title-md text-dark-on-surface">{t1}</p>
+                    <p className="font-title label-lg text-dark-on-surface">{t1}</p>
                     <p className="font-body text-body-md text-dark-on-surface-variant">{t2}</p>
                   </div>
                 </div>
@@ -238,14 +238,14 @@ export function SealyHomeReplica({
                 <div className="p-gutter-md rounded bg-dark-surface-container border border-dark-outline-variant flex items-start gap-gutter-sm">
                   <span className="material-symbols-outlined text-dark-primary text-title-lg" aria-hidden="true">architecture</span>
                   <div>
-                    <p className="font-title text-title-md text-dark-on-surface">Alineación Lumbar</p>
+                    <p className="font-title label-lg text-dark-on-surface">Alineación Lumbar</p>
                     <p className="font-body text-body-md text-dark-on-surface-variant">Firmeza calibrada por zona</p>
                   </div>
                 </div>
                 <div className="p-gutter-md rounded bg-dark-surface-container border border-dark-outline-variant flex items-start gap-gutter-sm">
                   <span className="material-symbols-outlined text-dark-primary text-title-lg" aria-hidden="true">ac_unit</span>
                   <div>
-                    <p className="font-title text-title-md text-dark-on-surface">Tejido Fresco</p>
+                    <p className="font-title label-lg text-dark-on-surface">Tejido Fresco</p>
                     <p className="font-body text-body-md text-dark-on-surface-variant">Jacquard transpirable</p>
                   </div>
                 </div>
@@ -253,7 +253,7 @@ export function SealyHomeReplica({
               <div className="mt-4">
                 <a href="#catalogo" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-secondary-container text-dark-on-secondary-container border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-container-highest transition-colors">
                   <span className="font-label text-label-lg">Ver Línea Ortopédica</span>
-                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  <span className="material-symbols-outlined label-lg" aria-hidden="true">arrow_forward</span>
                 </a>
               </div>
             </div>
@@ -333,7 +333,7 @@ export function SealyHomeReplica({
                 <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
                   <a href="https://wa.me/584141584360" target="_blank" rel="noopener"
                     className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-on-primary-container transition-colors">
-                    <span className="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                    <span className="material-symbols-outlined label-lg" aria-hidden="true">chat</span>
                     <span className="font-label text-label-lg">Pedir por WhatsApp</span>
                   </a>
                   <span className="font-price text-label-sm text-dark-on-surface-variant tabular-nums">TEL: 0414-1584360</span>
@@ -357,7 +357,7 @@ export function SealyHomeReplica({
                     <div className="sm:text-right flex sm:justify-end items-center">
                       <a href="https://maps.google.com/?q=Avenida+Sucre+Barinas+Venezuela" target="_blank" rel="noopener"
                         className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
-                        <span className="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                        <span className="material-symbols-outlined label-lg" aria-hidden="true">location_on</span>
                         <span className="font-label text-label-lg">Abrir en Google Maps</span>
                       </a>
                     </div>
@@ -395,7 +395,7 @@ export function SealyHomeReplica({
                       </p>
                     </div>
                     <footer className="pt-gutter-sm border-t border-dark-outline-variant">
-                      <p className="font-title text-title-md text-dark-on-surface">{author}</p>
+                      <p className="font-title label-lg text-dark-on-surface">{author}</p>
                       <p className="font-price text-label-sm text-dark-on-surface-variant">{i === 0 ? "ALTO BARINAS" : i === 1 ? "AV. SUCRE" : "CIUDAD VARYNÁ"}</p>
                     </footer>
                   </article>
@@ -405,7 +405,7 @@ export function SealyHomeReplica({
                 <div className="flex items-center justify-between gap-gutter-sm">
                   <div>
                     <span className="font-price text-label-sm text-dark-primary">COMUNIDAD</span>
-                    <p className="font-title text-title-md text-dark-on-surface">@lamegatiendadelcolchon</p>
+                    <p className="font-title label-lg text-dark-on-surface">@lamegatiendadelcolchon</p>
                   </div>
                   <a href="https://instagram.com/lamegatiendadelcolchon" target="_blank" rel="noopener"
                     className="px-3 py-1.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg">
@@ -441,7 +441,7 @@ export function SealyHomeReplica({
               <form id="newsletter-form" className="flex flex-col sm:flex-row gap-gutter-sm">
                 <label className="relative flex-1 flex items-center">
                   <span className="sr-only">Correo electrónico</span>
-                  <span aria-hidden="true" className="material-symbols-outlined absolute left-3 text-dark-on-surface-variant text-title-md">mail</span>
+                  <span aria-hidden="true" className="material-symbols-outlined absolute left-3 text-dark-on-surface-variant label-lg">mail</span>
                   <input type="email" required placeholder="tu@correo.com" inputmode="email"
                     className="w-full pl-10 pr-gutter-md py-3 rounded bg-dark-surface-container text-dark-on-surface placeholder-dark-outline border border-dark-outline-variant focus:border-dark-primary focus:ring-1 focus:ring-dark-primary font-body text-body-md" />
                 </label>
@@ -471,9 +471,9 @@ export function SealyHomeReplica({
           <button id="radio-toggle" type="button"
             className="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface shadow-lg hover:bg-dark-surface-container transition-colors">
             <span className="w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
-            <span className="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">radio</span>
+            <span className="material-symbols-outlined label-lg text-dark-primary" aria-hidden="true">radio</span>
             <span id="radio-label" className="font-price text-label-sm">RADIO COLCHÓN • EN VIVO</span>
-            <span id="radio-play-icon" className="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">play_arrow</span>
+            <span id="radio-play-icon" className="material-symbols-outlined label-lg text-dark-primary" aria-hidden="true">play_arrow</span>
           </button>
         </div>
 
@@ -495,12 +495,12 @@ export function SealyHomeReplica({
             </div>
             <div className="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
               <div className="flex items-center justify-between">
-                <span className="font-title text-title-md text-dark-on-surface-variant">Total estimado</span>
+                <span className="font-title label-lg text-dark-on-surface-variant">Total estimado</span>
                 <span id="cart-total" className="font-price text-price-lg text-dark-primary tabular-nums">$0.00</span>
               </div>
               <a id="whatsapp-checkout" href="https://wa.me/584141584360" target="_blank" rel="noopener"
                 className="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-on-primary-container transition-colors">
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span className="material-symbols-outlined label-lg" aria-hidden="true">chat</span>
                 <span className="font-label text-label-lg">Coordinar por WhatsApp</span>
               </a>
             </div>
@@ -541,7 +541,7 @@ export function SealyHomeReplica({
             var sum = 0;
             itemsEl.innerHTML = cart.map(function (item) {
               sum += item.price;
-              return '<div class="flex items-center justify-between p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant"><span class="font-title text-title-md text-dark-on-surface">' + item.name + '</span><span class="font-price text-label-lg text-dark-primary tabular-nums">$' + item.price + '.00</span></div>';
+              return '<div class="flex items-center justify-between p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant"><span class="font-title label-lg text-dark-on-surface">' + item.name + '</span><span class="font-price text-label-lg text-dark-primary tabular-nums">$' + item.price + '.00</span></div>';
             }).join('');
             totalEl.textContent = '$' + sum + '.00';
           }

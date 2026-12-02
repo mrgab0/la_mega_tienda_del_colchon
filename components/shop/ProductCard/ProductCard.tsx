@@ -51,14 +51,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   const optimizedSecondaryImage = secondaryImage ? optimizeImageUrl(secondaryImage) : undefined;
 
   return (
-    <div className="group relative bg-white dark:bg-[#12021E] rounded-2xl transition-all duration-500 overflow-hidden border border-purple-100 dark:border-purple-900/60 hover:border-[#8B09CD]/50 shadow-[0px_4px_20px_rgba(139,9,205,0.06)] hover:shadow-[0px_16px_36px_rgba(139,9,205,0.16)] hover:-translate-y-1 flex flex-col justify-between select-none">
+    <div className="group relative bg-dark-surface-container border border-dark-outline-variant rounded-md transition-colors duration-300 overflow-hidden hover:bg-dark-surface-container-high flex flex-col justify-between select-none">
       <Link
         href={productHref}
         draggable={false}
         onDragStart={(e) => e.preventDefault()}
         className="block relative select-none"
       >
-        <div className="relative aspect-square overflow-hidden bg-[#FAF2FF]/60 dark:bg-[#1A032A] p-2.5 flex items-center justify-center">
+        <div className="relative aspect-square overflow-hidden bg-dark-surface-container-low p-gutter-sm flex items-center justify-center">
           <img
             src={optimizedMainImage}
             alt={name}
@@ -66,7 +66,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             decoding="async"
             draggable={false}
             onDragStart={(e) => e.preventDefault()}
-            className={`w-full h-full object-cover rounded-xl select-none pointer-events-none transform group-hover:scale-105 transition-all duration-700 ease-out ${
+            className={`w-full h-full object-cover rounded-sm select-none pointer-events-none transform group-hover:scale-105 transition-transform duration-500 ${
               optimizedSecondaryImage ? 'group-hover:opacity-0' : ''
             }`}
           />
@@ -78,14 +78,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               decoding="async"
               draggable={false}
               onDragStart={(e) => e.preventDefault()}
-              className="absolute inset-0 w-full h-full object-cover rounded-xl p-2.5 select-none pointer-events-none transform scale-100 group-hover:scale-105 transition-all duration-700 ease-out opacity-0 group-hover:opacity-100"
+              className="absolute inset-0 w-full h-full object-cover rounded-sm p-gutter-sm select-none pointer-events-none transform scale-100 group-hover:scale-105 transition-transform duration-500 opacity-0 group-hover:opacity-100"
             />
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#12021E]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
 
           {/* Badge Categoría */}
           <div className="absolute top-3 left-3 z-10 pointer-events-none">
-            <span className="bg-white/95 dark:bg-[#12021E]/95 backdrop-blur-xs text-[#8B09CD] dark:text-[#D8B4FE] text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider border border-purple-200 dark:border-purple-700 shadow-md max-w-[130px] sm:max-w-[150px] truncate block">
+            <span className="bg-dark-surface-container-low border border-dark-outline-variant text-dark-primary text-[10px] font-extrabold px-2.5 py-1 rounded-sm uppercase tracking-wider shadow-md max-w-[130px] sm:max-w-[150px] truncate block">
               {category}
             </span>
           </div>
@@ -93,8 +93,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           {/* Insignia Destacada */}
           {badge && (
             <div className="absolute bottom-3 right-3 z-10 pointer-events-none">
-              <span className="bg-[#8B09CD]/95 dark:bg-[#A507FA]/95 backdrop-blur-xs text-white text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-md border border-white/30 flex items-center gap-1 max-w-[140px] truncate">
-                <Sparkles size={10} className="text-amber-300 shrink-0" />
+              <span className="bg-dark-primary text-dark-on-primary text-[10px] font-extrabold px-2.5 py-1 rounded-sm uppercase tracking-wider shadow-md border border-dark-outline-variant flex items-center gap-gutter-xs max-w-[140px] truncate">
+                <span className="material-symbols-outlined text-label-sm" aria-hidden="true">sparkles</span>
                 <span className="truncate">{badge}</span>
               </span>
             </div>
@@ -102,9 +102,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         </div>
       </Link>
 
-      <div className="p-4 sm:p-5 flex flex-col justify-between flex-grow bg-white dark:bg-[#12021E]">
+      <div className="p-gutter-lg sm:p-gutter-xl flex flex-col justify-between flex-grow bg-dark-surface-container">
         <div>
-          <h3 className="font-serif font-bold text-sm sm:text-base text-[#12021E] dark:text-white group-hover:text-[#8B09CD] dark:group-hover:text-[#D8B4FE] transition-colors mb-1 line-clamp-2">
+          <h3 className="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors mb-gutter-sm line-clamp-2">
             <Link
               href={productHref}
               draggable={false}
@@ -115,34 +115,32 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           </h3>
 
           {(mattressSize || firmness) && (
-            <p className="text-[11px] font-semibold text-purple-700 dark:text-purple-300 mb-1.5 truncate">
+            <p className="font-price text-label-sm text-dark-on-surface-variant mb-gutter-md truncate">
               {[mattressSize, firmness].filter(Boolean).join(" • ")}
             </p>
           )}
 
-          <div className="flex items-center text-[11px] text-amber-500 mb-2">
-            <span>★★★★★</span>
-            <span className="text-stone-400 dark:text-purple-300/70 ml-1.5 text-[10px] font-medium">(5.0)</span>
+          <div className="flex items-center text-dark-on-surface-variant mb-gutter-md">
+            <span className="material-symbols-outlined text-star-neon label-lg" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">star</span>
+            <span className="font-price text-label-sm text-dark-on-surface-variant ml-gutter-xs tabular-nums">(5.0)</span>
           </div>
         </div>
 
-        <div className="flex justify-between items-center pt-2.5 border-t border-purple-100 dark:border-purple-900/60 mt-auto">
+        <div className="flex justify-between items-center pt-gutter-md border-t border-dark-outline-variant mt-auto">
           <div>
-            <span className="text-[10px] uppercase tracking-wider text-stone-500 dark:text-purple-300/80 block font-semibold">
+            <span className="block font-price text-label-sm text-dark-on-surface-variant uppercase tabular-nums">
               {isSpanish ? "Desde" : "From"}
             </span>
-            <span className="text-base sm:text-lg font-black text-[#8B09CD] dark:text-[#E9D5FF] font-serif">
-              ${price.toFixed(2)} USD
-            </span>
+            <span className="font-price text-price-lg text-dark-primary tabular-nums">${price.toFixed(2)} <span className="text-label-sm text-dark-on-surface-variant">USD</span></span>
           </div>
 
           <button
             onClick={() => addToCart({ id, name, price, image: optimizedMainImage })}
-            className="bg-[#8B09CD] hover:bg-[#7405AD] dark:bg-[#A507FA] dark:hover:bg-[#8B09CD] text-white px-3 sm:px-3.5 py-2 rounded-xl active:scale-95 transition-all duration-300 font-bold text-xs shadow-sm flex items-center gap-1.5 hover:scale-105"
+            className="px-gutter-md py-2.5 rounded font-label text-label-lg transition-colors shadow-sm cursor-pointer bg-dark-primary hover:bg-dark-on-primary-container text-dark-on-primary flex items-center gap-gutter-xs"
             title={isSpanish ? "Añadir al Carrito" : "Add to Cart"}
           >
-            <ShoppingBag size={13} />
-            <span className="hidden sm:inline">{t('addToCart')}</span>
+            <span className="material-symbols-outlined label-lg" aria-hidden="true">shopping_bag</span>
+            <span className="font-label text-label-lg hidden sm:inline">{t('addToCart')}</span>
           </button>
         </div>
       </div>
