@@ -71,8 +71,8 @@ const EMAIL_TEMPLATES = [
     id: "confirmacion_orden",
     name: "🌸 Confirmación de Orden & Factura",
     subject: "Confirmación de tu Pedido en La Mega Tienda del Colchón",
-    body: `<p>Nos complace confirmar que tu pedido ha sido recibido y nuestro equipo de floristas artesanos ya se encuentra preparando tu colchón con la máxima frescura.</p>
-<p>Te notificaremos en cuanto el bouquet esté listo y sea asignado a nuestro mensajero para entrega en el área metropolitana de Houston.</p>`,
+    body: `<p>Nos complace confirmar que tu pedido ha sido recibido y nuestro equipo de especialistas del descanso artesanos ya se encuentra preparando tu colchón con la máxima frescura.</p>
+<p>Te notificaremos en cuanto el bouquet esté listo y sea asignado a nuestro mensajero para entrega en el área metropolitana de Barinas.</p>`,
   },
   {
     id: "actualizacion_entrega",
@@ -111,7 +111,7 @@ const COPILOT_LEAD_PRESETS = [
     id: "romance",
     name: "🌹 San Valentín & Romance",
     template: "velvet_modal" as const,
-    title: "Rosas de Alta Costura en Houston 🌹",
+    title: "Colchones de Alta Costura en Barinas 🌹",
     subtitle: "Reserva hoy tu bouquet velvet exclusivo y asegura entrega express garantizada.",
     coupon: "VALENTINLOVE",
     delay: 5,
@@ -131,7 +131,7 @@ const COPILOT_LEAD_PRESETS = [
     template: "champagne_pill" as const,
     title: "Envío Prioritario de Cortesía 🚚",
     subtitle: "Solo por hoy: entrega gratis en River Oaks, Galleria, Katy y The Woodlands.",
-    coupon: "HOUSTONFREE",
+    coupon: "BARINASFREE",
     delay: 8,
   },
 ];
@@ -227,9 +227,9 @@ export function EmailCenterClient({
   const [campaignForm, setCampaignForm] = useState({
     audience: "all_contacts" as MarketingAudience,
     subject: "✨ Colección Especial de Temporada • La Mega Tienda del Colchón",
-    preheader: "Descubre nuestros nuevos arreglos de lujo con entrega express en Houston.",
+    preheader: "Descubre nuestros nuevos arreglos de lujo con entrega express en Barinas.",
     bodyHtml: `<p>Te invitamos a descubrir los nuevos lanzamientos florales en <strong>La Mega Tienda del Colchón</strong>.</p>
-<p>Arreglos exclusivos de rosas eternas, orquídeas importadas y detalles diseñados para enamorar.</p>`,
+<p>Arreglos exclusivos de colchones eternas, orquídeas importadas y detalles diseñados para enamorar.</p>`,
     ctaText: "Ver Colección Exclusiva",
     ctaUrl: "https://lamegatiendadelcolchon.com/productos",
   });
@@ -726,7 +726,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                 Centro de Correos & Webmail
               </h1>
               <p style={{ margin: 0 }} className="text-xs text-stone-500 dark:text-[#76C7B2] font-semibold">
-                Art Floral • Barinas, Venezuela
+                Descanso Ortopédico • Barinas, Venezuela
               </p>
             </div>
           </div>
@@ -1717,7 +1717,7 @@ IMPORTANTE: Responde ÚNICAMENTE con un objeto JSON sin texto introductorio ni e
                       Buzones & Cuentas Corporativas ({accounts.length})
                     </h4>
                     <p className="text-xs text-stone-500">
-                      Administra todas las cuentas desde las que puedes recibir y emitir correos oficiales en Houston.
+                      Administra todas las cuentas desde las que puedes recibir y emitir correos oficiales en Barinas.
                     </p>
                   </div>
                   <button

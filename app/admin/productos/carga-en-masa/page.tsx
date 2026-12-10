@@ -40,10 +40,10 @@ import {
 const publicKey = process.env.NEXT_PUBLIC_IMAGEKIT_PUBLIC_KEY || "public_GgPCFA7xTepF28l1+/AnLhlwqec=";
 
 const CATEGORIES = [
-  "Rosas de Lujo",
-  "Bouquets & Cajas",
+  "Colchones Ortopédicos",
+  "Colchones & Bases",
   "Heart Boxes",
-  "Flores Amarillas",
+  "Colchones Amarillas",
   "Cumpleaños",
   "Aniversario",
   "Infantiles",
@@ -52,12 +52,12 @@ const CATEGORIES = [
 ];
 
 const BOUQUET_TYPES = [
-  "Ramo Royal",
+  "Colchón Ortopédico",
   "Caja Estilo Dior",
   "Heart Box",
   "Arreglo en Jarrón",
-  "Bouquet Especial",
-  "Caja Cuadrada de Rosas"
+  "Colchón Pocket VIP",
+  "Combo Descanso"
 ];
 
 const FLOWER_COUNT_OPTIONS = [0, 12, 18, 24, 36, 50, 100, 200];
@@ -106,9 +106,9 @@ export default function CargaEnMasaAdmin() {
   const [updatingBatchId, setUpdatingBatchId] = useState<string | null>(null);
 
   // Batch Editor Inputs for Step 2
-  const [batchCategory, setBatchCategory] = useState("Rosas de Lujo");
+  const [batchCategory, setBatchCategory] = useState("Colchones Ortopédicos");
   const [batchFlowerCount, setBatchFlowerCount] = useState<number>(24);
-  const [batchBouquetType, setBatchBouquetType] = useState("Ramo Royal");
+  const [batchBouquetType, setBatchBouquetType] = useState("Colchón Ortopédico");
   const [batchPrice, setBatchPrice] = useState<number>(85);
   const [batchStock, setBatchStock] = useState<number>(15);
   const [batchBadge, setBatchBadge] = useState("Bestsellers");
@@ -266,9 +266,9 @@ export default function CargaEnMasaAdmin() {
                   id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
                   name: extractedName,
                   price: 50,
-                  category: "Rosas de Lujo",
+                  category: "Colchones Ortopédicos",
                   isCustomCategory: false,
-                  description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
+                  description: "Hermoso arreglo elaborado con colchones frescas de la más alta calidad en La Mega Tienda del Colchón.",
                   stock: 10,
                   images: [imageUrl],
                   badge: "",
@@ -363,9 +363,9 @@ export default function CargaEnMasaAdmin() {
       id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
       name: "Producto Importado por URL",
       price: 50,
-      category: "Rosas de Lujo",
+      category: "Colchones Ortopédicos",
       isCustomCategory: false,
-      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
+      description: "Hermoso arreglo elaborado con colchones frescas de la más alta calidad en La Mega Tienda del Colchón.",
       stock: 10,
       images: [manualUrl.trim()],
       badge: "",
@@ -382,9 +382,9 @@ export default function CargaEnMasaAdmin() {
       id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
       name: "Nuevo Colchón",
       price: 50,
-      category: "Rosas de Lujo",
+      category: "Colchones Ortopédicos",
       isCustomCategory: false,
-      description: "Hermoso arreglo elaborado con flores frescas de la más alta calidad en La Mega Tienda del Colchón.",
+      description: "Hermoso arreglo elaborado con colchones frescas de la más alta calidad en La Mega Tienda del Colchón.",
       stock: 10,
       images: ["https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=800"],
       badge: "",
@@ -760,7 +760,7 @@ export default function CargaEnMasaAdmin() {
                     type="url"
                     value={manualUrl}
                     onChange={(e) => setManualUrl(e.target.value)}
-                    placeholder="https://ik.imagekit.io/4ub2sqhjx/products/rosas.jpg"
+                    placeholder="https://ik.imagekit.io/4ub2sqhjx/products/colchones.jpg"
                     className="w-full p-3 border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0024]"
                   />
                 </div>
@@ -903,7 +903,7 @@ export default function CargaEnMasaAdmin() {
                               type="button"
                               onClick={() => {
                                 handleUpdateDraftItem(item.id, "isCustomCategory", false);
-                                handleUpdateDraftItem(item.id, "category", "Rosas de Lujo");
+                                handleUpdateDraftItem(item.id, "category", "Colchones Ortopédicos");
                               }}
                               className="p-2 bg-gray-100 hover:bg-gray-200 rounded-xl text-xs font-bold text-gray-600 transition-colors flex-shrink-0"
                               title="Volver a lista de categorías"
@@ -934,11 +934,11 @@ export default function CargaEnMasaAdmin() {
                         )}
                       </div>
 
-                      {/* Bloques de Atributos: Rosas, Tipo Bouquet e Insignia */}
+                      {/* Bloques de Atributos: Colchones, Tipo Bouquet e Insignia */}
                       <div className="grid grid-cols-3 gap-2 pt-1 border-t border-gray-100">
                         <div>
                           <label className="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-0.5 flex items-center gap-1">
-                            <Flower2 size={10} className="text-pink-600" /> Rosas
+                            <Flower2 size={10} className="text-pink-600" /> Colchones
                           </label>
                           <select
                             value={item.flowerCount}
@@ -1035,7 +1035,7 @@ export default function CargaEnMasaAdmin() {
               </button>
             </div>
             <p className="text-xs text-gray-400">
-              Aquí se encuentran todos los borradores listos para ser editados en masa por grupo (rosas, precios, adicionales) y publicados cuando decidas.
+              Aquí se encuentran todos los borradores listos para ser editados en masa por grupo (colchones, precios, adicionales) y publicados cuando decidas.
             </p>
           </div>
 
@@ -1148,10 +1148,10 @@ export default function CargaEnMasaAdmin() {
                         </select>
                       </div>
 
-                      {/* Cantidad de Rosas */}
+                      {/* Cantidad de Colchones */}
                       <div>
                         <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1 flex items-center gap-1">
-                          <Flower2 size={10} className="text-pink-600" /> Cant. Rosas
+                          <Flower2 size={10} className="text-pink-600" /> Cant. Colchones
                         </label>
                         <select
                           value={batchFlowerCount}
@@ -1160,7 +1160,7 @@ export default function CargaEnMasaAdmin() {
                         >
                           {FLOWER_COUNT_OPTIONS.map((count) => (
                             <option key={count} value={count}>
-                              {count === 0 ? "Sin definir" : `${count} Rosas`}
+                              {count === 0 ? "Sin definir" : `${count} Colchones`}
                             </option>
                           ))}
                         </select>
@@ -1287,7 +1287,7 @@ export default function CargaEnMasaAdmin() {
                             </div>
                             {prod.flowerCount ? (
                               <span className="text-[10px] text-pink-600 font-bold block mt-0.5">
-                                🌹 {prod.flowerCount} Rosas {prod.bouquetType ? `• ${prod.bouquetType}` : ''}
+                                🌹 {prod.flowerCount} Colchones {prod.bouquetType ? `• ${prod.bouquetType}` : ''}
                               </span>
                             ) : null}
                           </div>

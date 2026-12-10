@@ -73,7 +73,7 @@ export default function AdminQrPage() {
               <Layers className="w-4 h-4" /> Modo Dinámico:
             </span>
             <span>
-              Crea enlaces cortos vinculados a tu dominio. Puedes cambiar el enlace de destino en el futuro sin tener que reimprimir las tarjetas de flores.
+              Crea enlaces cortos vinculados a tu dominio. Puedes cambiar el enlace de destino en el futuro sin tener que reimprimir las tarjetas de colchones.
             </span>
           </div>
         )}

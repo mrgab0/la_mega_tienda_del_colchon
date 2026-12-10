@@ -19,8 +19,8 @@ export function FeaturedProductsSlider({ products }: FeaturedProductsSliderProps
   const tabs = [
     { id: "TODOS", label: "Todos", filter: () => true },
     { id: "POPULARES", label: "Más Vendidos 🔥", filter: (p: any) => p.badge || p.isFeatured },
-    { id: "ROSAS", label: "Rosas de Lujo", filter: (p: any) => p.category?.toLowerCase().includes("rosa") || p.name?.toLowerCase().includes("rosa") },
-    { id: "BOUQUETS", label: "Bouquets & Cajas", filter: (p: any) => p.category?.toLowerCase().includes("bouquet") || p.category?.toLowerCase().includes("caja") },
+    { id: "ROSAS", label: "Colchones Ortopédicos", filter: (p: any) => p.category?.toLowerCase().includes("rosa") || p.name?.toLowerCase().includes("rosa") },
+    { id: "BOUQUETS", label: "Colchones & Bases", filter: (p: any) => p.category?.toLowerCase().includes("bouquet") || p.category?.toLowerCase().includes("caja") },
   ];
 
   const optimizeImageUrl = (url: string) => {

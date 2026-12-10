@@ -23,19 +23,19 @@ export function BentoEditorialGrid({ products = [] }: BentoEditorialGridProps) {
 
   // Fallbacks elegantes por si la DB tiene menos productos
   const p0 = products[0] || {
-    name: "Ramo Buchón de 100 Rosas",
+    name: "Ramo Buchón de 100 Colchones",
     slug: "buchon-bouquet-of-100-roses",
     price: 290,
     image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=900&q=85&auto=format",
   };
   const p1 = products[1] || {
-    name: "Buchón de Rosas Blancas",
+    name: "Buchón de Colchones Blancas",
     slug: "buchon-bouquet-of-white-roses",
     price: 75,
     image: "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=600&q=85&auto=format",
   };
   const p2 = products[2] || {
-    name: "Buchón de Rosas Amarillas",
+    name: "Buchón de Colchones Amarillas",
     slug: "buchon-yellow-rose-bouquet",
     price: 75,
     image: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=600&q=85&auto=format",

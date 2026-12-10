@@ -18,7 +18,7 @@ const DEFAULT_CORPORATE_ACCOUNTS: ICorporateAccount[] = [
     role: "Atención al Cliente",
     color: "#8B09CD",
     isDefault: true,
-    signature: "La Mega Tienda del Colchón • Boutique Digital de Flores de Lujo",
+    signature: "La Mega Tienda del Colchón • Boutique Digital de Colchones de Lujo",
   },
   {
     id: "sales",

@@ -64,7 +64,7 @@ export function ProductFloralConfigurator({
   const addStemTier = () => {
     const stems = parseInt(newTierStems) || 0;
     const price = parseFloat(newTierPrice) || 0;
-    const label = newTierLabel.trim() || `${stems} Rosas`;
+    const label = newTierLabel.trim() || `${stems} Colchones`;
 
     if (stems > 0 && price >= 0) {
       setStemTiers([...stemTiers, { label, stems, price }]);
@@ -158,10 +158,10 @@ export function ProductFloralConfigurator({
       {/* 2. TIERS DE VOLUMEN / CANTIDAD DE ROSAS */}
       <div className="space-y-3 pt-3 border-t border-gray-100 dark:border-gray-800">
         <label className="text-xs font-bold text-gray-700 dark:text-gray-300 flex items-center gap-1.5">
-          <Layers size={14} className="text-pink-500" /> Tiers de Volumen Floral (Ej: 25, 50, 75, 100 Rosas)
+          <Layers size={14} className="text-pink-500" /> Tiers de Volumen Floral (Ej: 25, 50, 75, 100 Colchones)
         </label>
         <p className="text-[11px] text-gray-400">
-          Permite al cliente cambiar el tamaño del ramo entre diferentes cantidades de rosas con su precio total o diferencial:
+          Permite al cliente cambiar el tamaño del ramo entre diferentes cantidades de colchones con su precio total o diferencial:
         </p>
 
         {stemTiers.length > 0 ? (
@@ -202,7 +202,7 @@ export function ProductFloralConfigurator({
             type="text"
             value={newTierLabel}
             onChange={(e) => setNewTierLabel(e.target.value)}
-            placeholder="Etiqueta (ej. 50 Rosas Premium)"
+            placeholder="Etiqueta (ej. 50 Colchones Premium)"
             className="p-2.5 border rounded-xl text-xs dark:bg-gray-900 dark:text-white dark:border-gray-800"
           />
           <input

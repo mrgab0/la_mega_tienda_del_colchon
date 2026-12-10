@@ -190,7 +190,7 @@ export async function sendAbandonedCartRecoveryAction(data: {
     const bodyHtml = `
       <p style="font-size: 16px; color: #8B09CD; margin-bottom: 8px;">${customerGreeting}</p>
       <p style="font-size: 14px; line-height: 1.6; color: #374151; margin-top: 0;">
-        Notamos que dejaste un colchón exclusivo esperando en tu carrito. Cada uno de nuestros diseños florales y fragancias es confeccionado artesanalmente en Houston para garantizar máxima frescura y distinción.
+        Notamos que dejaste un colchón exclusivo esperando en tu carrito. Cada uno de nuestros diseños florales y fragancias es confeccionado artesanalmente en Barinas para garantizar máxima frescura y distinción.
       </p>
 
       ${data.customMessage ? `<div style="margin: 16px 0; padding: 14px; background: #FAF5FF; border-left: 3px solid #8B09CD; font-size: 13px; color: #1F2937;">${data.customMessage}</div>` : ""}
@@ -224,7 +224,7 @@ export async function sendAbandonedCartRecoveryAction(data: {
 
     const wrappedHtml = wrapInBonbonEmailTemplate({
       title: subject,
-      preheader: `Completa tu pedido en Houston con un clic. Total: $${cart.subtotal.toFixed(2)} USD.`,
+      preheader: `Completa tu pedido en Barinas con un clic. Total: $${cart.subtotal.toFixed(2)} USD.`,
       bodyHtml,
       ctaText: "🌸 Completar mi Pedido en 1 Clic",
       ctaUrl: recoveryUrl,

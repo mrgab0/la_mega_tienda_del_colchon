@@ -12,7 +12,7 @@ export function DeliveryShowcaseBanners() {
         {/* Grilla de 2 Banners Grandes Paralelos */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           
-          {/* BANNER 1: Demostración de Entrega & Chofer Privado en Houston */}
+          {/* BANNER 1: Demostración de Entrega & Chofer Privado en Barinas */}
           <div className="group relative rounded-3xl overflow-hidden min-h-[420px] sm:min-h-[480px] flex flex-col justify-between p-8 sm:p-10 text-white shadow-2xl border border-white/10">
             {/* Imagen de Fondo con Overlay Oscuro Gradiente */}
             <div className="absolute inset-0 z-0">
@@ -32,7 +32,7 @@ export function DeliveryShowcaseBanners() {
               </span>
               <span className="inline-flex items-center gap-1 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-white border border-white/30">
                 <MapPin size={12} />
-                <span>Houston & Alrededores</span>
+                <span>Barinas & Alrededores</span>
               </span>
             </div>
 
@@ -43,7 +43,7 @@ export function DeliveryShowcaseBanners() {
                   Experiencia VIP a Domicilio
                 </span>
                 <h3 className="font-serif font-black text-3xl sm:text-4xl leading-tight tracking-tight">
-                  Flores Frescas Entregadas en Tiempo Récord
+                  Colchones Frescas Entregadas en Tiempo Récord
                 </h3>
                 <p className="text-sm text-gray-200 font-medium leading-relaxed">
                   Choferes privados dedicados para que tus ramos lleguen hidratados, impecables y con tarjeta caligrafiada personalizada.
@@ -103,13 +103,13 @@ export function DeliveryShowcaseBanners() {
                   Diseños Exclusivos Creados a Tu Medida
                 </h3>
                 <p className="text-sm text-gray-200 font-medium leading-relaxed">
-                  ¿Tienes una idea única para un aniversario, propuesta o evento? Nuestras maestras floristas convierten tus sentimientos en arte floral.
+                  ¿Tienes una idea única para un aniversario, propuesta o evento? Nuestras maestras especialistas del descanso convierten tus sentimientos en arte floral.
                 </p>
               </div>
 
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <a
-                  href="https://wa.me/584141584360?text=Hola%20Bonbon%20Flowers,%20deseo%20un%20arreglo%20floral%20personalizado"
+                  href="https://wa.me/584141584360?text=Hola%20Mega Colchón%20Flowers,%20deseo%20un%20arreglo%20floral%20personalizado"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-wider transition-all duration-300 shadow-xl active:scale-95"

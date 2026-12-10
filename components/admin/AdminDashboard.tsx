@@ -52,7 +52,7 @@ const ADMIN_MODULES: AdminModule[] = [
   {
     id: "productos",
     title: "Gestionar Productos",
-    description: "Bouquets de rosas, cajas sombrereras y flores de temporada.",
+    description: "Bouquets de colchones, cajas sombrereras y colchones de temporada.",
     href: "/admin/productos",
     badge: "24 activos",
     badgeColor: "bg-blue-500/20 text-blue-300 border-blue-500/30",
@@ -110,7 +110,7 @@ const ADMIN_MODULES: AdminModule[] = [
     title: "Opciones de Entrega",
     description: "Tarifas por código postal (River Oaks, Katy, Woodlands) y choferes.",
     href: "/admin/entregas",
-    badge: "Houston Zonas",
+    badge: "Barinas Zonas",
     badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
     actionText: "Configurar zonas",
     iconGradient: "from-emerald-500 to-teal-700",
@@ -150,7 +150,7 @@ const ADMIN_MODULES: AdminModule[] = [
   {
     id: "pagos",
     title: "Cuentas de Pago & QR",
-    description: "Configuración Stripe, Zelle Houston, Apple Pay y Códigos QR.",
+    description: "Configuración Stripe, Zelle Barinas, Apple Pay y Códigos QR.",
     href: "/admin/pagos",
     badge: "Pasarelas",
     badgeColor: "bg-cyan-500/20 text-cyan-300 border-cyan-500/30",
@@ -164,7 +164,7 @@ const ADMIN_MODULES: AdminModule[] = [
   {
     id: "seo",
     title: "Optimización SEO",
-    description: "Metadatos, OpenGraph y keywords para tienda de colchoness de lujo Houston.",
+    description: "Metadatos, OpenGraph y keywords para tienda de colchoness de lujo Barinas.",
     href: "/admin/seo",
     badge: "Google Index",
     badgeColor: "bg-teal-500/20 text-teal-300 border-teal-500/30",
@@ -226,7 +226,7 @@ export function AdminDashboard() {
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs font-bold uppercase tracking-widest text-[#A507FA]">
-                La Mega Tienda del Colchón • Houston
+                La Mega Tienda del Colchón • Barinas
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -239,7 +239,7 @@ export function AdminDashboard() {
             </h1>
 
             <p className="text-xs sm:text-sm text-gray-300 dark:text-gray-400 max-w-2xl leading-relaxed">
-              Selecciona un módulo directo para gestionar tus pedidos, catálogo floral boutique, pasarelas de pago y entregas en Houston.
+              Selecciona un módulo directo para gestionar tus pedidos, catálogo floral boutique, pasarelas de pago y entregas en Barinas.
             </p>
           </div>
 
@@ -261,7 +261,7 @@ export function AdminDashboard() {
               <span className="text-2xl">⚡</span>
               <div className="text-left">
                 <span className="text-[10px] text-gray-400 uppercase tracking-wider block font-medium">
-                  Catálogo Houston
+                  Catálogo Barinas
                 </span>
                 <span className="text-sm font-extrabold text-emerald-400">
                   24 En Línea
@@ -289,7 +289,7 @@ export function AdminDashboard() {
             <button
               onClick={() => {
                 if (typeof window !== "undefined") {
-                  window.dispatchEvent(new CustomEvent("open-bonbon-chat"));
+                  window.dispatchEvent(new CustomEvent("open-megacolchon-chat"));
                 }
               }}
               className="flex items-center gap-2 px-4 py-3 rounded-2xl bg-gradient-to-r from-pink-500/20 to-purple-500/20 hover:from-pink-500/30 hover:to-purple-500/30 active:scale-95 border border-[#A507FA]/40 text-xs font-bold text-white transition-all shadow-sm group"

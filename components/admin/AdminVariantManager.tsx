@@ -38,7 +38,7 @@ export function AdminVariantManager({ variants, selectedIds = [], onChange }: Ad
         <span>Variantes del Producto (Opcional)</span>
       </div>
       <p className="text-[10px] text-gray-500 mb-2">
-        Selecciona otros productos que sean versiones de este mismo arreglo (ej. con más rosas o en diferente color).
+        Selecciona otros productos que sean versiones de este mismo arreglo (ej. con más colchones o en diferente color).
       </p>
 
       {/* Renderizar inputs ocultos name="variants" para cada variante seleccionada en el formulario */}

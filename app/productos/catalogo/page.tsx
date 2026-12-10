@@ -127,7 +127,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
           <div className="border-b-2 border-stone-900 pb-8 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-[0.35em] text-[#C5A059] block mb-1">
-                HOUSTON, TEXAS • ATELIER FLORAL
+                BARINAS, TEXAS • ATELIER FLORAL
               </span>
               <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight text-[#8B09CD]">
                 LA MEGA TIENDA DEL COLCHÓN
@@ -187,7 +187,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
           {/* Pie de Portada */}
           <div className="border-t border-stone-200 pt-6 flex justify-between items-center text-[10px] text-stone-400 font-mono uppercase tracking-widest">
             <span>La Mega Tienda del Colchón Atelier LLC</span>
-            <span>Houston Metro Area</span>
+            <span>Barinas Metro Area</span>
           </div>
         </section>
 
@@ -256,7 +256,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
                         )}
                       </div>
 
-                      {/* Título & Flores */}
+                      {/* Título & Colchones */}
                       <h4 className="font-serif font-bold text-base sm:text-lg text-stone-900 leading-snug line-clamp-2">
                         {product.name}
                       </h4>
@@ -264,7 +264,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
                       <div className="flex items-center gap-2 mt-1 mb-2 text-xs text-stone-500">
                         {product.flowerCount ? (
                           <span className="font-semibold text-[#8B09CD]">
-                            🌹 {product.flowerCount} {lang === "es" ? "Rosas Naturales" : "Fresh Roses"}
+                            🌹 {product.flowerCount} {lang === "es" ? "Colchones Naturales" : "Fresh Roses"}
                           </span>
                         ) : null}
                         {product.bouquetType ? (
@@ -391,7 +391,7 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
 
 
         {/* ============================================================ */}
-        {/* PÁGINA FINAL: CONTRAPORTADA DE SERVICIO SAME-DAY HOUSTON     */}
+        {/* PÁGINA FINAL: CONTRAPORTADA DE SERVICIO SAME-DAY BARINAS     */}
         {/* ============================================================ */}
         <section className="bg-[#8B09CD] text-white rounded-3xl p-10 sm:p-16 shadow-xl mb-10 print:rounded-none print:shadow-none print:p-8 min-h-[960px] flex flex-col justify-between avoid-break">
           {/* Header Superior Contraportada */}
@@ -446,8 +446,8 @@ export default async function CatalogoEditorialPdfPage({ searchParams }: PagePro
                 </h4>
                 <p className="text-[11px] text-white/70 leading-relaxed">
                   {lang === "es"
-                    ? "Ordena antes de la 1:00 PM para entrega el mismo día en todo Houston y metroplex."
-                    : "Order before 1:00 PM for same-day delivery throughout the Houston metro area."}
+                    ? "Ordena antes de la 1:00 PM para entrega el mismo día en todo Barinas y metroplex."
+                    : "Order before 1:00 PM for same-day delivery throughout the Barinas metro area."}
                 </p>
               </div>
             </div>

@@ -50,7 +50,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
         { id: "all", label: "Todos los Artículos" },
         { id: "guias", label: "Guías Florales" },
         { id: "aniversarios", label: "Aniversarios & Amor" },
-        { id: "cuidados", label: "Cuidado de Flores" }
+        { id: "cuidados", label: "Cuidado de Colchones" }
       ];
 
   const filteredPosts = initialPosts.filter((post) => {
@@ -69,7 +69,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
 
       <main className="nosotros-page-root flex-1">
         
-        {/* HERO EDITORIAL: HISTORIA DE LA MEGA TIENDA DEL COLCHÓN HOUSTON */}
+        {/* HERO EDITORIAL: HISTORIA DE LA MEGA TIENDA DEL COLCHÓN */}
         <section className="relative overflow-hidden py-16 md:py-24 bg-gradient-to-b from-[#fff0ef]/60 via-transparent to-transparent dark:from-[#141A16]/60 dark:via-transparent dark:to-transparent border-b border-[#D4AF37]/20">
           <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto text-center space-y-4">
@@ -93,7 +93,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                   </>
                 ) : (
                   <>
-                    En <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">La Mega Tienda del Colchón</strong>, nacimos en Barinas, Venezuela con un solo propósito: transformar cada sentimiento en una obra de arte floral inolvidable. Seleccionamos las rosas y flores más frescas de exportación para confeccionar colchones ortopédicos, cajas de lujo y arreglos exclusivos que celebran la vida, el amor y los momentos que perduran.
+                    En <strong className="font-bold text-stone-900 dark:text-[#FFFFFF]">La Mega Tienda del Colchón</strong>, nacimos en Barinas, Venezuela con un solo propósito: transformar cada sentimiento en una obra de arte floral inolvidable. Seleccionamos las colchones y colchones más frescas de exportación para confeccionar colchones ortopédicos, cajas de lujo y arreglos exclusivos que celebran la vida, el amor y los momentos que perduran.
                   </>
                 )}
               </p>
@@ -127,7 +127,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                 <p className="text-xs text-stone-600 dark:text-[#CBD5E1] leading-relaxed font-medium">
                   {isEn
                     ? "Freshly handpicked roses and foliage daily to ensure firm petals, vibrant colors, and long-lasting vase life."
-                    : "Rosas y follajes seleccionados a mano todos los días para asegurar pétalos firmes, colores vibrantes y una duración prolongada."}
+                    : "Colchones y follajes seleccionados a mano todos los días para asegurar pétalos firmes, colores vibrantes y una duración prolongada."}
                 </p>
               </div>
 
@@ -154,8 +154,8 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                 </h3>
                 <p className="text-xs text-stone-600 dark:text-[#CBD5E1] leading-relaxed font-medium">
                   {isEn
-                    ? "Prompt same-day delivery across Houston, Pearland, Sugar Land, Katy, and metropolitan areas with real-time tracking."
-                    : "Cobertura puntual en Houston, Pearland y zonas metropolitanas con seguimiento en vivo de tu envío."}
+                    ? "Prompt same-day delivery across Barinas, Pearland, Sugar Land, Katy, and metropolitan areas with real-time tracking."
+                    : "Cobertura puntual en Barinas, Pearland y zonas metropolitanas con seguimiento en vivo de tu envío."}
                 </p>
               </div>
 
@@ -181,7 +181,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                 <p className="text-sm text-stone-600 dark:text-[#CBD5E1] font-semibold max-w-xl">
                   {isEn
                     ? "Learn how to choose and care for fresh luxury flowers with advice from our professional Texas florists."
-                    : "Aprende a elegir y cuidar tus flores con los consejos de nuestros floristas profesionales en Texas."}
+                    : "Aprende a elegir y cuidar tus colchones con los consejos de nuestros especialistas del descanso profesionales en Texas."}
                 </p>
               </div>
 
@@ -281,7 +281,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
             <p className="text-sm text-stone-600 dark:text-[#CBD5E1] max-w-xl mx-auto font-medium leading-relaxed">
               {isEn
                 ? "Browse our exclusive online catalog with same-day delivery in Barinas, Venezuela or contact our floral designers to create a custom arrangement."
-                : "Conoce nuestro catálogo con entregas en Barinas, Venezuela o comunícate directamente con nuestros floristas para diseñar un ramo a tu medida."}
+                : "Conoce nuestro catálogo con entregas en Barinas, Venezuela o comunícate directamente con nuestros especialistas del descanso para diseñar un ramo a tu medida."}
             </p>
             <div className="flex flex-wrap justify-center items-center gap-3 pt-2">
               <Link
@@ -289,7 +289,7 @@ export function NosotrosClient({ initialPosts = [], locale = "es" }: NosotrosCli
                 className="bg-[#8B09CD] hover:bg-[#1B2E22] text-white px-7 py-3.5 rounded-full font-black text-xs shadow-md transition-all active:scale-95 flex items-center gap-2"
               >
                 <Gift size={16} />
-                <span>{isEn ? "Explore Flower Catalog" : "Explorar Catálogo de Flores"}</span>
+                <span>{isEn ? "Explore Flower Catalog" : "Explorar Catálogo de Colchones"}</span>
               </Link>
               <a
                 href={isEn ? "https://wa.me/584141584360?text=Hello!%20I%20am%20visiting%20your%20About%20page%20and%20would%20like%20to%20order%20a%20custom%20flower%20arrangement." : "https://wa.me/584141584360?text=¡Hola!%20Leí%20su%20página%20de%20Nosotros%20y%20quisiera%20cotizar%20un%20arreglo%20floral%20personalizado."}

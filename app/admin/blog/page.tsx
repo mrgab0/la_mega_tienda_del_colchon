@@ -341,7 +341,7 @@ export default function AdminBlogPage() {
             className="flex items-center gap-2 bg-gradient-to-r from-purple-600 via-pink-600 to-rose-600 hover:opacity-95 text-white px-4 py-2.5 rounded-xl font-black text-xs shadow-md transition-all active:scale-95"
           >
             <Sparkles size={16} />
-            <span>Asistente IA Bonbon ✨</span>
+            <span>Asistente IA Mega Colchón ✨</span>
           </button>
 
           <button
@@ -419,7 +419,7 @@ export default function AdminBlogPage() {
                       .replace(/^-+|-+$/g, "");
                     setFormData({ ...formData, title, slug: editingId ? formData.slug : slug });
                   }}
-                  placeholder="Ej: Los Mejores Colchones y Descanso para Aniversario en Houston"
+                  placeholder="Ej: Los Mejores Colchones y Descanso para Aniversario en Barinas"
                   className="w-full p-3.5 border rounded-2xl text-sm font-bold text-gray-900 dark:text-white bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
@@ -434,7 +434,7 @@ export default function AdminBlogPage() {
                   type="text"
                   value={formData.slug}
                   onChange={(e) => setFormData({ ...formData, slug: e.target.value })}
-                  placeholder="ej: mejores-arreglos-aniversario-houston"
+                  placeholder="ej: mejores-arreglos-aniversario-barinas"
                   className="w-full p-3.5 border rounded-2xl text-sm font-mono text-gray-800 dark:text-gray-200 bg-gray-50 dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
@@ -718,7 +718,7 @@ export default function AdminBlogPage() {
                 </div>
                 <div>
                   <h3 className="font-serif font-black text-lg text-gray-900 dark:!text-white">
-                    Asistente IA Bonbon ✨
+                    Asistente IA Mega Colchón ✨
                   </h3>
                   <p className="text-xs text-gray-500 dark:text-gray-400 font-medium">
                     Generador automático de artículos optimizados para SEO floral con Google Gemini
@@ -743,7 +743,7 @@ export default function AdminBlogPage() {
                   value={aiPrompt}
                   onChange={(e) => setAiPrompt(e.target.value)}
                   rows={3}
-                  placeholder="Ej: Ramos de 100 rosas rojas para aniversario de bodas en Houston, Cómo cuidar tulipanes en casa, Tendencias florales para cumpleaños..."
+                  placeholder="Ej: Colchones ortopédicos King Size para aniversario de bodas en Barinas, Cómo cuidar almohadas viscoelásticas en casa, Tendencias del descanso para cumpleaños..."
                   className="w-full p-3.5 border rounded-2xl text-sm font-semibold text-gray-900 dark:text-white bg-gray-50 dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
               </div>
@@ -757,7 +757,7 @@ export default function AdminBlogPage() {
                     type="text"
                     value={aiKeywords}
                     onChange={(e) => setAiKeywords(e.target.value)}
-                    placeholder="ej: rosas de lujo, delivery houston tx"
+                    placeholder="ej: colchones de lujo, delivery barinas tx"
                     className="w-full p-3 border rounded-xl text-xs font-semibold text-gray-900 dark:text-white bg-gray-50 dark:bg-gray-900 border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500"
                   />
                 </div>

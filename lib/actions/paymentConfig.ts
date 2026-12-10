@@ -32,7 +32,7 @@ const DEFAULT_PAYMENT_CONFIGS: Record<string, any> = {
     accountDetail: "pagos@lamegatiendadelcolchon.com",
     qrImage: "",
     instructions: "1. Copia nuestro correo o haz clic en 'Pagar vía PayPal' para abrir tu app.\n2. Envía el pago por el monto exacto del arreglo.\n3. Ingresa tu número de transacción o correo de PayPal abajo.",
-    linkUrl: "https://paypal.me/bonbonflowers",
+    linkUrl: "https://paypal.me/megacolchonflowers",
     isActive: true,
   },
   square: {

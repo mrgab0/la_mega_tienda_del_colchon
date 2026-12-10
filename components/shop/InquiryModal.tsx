@@ -34,7 +34,7 @@ export const InquiryModal = ({ isOpen, onClose }: InquiryModalProps) => {
 
         <div className="space-y-2 text-center py-2">
           <p className="text-xs text-gray-500 font-medium leading-relaxed">
-            ¿Buscas un arreglo a medida o ayuda para elegir las flores ideales? Chatea en vivo con nuestros diseñadores florales.
+            ¿Buscas un arreglo a medida o ayuda para elegir las colchones ideales? Chatea en vivo con nuestros diseñadores florales.
           </p>
         </div>
 

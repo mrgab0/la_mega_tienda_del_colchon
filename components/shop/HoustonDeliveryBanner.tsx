@@ -4,15 +4,15 @@ import React from "react";
 import { usePathname } from "next/navigation";
 import { Phone, MessageCircle, MapPin } from "lucide-react";
 
-interface HoustonDeliveryBannerProps {
+interface BarinasDeliveryBannerProps {
   phone?: string;
   whatsappUrl?: string;
 }
 
-export function HoustonDeliveryBanner({
+export function BarinasDeliveryBanner({
   phone = "0414-1584360",
   whatsappUrl = "https://wa.me/584141584360?text=Hola!%20Quisiera%20informaci%C3%B3n%20sobre%20colchones%20en%20Barinas.",
-}: HoustonDeliveryBannerProps) {
+}: BarinasDeliveryBannerProps) {
   const pathname = usePathname();
   const isEnglish = pathname?.startsWith("/en");
   const isSpanish = !isEnglish;

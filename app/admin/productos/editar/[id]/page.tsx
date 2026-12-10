@@ -195,7 +195,7 @@ export default async function EditarProductoPage({ params }: { params: Promise<{
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="flex flex-col gap-1.5">
-              <label className="text-xs font-bold text-gray-700 dark:text-gray-300">Cantidad de Rosas / Flores</label>
+              <label className="text-xs font-bold text-gray-700 dark:text-gray-300">Cantidad de Colchones / Colchones</label>
               <input
                 name="flowerCount"
                 type="number"
@@ -224,7 +224,7 @@ export default async function EditarProductoPage({ params }: { params: Promise<{
           <FeatureListBuilder initialFeatures={plainFeatures} />
         </div>
 
-        {/* SECCIÓN 5: Configurador Floral (Colores, Tiers de Rosas) */}
+        {/* SECCIÓN 5: Configurador Floral (Colores, Tiers de Colchones) */}
         <ProductFloralConfigurator
           initialColors={Array.isArray(product.availableColors) ? JSON.parse(JSON.stringify(product.availableColors)) : []}
           initialStemTiers={Array.isArray(product.stemTiers) ? JSON.parse(JSON.stringify(product.stemTiers)) : []}

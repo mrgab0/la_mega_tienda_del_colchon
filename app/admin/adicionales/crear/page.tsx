@@ -55,7 +55,7 @@ export default function CrearAdicionalPage() {
             <label className="text-xs font-bold text-gray-700">Nombre del Adicional *</label>
             <input
               name="name"
-              placeholder="Ej: Ferrero Rocher 16ct, Mariposa Decorativa, Color de Rosas"
+              placeholder="Ej: Almohada Cervical Gel, Protector Impermeable, Medida del Colchón"
               className="p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-400 font-medium"
               required
             />
@@ -72,7 +72,7 @@ export default function CrearAdicionalPage() {
                 <option value="Peluches & Globos">Peluches & Globos</option>
                 <option value="Personalización & Tarjetas">Personalización & Tarjetas</option>
                 <option value="Decoración & Lazos">Decoración (Mariposas/Lazos)</option>
-                <option value="Colores & Papeles">Colores de Flores / Empaque</option>
+                <option value="Colores & Papeles">Colores de Colchones / Empaque</option>
                 <option value="Otros">Otros Complementos</option>
               </select>
             </div>
@@ -103,7 +103,7 @@ export default function CrearAdicionalPage() {
               className="p-3 border rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-purple-400 font-medium"
             >
               <option value="checkbox">Selección Simple (Checkbox / Agregar producto)</option>
-              <option value="select">Opciones Múltiples (Color de rosas, tipo de papel, etc.)</option>
+              <option value="select">Opciones Múltiples (Medida del colchón, nivel de firmeza, etc.)</option>
               <option value="text">Mensaje de Texto Personalizado (Mensaje de Tarjeta / Dedicatoria)</option>
             </select>
           </div>

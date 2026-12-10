@@ -59,15 +59,15 @@ export async function GET(req: NextRequest) {
         customerPhone: "0414-1584360",
         customerEmail: "info@lamegatiendadelcolchon.com",
         address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
-        deliveryMethod: "Hand Delivery (Houston)",
+        deliveryMethod: "Hand Delivery (Barinas)",
         cardMessage: "¡Feliz Aniversario! Que este hermoso arreglo llene su día de amor. Con cariño, Familia Martínez. 🌸💖",
         items: [
           {
-            name: "Ramo Buchón 100 Rosas Rojas",
+            name: "Colchón Ortopédico King Size",
             price: 249.99,
             quantity: 1,
             addons: [
-              { name: "Color de Rosas: Rojo Pasión", price: 0 },
+              { name: "Medida del Colchón: Rojo Pasión", price: 0 },
               { name: "Corona de Reina Dorada", price: 25.00 },
               { name: "Mariposas Monarca 3D (x4)", price: 15.00 },
               { name: "Listón Personalizado", price: 10.00, customText: "Para la reina de mi corazón" },
@@ -255,9 +255,9 @@ export async function POST(req: NextRequest) {
           customerPhone: "0414-1584360",
           customerEmail: "info@lamegatiendadelcolchon.com",
           address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
-          deliveryMethod: "Hand Delivery (Houston)",
+          deliveryMethod: "Hand Delivery (Barinas)",
           cardMessage: "¡Prueba de Impresión Star Graphic Raster 576 dots OK! 🌹",
-          items: [{ name: "Ramo de Rosas Test 80mm", price: 99.99, quantity: 1 }],
+          items: [{ name: "Colchón Ortopédico Test 80mm", price: 99.99, quantity: 1 }],
           total: 99.99,
           createdAt: new Date(),
         });

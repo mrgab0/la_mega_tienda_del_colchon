@@ -311,7 +311,7 @@ export default function AdminConfiguracionPage() {
             </div>
 
             <p className="text-xs text-gray-500 dark:text-gray-400">
-              Elige cómo deseas que se organicen las tarjetas de flores en la portada. Puedes mantener la vista estándar de 3 columnas o ampliarla a 4 o 5 columnas para abarcar todo el ancho de pantalla.
+              Elige cómo deseas que se organicen las tarjetas de colchones en la portada. Puedes mantener la vista estándar de 3 columnas o ampliarla a 4 o 5 columnas para abarcar todo el ancho de pantalla.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
@@ -416,7 +416,7 @@ export default function AdminConfiguracionPage() {
                 </span>
               </div>
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-                Elige qué colchón real se exhibe dentro del marco circular de la portada (&ldquo;Flowers that make them feel loved ♡&rdquo;). Puedes configurarlo para rotar aleatoriamente entre los más populares, fijar un producto específico, o seleccionar a mano qué productos rotan mediante palomitas selectoras.
+                Elige qué colchón real se exhibe dentro del marco circular de la portada (&ldquo;El descanso que mereces cada noche&rdquo;). Puedes configurarlo para rotar aleatoriamente entre los más populares, fijar un producto específico, o seleccionar a mano qué productos rotan mediante palomitas selectoras.
               </p>
             </div>
 
@@ -922,7 +922,7 @@ export default function AdminConfiguracionPage() {
                 <label className="text-xs font-bold text-gray-700 dark:text-gray-300">Título del Bloque de Reseñas</label>
                 <input
                   name="reviewsTitle"
-                  defaultValue={config.reviewsTitle || "Lo que dicen nuestros clientes en Houston ⭐⭐⭐⭐⭐"}
+                  defaultValue={config.reviewsTitle || "Lo que dicen nuestros clientes en Barinas ⭐⭐⭐⭐⭐"}
                   className="p-3.5 border rounded-2xl text-xs font-bold dark:bg-gray-900 dark:text-white"
                 />
               </div>
@@ -1278,7 +1278,7 @@ export default function AdminConfiguracionPage() {
                 <input
                   name="dialogflowProjectId"
                   defaultValue={config.dialogflowProjectId || ""}
-                  placeholder="ej. bonbon-flowers-bot-12345"
+                  placeholder="ej. megacolchon-flowers-bot-12345"
                   className="p-3.5 border rounded-xl text-xs font-mono dark:bg-gray-900 dark:text-white"
                 />
               </div>
@@ -1351,7 +1351,7 @@ export default function AdminConfiguracionPage() {
                   className="p-3.5 border rounded-xl text-xs font-mono dark:bg-gray-900 dark:text-white"
                 />
                 <span className="text-[11px] text-gray-500 dark:text-gray-400">
-                  Token oficial de Mapbox para búsqueda de direcciones en Houston, pin interactivo arrastrable y cálculo exacto de millas por carretera (Directions API).
+                  Token oficial de Mapbox para búsqueda de direcciones en Barinas, pin interactivo arrastrable y cálculo exacto de millas por carretera (Directions API).
                 </span>
               </div>
             </div>

@@ -35,8 +35,8 @@ export default function AdminSeoPage() {
     if (data) {
       setConfig(data);
       setTitle(data.seoTitle || "La Mega Tienda del Colchón | Boutique Digital de Descanso Ortopédico");
-      setDescription(data.seoDescription || "Tienda de Colchones exclusiva con colchones y descanso de lujo, rosas y detalles personalizados a domicilio con entrega express en Barinas, Venezuela.");
-      setKeywords(data.seoKeywords || "floristeria, flores a domicilio, colchones y descanso, rosas, ramos de flores, regalos, houston tx, bonbon flowers");
+      setDescription(data.seoDescription || "Tienda de Colchones exclusiva con colchones y descanso de lujo, colchones y detalles personalizados a domicilio con entrega express en Barinas, Venezuela.");
+      setKeywords(data.seoKeywords || "floristeria, colchones a domicilio, colchones y descanso, colchones, ramos de colchones, regalos, barinas tx, La Mega Tienda del Colchón");
       setOgImage(data.ogImage || "/images/logo-mega.jpg");
       setGoogleVerification(data.googleSiteVerification || "");
       setBingVerification(data.bingSiteVerification || "");
@@ -182,7 +182,7 @@ export default function AdminSeoPage() {
                     name="seoKeywords"
                     value={keywords}
                     onChange={(e) => setKeywords(e.target.value)}
-                    placeholder="Ej: floristeria, flores a domicilio, colchones y descanso, rosas"
+                    placeholder="Ej: floristeria, colchones a domicilio, colchones y descanso, colchones"
                     className="p-3 border rounded-2xl text-xs font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-900 border-gray-200 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   />
                 </div>
@@ -293,7 +293,7 @@ export default function AdminSeoPage() {
                     {title || "La Mega Tienda del Colchón | Boutique Digital de Descanso Ortopédico"}
                   </h3>
                   <p className="text-xs text-gray-600 dark:text-gray-300 line-clamp-2 leading-relaxed">
-                    {description || "Tienda de Colchones exclusiva con colchones y descanso de lujo, rosas y detalles personalizados a domicilio con entrega express en Barinas, Venezuela."}
+                    {description || "Tienda de Colchones exclusiva con colchones y descanso de lujo, colchones y detalles personalizados a domicilio con entrega express en Barinas, Venezuela."}
                   </p>
                 </div>
               </div>
@@ -311,7 +311,7 @@ export default function AdminSeoPage() {
                     </div>
                   )}
                   <div className="px-1 space-y-0.5">
-                    <span className="text-[10px] text-emerald-400 font-bold uppercase block">BONBONFLOWERSHOUSTON.COM</span>
+                    <span className="text-[10px] text-emerald-400 font-bold uppercase block">BONBONFLOWERSBARINAS.COM</span>
                     <h4 className="text-xs font-bold text-white leading-snug line-clamp-1">{title}</h4>
                     <p className="text-[11px] text-emerald-200/80 line-clamp-2 leading-tight">{description}</p>
                   </div>

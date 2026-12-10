@@ -28,17 +28,17 @@ const I18N_CONTENT = {
   es: {
     quickQuestions: [
       "🌸 Ver arreglos de cumpleaños",
-      "🌹 Ramos de rosas románticos",
-      "🚚 ¿Cómo funciona el delivery en Houston?",
+      "🌹 Ramos de colchones románticos",
+      "🚚 ¿Cómo funciona el delivery en Barinas?",
       "💍 Arreglos para aniversarios"
     ],
     previewTickers: [
-      "¿Buscas flores hoy? Te ayudo a elegir 🌸",
-      "🚚 Delivery el mismo día en Houston",
-      "🌹 Rosas de lujo y arreglos exclusivos",
+      "¿Buscas colchones hoy? Te ayudo a elegir 🌸",
+      "🚚 Delivery el mismo día en Barinas",
+      "🌹 Colchones de lujo y arreglos exclusivos",
       "💬 Consulta precios y disponibilidad aquí"
     ],
-    welcomeMessage: "¡Hola! 🌸 Soy **Flor**, tu asesora del descanso en **La Mega Tienda del Colchón**.\n\n¿Para qué ocasión especial estás buscando flores hoy?",
+    welcomeMessage: "¡Hola! 🌸 Soy **Flor**, tu asesora del descanso en **La Mega Tienda del Colchón**.\n\n¿Para qué ocasión especial estás buscando colchones hoy?",
     resetMessage: "¡Hola de nuevo! 🌸 Te saluda Flor, ¿en qué te puedo ayudar hoy?",
     errorMessage: "🌸 Hubo un pequeño inconveniente de conexión. Puedes escribirnos directo a nuestro WhatsApp [0414-1584360](https://wa.me/584141584360) para asistirte de inmediato.",
     defaultErrorResponse: "Disculpa, no pude procesar tu solicitud. Por favor intenta nuevamente.",
@@ -58,12 +58,12 @@ const I18N_CONTENT = {
     quickQuestions: [
       "🌸 View birthday arrangements",
       "🌹 Romantic rose bouquets",
-      "🚚 How does Houston delivery work?",
+      "🚚 How does Barinas delivery work?",
       "💍 Anniversary floral designs"
     ],
     previewTickers: [
       "Looking for flowers today? I'll help you choose 🌸",
-      "🚚 Same-day delivery in Houston",
+      "🚚 Same-day delivery in Barinas",
       "🌹 Luxury roses & exclusive arrangements",
       "💬 Check prices & availability here"
     ],
@@ -88,7 +88,7 @@ const I18N_CONTENT = {
       "📦 ¿Cómo creo o edito un producto?",
       "🛍️ ¿Dónde reviso las órdenes de hoy?",
       "✨ ¿Cómo anidar y vincular variantes?",
-      "🚚 Configurar zonas de entrega Houston",
+      "🚚 Configurar zonas de entrega Barinas",
       "📈 Consejos de SEO para tienda de colchones"
     ],
     previewTickers: [
@@ -115,8 +115,8 @@ const I18N_CONTENT = {
   }
 };
 
-const CHAT_STORAGE_KEY = "bonbon_chat_history_v2";
-const ADMIN_STORAGE_KEY = "bonbon_admin_chat_history_v1";
+const CHAT_STORAGE_KEY = "megacolchon_chat_history_v2";
+const ADMIN_STORAGE_KEY = "megacolchon_admin_chat_history_v1";
 const LEGACY_STORAGE_KEYS = ["gf_chat_history_v1", "florist_chat_history", "chat_history"];
 const CHAT_STORAGE_TTL = 24 * 60 * 60 * 1000; // 24 horas
 
@@ -203,7 +203,7 @@ export const ChatbotModal = () => {
   useEffect(() => {
     if (typeof window === "undefined") return;
     try {
-      const saved = sessionStorage.getItem("bonbon_chatbot_pos");
+      const saved = sessionStorage.getItem("megacolchon_chatbot_pos");
       if (saved) {
         const parsed = JSON.parse(saved);
         if (typeof parsed.x === "number" && typeof parsed.y === "number") {
@@ -293,7 +293,7 @@ export const ChatbotModal = () => {
         setPosition((currentPos) => {
           if (currentPos) {
             try {
-              sessionStorage.setItem("bonbon_chatbot_pos", JSON.stringify(currentPos));
+              sessionStorage.setItem("megacolchon_chatbot_pos", JSON.stringify(currentPos));
             } catch (e) {}
           }
           return currentPos;
@@ -406,8 +406,8 @@ export const ChatbotModal = () => {
 
   useEffect(() => {
     const handleOpenChat = () => setIsOpen(true);
-    window.addEventListener("open-bonbon-chat", handleOpenChat);
-    return () => window.removeEventListener("open-bonbon-chat", handleOpenChat);
+    window.addEventListener("open-megacolchon-chat", handleOpenChat);
+    return () => window.removeEventListener("open-megacolchon-chat", handleOpenChat);
   }, []);
 
   // Escuchar alertas de nuevas ventas en vivo para que Sofía Co-Pilot registre el evento en el chat
@@ -427,8 +427,8 @@ export const ChatbotModal = () => {
       setMessages((prev) => [...prev, saleMessage]);
     };
 
-    window.addEventListener("bonbon:new-sale-chatbot-alert", handleSaleAlert);
-    return () => window.removeEventListener("bonbon:new-sale-chatbot-alert", handleSaleAlert);
+    window.addEventListener("megacolchon:new-sale-chatbot-alert", handleSaleAlert);
+    return () => window.removeEventListener("megacolchon:new-sale-chatbot-alert", handleSaleAlert);
   }, []);
 
   const scrollToBottom = () => {

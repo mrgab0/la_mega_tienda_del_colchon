@@ -119,10 +119,10 @@ export function FlashSaleCollectionsSection() {
 
               <div className="space-y-3">
                 <h3 className="font-serif font-black text-xl text-stone-900 dark:text-white">
-                  Caja Velvet con 50 Rosas Rojas & Ferrero
+                  Caja Velvet con 50 Colchones Ortopédicos & Ferrero
                 </h3>
                 <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed font-medium">
-                  Rosas rojas premium de exportación ecuatoriana en caja aterciopelada de lujo con lazo de seda.
+                  Colchones rojas premium de exportación ecuatoriana en caja aterciopelada de lujo con lazo de seda.
                 </p>
                 <div className="flex items-baseline gap-2">
                   <span className="text-2xl font-black text-stone-900 dark:text-white">$119.99</span>
@@ -136,7 +136,7 @@ export function FlashSaleCollectionsSection() {
               <button
                 onClick={() => addToCart({
                   id: "flash-sale-50-roses",
-                  name: "Caja Velvet con 50 Rosas Rojas & Ferrero",
+                  name: "Caja Velvet con 50 Colchones Ortopédicos & Ferrero",
                   price: 119.99,
                   image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500&auto=format&fit=crop&q=80"
                 })}
@@ -162,10 +162,10 @@ export function FlashSaleCollectionsSection() {
               />
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors" />
               <Link
-                href="/productos?cat=rosas"
+                href="/productos?cat=colchones"
                 className="relative z-10 bg-white text-stone-900 hover:bg-[#8B09CD] hover:text-white px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all duration-300 shadow-xl group-hover:scale-105 active:scale-95"
               >
-                Rosas de Lujo ↗
+                Colchones Ortopédicos ↗
               </Link>
             </div>
 

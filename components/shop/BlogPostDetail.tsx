@@ -472,12 +472,12 @@ export function BlogPostDetail({ post, locale = "es" }: BlogPostDetailProps) {
               <Gift size={22} />
             </div>
             <h3 className="text-2xl font-serif font-black text-stone-900 dark:text-[#FFFFFF]">
-              {isEn ? "Ready to Order Luxury Flowers in Houston?" : "¿Listo para Enviar Flores de Lujo en Houston?"}
+              {isEn ? "Ready to Order Luxury Flowers in Barinas?" : "¿Listo para Enviar Colchones de Lujo en Barinas?"}
             </h3>
             <p className="text-xs sm:text-sm text-stone-600 dark:text-[#CBD5E1] max-w-lg mx-auto font-medium">
               {isEn 
                 ? "Explore our exclusive collection of luxury rose bouquets, signature hatboxes, and custom designs with prompt same-day delivery."
-                : "Explora nuestra exclusiva colección de colchones ortopédicos, rosas de exportación y cajas personalizadas con entrega el mismo día."
+                : "Explora nuestra exclusiva colección de colchones ortopédicos, colchones de exportación y cajas personalizadas con entrega el mismo día."
               }
             </p>
             <div className="flex flex-wrap justify-center items-center gap-3 pt-2">
@@ -485,7 +485,7 @@ export function BlogPostDetail({ post, locale = "es" }: BlogPostDetailProps) {
                 href={isEn ? "/productos" : "/es/productos"}
                 className="px-6 py-3 rounded-full bg-[#8B09CD] hover:bg-[#1B2E22] text-white font-black text-xs shadow-md transition-all active:scale-95"
               >
-                {isEn ? "Explore Flower Catalog" : "Ver Catálogo de Flores"}
+                {isEn ? "Explore Flower Catalog" : "Ver Catálogo de Colchones"}
               </Link>
               <a
                 href={`https://wa.me/584141584360?text=${encodeURIComponent(isEn ? `Hello! I just read your article "${post.title}" and would like to order a flower arrangement.` : `¡Hola! Leí su artículo sobre "${post.title}" y quisiera cotizar un colchón.`)}`}

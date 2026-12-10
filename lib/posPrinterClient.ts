@@ -5,7 +5,7 @@
  * Ejecución 100% en el navegador (Client-Side) sin requerir Python, scripts .bat,
  * terminales ni accesos remotos a la máquina del cliente.
  *
- * Incluye Sistema de Eventos JavaScript ('bonbon:pos-print') para detección
+ * Incluye Sistema de Eventos JavaScript ('megacolchon:pos-print') para detección
  * y despacho reactivo de tickets térmicos al registrar ventas.
  */
 
@@ -42,8 +42,8 @@ export interface POSOrderData {
   paymentRef?: string;
 }
 
-const AUTOPRINT_STORAGE_KEY = "bonbon_pos_autoprint_enabled";
-export const POS_PRINT_EVENT = "bonbon:pos-print";
+const AUTOPRINT_STORAGE_KEY = "megacolchon_pos_autoprint_enabled";
+export const POS_PRINT_EVENT = "megacolchon:pos-print";
 
 /**
  * Consulta si la auto-impresión en JavaScript está activada en este navegador
@@ -62,7 +62,7 @@ export function setAutoPrintEnabled(enabled: boolean): void {
   if (typeof window === "undefined") return;
   localStorage.setItem(AUTOPRINT_STORAGE_KEY, enabled ? "true" : "false");
   // Notificar a todos los componentes que cambió la preferencia
-  window.dispatchEvent(new CustomEvent("bonbon:pos-autoprint-toggled", { detail: { enabled } }));
+  window.dispatchEvent(new CustomEvent("megacolchon:pos-autoprint-toggled", { detail: { enabled } }));
 }
 
 /**
@@ -105,7 +105,7 @@ export function listenToPosPrintEvents(
 /**
  * Detecta el idioma preferido del cliente ("es" | "en") evaluando:
  * 1. Ruta actual en el navegador (si contiene /en/ o termina en /en)
- * 2. Preferencia guardada en localStorage ('bonbon_preferred_lang' o 'locale')
+ * 2. Preferencia guardada en localStorage ('megacolchon_preferred_lang' o 'locale')
  * 3. Idioma nativo del navegador del usuario (navigator.language)
  */
 export function getClientPreferredLanguage(): "es" | "en" {
@@ -120,7 +120,7 @@ export function getClientPreferredLanguage(): "es" | "en" {
       return "es";
     }
 
-    const saved = localStorage.getItem("bonbon_preferred_lang") || localStorage.getItem("locale");
+    const saved = localStorage.getItem("megacolchon_preferred_lang") || localStorage.getItem("locale");
     if (saved === "en" || saved === "es") {
       return saved;
     }
@@ -201,15 +201,15 @@ export function getPosTestOrder(): POSOrderData {
     customerPhone: "0414-1584360",
     customerEmail: "info@lamegatiendadelcolchon.com",
     address: "1000 Main St, Suite 400, Barinas, Venezuela 77002",
-    deliveryMethod: "Hand Delivery (Houston Metro)",
+    deliveryMethod: "Hand Delivery (Barinas Metro)",
     cardMessage: "¡Feliz Aniversario! Que este hermoso arreglo llene su día de amor. Con todo mi cariño. 🌸💖",
     items: [
       {
-        name: "Ramo Buchón 100 Rosas Rojas",
+        name: "Colchón Ortopédico King Size",
         price: 249.99,
         quantity: 1,
         addons: [
-          { name: "Color de Rosas: Rojo Pasión", price: 0 },
+          { name: "Medida del Colchón: Rojo Pasión", price: 0 },
           { name: "Corona de Reina Dorada", price: 25.0 },
           { name: "Mariposas Monarca 3D (x4)", price: 15.0 },
           { name: "Listón Personalizado", price: 10.0, customText: "Para la reina de mi corazón" },
@@ -232,7 +232,7 @@ export function getPosTestOrder(): POSOrderData {
  */
 /**
  * Genera el documento HTML para la COMANDA DE TALLER & PREPARACIÓN (70mm)
- * Diseñada para floristas: desglose de papel, color/conteo de rosas, corona,
+ * Diseñada para especialistas del descanso: desglose de papel, color/conteo de colchones, corona,
  * listón con texto, tarjeta de dedicatoria e indicador de tarjeta adicional.
  * Ancho calibrado: 68mm - 70mm (sin desborde ni avance de 2m de papel).
  */
@@ -327,7 +327,7 @@ export function generate70mmComandaHtml(order: POSOrderData, lang: "es" | "en" =
             ${
               roseSpecs.length > 0
                 ? `<div style="margin-top: 1px;">
-                    <strong style="text-decoration: underline;">🌹 ${isEn ? "ROSES & COLOR:" : "ROSAS & COLOR:"}</strong>
+                    <strong style="text-decoration: underline;">🌹 ${isEn ? "SIZE & FIRMNESS:" : "MEDIDA & FIRMEZA:"}</strong>
                     ${roseSpecs
                       .map((r) => `<div style="padding-left: 6px; font-weight: bold;">• ${r.name || ""}: ${r.value || ""}${r.price ? ` (+$${r.price.toFixed(2)})` : ""}</div>`)
                       .join("")}

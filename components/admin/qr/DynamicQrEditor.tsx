@@ -304,7 +304,7 @@ export function DynamicQrEditor() {
                   required
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  placeholder="Ej: Tarjeta Ramo Rosas San Valentín"
+                  placeholder="Ej: Tarjeta Ramo Colchones San Valentín"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 />
               </div>
@@ -322,7 +322,7 @@ export function DynamicQrEditor() {
                     disabled={isEditing}
                     value={customCode}
                     onChange={(e) => setCustomCode(e.target.value)}
-                    placeholder="rosas-madres (o vacío para autogenerar)"
+                    placeholder="colchones-madres (o vacío para autogenerar)"
                     className="w-full px-3 py-2.5 rounded-r-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA] disabled:opacity-50"
                   />
                 </div>
@@ -339,7 +339,7 @@ export function DynamicQrEditor() {
                 required
                 value={destinationUrl}
                 onChange={(e) => setDestinationUrl(e.target.value)}
-                placeholder="https://lamegatiendadelcolchon.com/productos/ramo-rosas"
+                placeholder="https://lamegatiendadelcolchon.com/productos/ramo-colchones"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
               />
               <p className="text-[11px] text-gray-400 mt-1">
@@ -355,7 +355,7 @@ export function DynamicQrEditor() {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                 {[
                   { id: "luxury" as QrStylePreset, name: "Boutique Esmeralda", desc: "Luxury" },
-                  { id: "floral" as QrStylePreset, name: "Romántico Floral", desc: "Dots & Rosas" },
+                  { id: "floral" as QrStylePreset, name: "Romántico Floral", desc: "Dots & Colchones" },
                   { id: "modern" as QrStylePreset, name: "Minimalista Squircle", desc: "Moderno" },
                   { id: "classic" as QrStylePreset, name: "Clásico Imprenta", desc: "Alta Precisión" },
                 ].map((preset) => (
@@ -452,7 +452,7 @@ export function DynamicQrEditor() {
             <QrCanvasPreview
               value={livePreviewUrl}
               config={designConfig}
-              title={selectedForPreview ? selectedForPreview.title : "bonbon-qr-dinamico"}
+              title={selectedForPreview ? selectedForPreview.title : "megacolchon-qr-dinamico"}
               onConfigChange={(newCfg) => setDesignConfig((prev) => ({ ...prev, ...newCfg }))}
             />
 

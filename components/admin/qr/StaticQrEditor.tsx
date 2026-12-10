@@ -48,7 +48,7 @@ export function StaticQrEditor() {
     stylePreset: "floral",
     fgColor: "#8B09CD", // Deep emerald
     bgColor: "#FFFFFF",
-    eyeColor: "#A507FA", // Bonbon signature pink
+    eyeColor: "#A507FA", // Mega Colchón signature pink
     includeLogo: true, // PALOMITA ACTIVADA POR DEFECTO
     logoUrl: "/logo.png",
     logoSize: 22,
@@ -249,7 +249,7 @@ export function StaticQrEditor() {
                   {[
                     { label: "Tienda", val: "https://lamegatiendadelcolchon.com" },
                     { label: "Catálogo", val: "https://lamegatiendadelcolchon.com/productos" },
-                    { label: "Instagram", val: "https://instagram.com/bonbonflowershouston" },
+                    { label: "Instagram", val: "https://instagram.com/megacolchonflowersbarinas" },
                   ].map((sug) => (
                     <button
                       key={sug.label}
@@ -622,7 +622,7 @@ export function StaticQrEditor() {
           <QrCanvasPreview
             value={qrValue}
             config={designConfig}
-            title={dataType === "whatsapp" ? "Bonbon-Flowers-WhatsApp" : "Bonbon-Flowers-QR"}
+            title={dataType === "whatsapp" ? "Mega Colchón-Flowers-WhatsApp" : "Mega Colchón-Flowers-QR"}
             onConfigChange={(newCfg) => setDesignConfig((prev) => ({ ...prev, ...newCfg }))}
           />
 

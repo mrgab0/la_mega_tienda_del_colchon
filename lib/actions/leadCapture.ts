@@ -66,7 +66,7 @@ export async function captureLeadAction(data: {
               ${couponCode}
             </strong>
             <p style="margin: 8px 0 0 0; font-size: 12px; color: #4B5563;">
-              Válido en toda nuestra colección de rosas premium, orquídeas y arreglos de alta costura con entrega en Houston.
+              Válido en toda nuestra colección de colchones premium, orquídeas y arreglos de alta costura con entrega en Barinas.
             </p>
           </div>
 

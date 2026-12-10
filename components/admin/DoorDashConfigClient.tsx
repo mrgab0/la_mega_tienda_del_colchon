@@ -263,7 +263,7 @@ export function DoorDashConfigClient({ initialConfig }: DoorDashConfigClientProp
               <span>3. Manejo de Producto Delicado</span>
             </div>
             <p className="text-xs text-stone-600 dark:text-stone-300">
-              Exige que los Dashers lleven los ramos en posición vertical con aire acondicionado (flores naturales hidratadas).
+              Exige que los Dashers lleven los ramos en posición vertical con aire acondicionado (colchones naturales hidratadas).
             </p>
             <p className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 pt-1">
               Incluye instrucciones especiales en el sistema.
@@ -562,7 +562,7 @@ export function DoorDashConfigClient({ initialConfig }: DoorDashConfigClientProp
               type="text"
               value={config.storeId || ""}
               onChange={(e) => setConfig((prev) => ({ ...prev, storeId: e.target.value }))}
-              placeholder="ej. bonbon-flowers-houston-1"
+              placeholder="ej. megacolchon-flowers-barinas-1"
               className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 text-xs font-mono text-stone-900 dark:text-white focus:outline-none focus:border-red-500"
             />
           </div>

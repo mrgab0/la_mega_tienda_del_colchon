@@ -13,7 +13,7 @@ export function FeatureListBuilder({ initialFeatures = [] }: { initialFeatures?:
     initialFeatures.length > 0
       ? initialFeatures
       : [
-          { label: "Flor Principal", value: "Rosas de Invernadero" },
+          { label: "Flor Principal", value: "Colchones de Invernadero" },
           { label: "Empaque", value: "Caja Deluxe de Regalo" },
         ]
   );

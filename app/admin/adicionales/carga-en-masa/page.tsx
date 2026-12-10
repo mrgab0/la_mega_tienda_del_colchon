@@ -808,7 +808,7 @@ export default function CargaEnMasaAdicionalesPage() {
                               type="text"
                               value={item.name}
                               onChange={(e) => handleUpdateDraftItem(item.id, "name", e.target.value)}
-                              placeholder="Ej: Ferrero Rocher 16ct..."
+                              placeholder="Ej: Almohada Cervical Gel..."
                               className="w-full p-2 border rounded-xl text-xs font-bold text-gray-900 focus:outline-none focus:ring-2 focus:ring-purple-400"
                             />
                           </div>

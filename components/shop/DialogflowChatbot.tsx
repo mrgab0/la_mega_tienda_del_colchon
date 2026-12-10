@@ -303,7 +303,7 @@ export function DialogflowChatbot({ siteConfig }: DialogflowChatbotProps) {
                 <div className="p-2.5 rounded-2xl bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-[11px] leading-relaxed font-medium chatbot-mini-preview text-black dark:text-gray-100">
                   {messages.length > 0 && messages[messages.length - 1].sender === "bot"
                     ? messages[messages.length - 1].text.slice(0, 75) + "..."
-                    : "¡Hola! 🌸 ¿Cómo puedo ayudarte hoy con tus flores?"}
+                    : "¡Hola! 🌸 ¿Cómo puedo ayudarte hoy con tus colchones?"}
                 </div>
               </div>
 

@@ -300,7 +300,7 @@ export function DeliveryMapPicker({
         )
         .addTo(map);
 
-      // Marcador de Entrega Arrastrable (Rosa Bonbon)
+      // Marcador de Entrega Arrastrable (Rosa Mega Colchón)
       const deliveryMarker = new window.mapboxgl.Marker({
         draggable: true,
         color: "#A507FA",
@@ -404,7 +404,7 @@ export function DeliveryMapPicker({
       setIsSearchingSuggestions(true);
       try {
         const cleanQuery = addressInput.trim();
-        // Privilegiar Houston metro con proximidad y bounding box extendido de Harris/Fort Bend/Montgomery
+        // Privilegiar Barinas metro con proximidad y bounding box extendido de Harris/Fort Bend/Montgomery
         const bbox = "-96.15,29.15,-94.70,30.35";
         let url = `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(
           cleanQuery
@@ -451,7 +451,7 @@ export function DeliveryMapPicker({
 
     try {
       const cleanInput = rawText.replace(/EE\.?\s*UU\.?/gi, "USA").trim();
-      const searchTerms = cleanInput.toLowerCase().includes("houston")
+      const searchTerms = cleanInput.toLowerCase().includes("barinas")
         ? cleanInput
         : `${cleanInput}, Barinas, Venezuela`;
 
@@ -682,7 +682,7 @@ export function DeliveryMapPicker({
           <div className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-2xl overflow-hidden divide-y divide-gray-100 dark:divide-gray-800">
             <div className="p-2 bg-gray-50 dark:bg-gray-800/60 flex items-center justify-between text-[10px] font-bold text-gray-500 uppercase tracking-wider px-3">
               <span className="flex items-center gap-1">
-                <Sparkles size={11} className="text-[#A507FA]" /> Sugerencias de Houston & TX
+                <Sparkles size={11} className="text-[#A507FA]" /> Sugerencias de Barinas & TX
               </span>
               <span>Mapbox Places</span>
             </div>
@@ -726,7 +726,7 @@ export function DeliveryMapPicker({
         {geocodedSuccess && (
           <div className="p-3 bg-emerald-50 dark:bg-emerald-950/40 rounded-xl border border-emerald-200 dark:border-emerald-900/50 text-[11px] font-bold text-emerald-800 dark:text-emerald-300 flex flex-wrap items-center justify-between gap-2 shadow-sm animate-in fade-in">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-emerald-600" /> Destino verificado en mapa de Houston
+              <CheckCircle2 size={15} className="text-emerald-600" /> Destino verificado en mapa de Barinas
             </span>
             <div className="flex items-center gap-2">
               {driveTimeMin > 0 && (

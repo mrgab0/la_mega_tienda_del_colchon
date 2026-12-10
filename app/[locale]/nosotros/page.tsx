@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       ? "About Us & Floral Blog | La Mega Tienda del Colchón"
       : "Nosotros & Blog Floral | La Mega Tienda del Colchón",
     description: isEn
-      ? "Discover the story of La Mega Tienda del Colchón in Barinas, Venezuela. Luxury rose bouquets, flower care guides, and romantic anniversary arrangements."
-      : "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Arreglos florales de lujo, guías de cuidado de rosas y ramos para aniversarios.",
+      ? "Discover the story of La Mega Tienda del Colchón in Barinas, Venezuela. Orthopedic mattresses, pocket springs, memory foam and sleep guides."
+      : "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Colchones ortopédicos, resortes pocket, memory foam y guías de descanso.",
     openGraph: {
       title: isEn ? "About Us | La Mega Tienda del Colchón" : "Nosotros & Blog Floral | La Mega Tienda del Colchón",
       description: isEn

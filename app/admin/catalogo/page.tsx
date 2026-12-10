@@ -360,7 +360,7 @@ export default function AdminCatalogoPage() {
                         <div className="flex items-center gap-2 mt-0.5">
                           <span className="text-xs font-bold text-[#C5A059]">${product.price.toFixed(2)}</span>
                           {product.flowerCount ? (
-                            <span className="text-[10px] text-gray-400">• {product.flowerCount} Rosas</span>
+                            <span className="text-[10px] text-gray-400">• {product.flowerCount} Colchones</span>
                           ) : null}
                         </div>
                       </div>

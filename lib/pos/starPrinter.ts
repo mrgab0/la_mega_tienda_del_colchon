@@ -38,7 +38,7 @@ function centerText(text: string, width = LINE_WIDTH): string {
 }
 
 /**
- * Alinea dos textos a los extremos: izquierda y derecha (ej. "Rosas Rojas ........ $120.00")
+ * Alinea dos textos a los extremos: izquierda y derecha (ej. "Colchones Ortopédicos ........ $120.00")
  */
 function justifyRow(left: string, right: string, width = LINE_WIDTH): string {
   const maxLeft = width - right.length - 1;
@@ -61,7 +61,7 @@ export function formatTicketText(order: TicketOrderData, lang: "es" | "en" = "es
   const dashLine = "-".repeat(LINE_WIDTH);
 
   let out = "";
-  out += centerText("LA MEGA TIENDA DEL COLCHÓN HOUSTON") + "\n";
+  out += centerText("LA MEGA TIENDA DEL COLCHÓN") + "\n";
   out += centerText("High Floral Design Boutique") + "\n";
   out += centerText("Barinas, Venezuela & Metropolitan Areas") + "\n";
   out += centerText("Tel / WhatsApp: 0414-1584360") + "\n";
@@ -164,7 +164,7 @@ export function buildStarLineModePayload(order: TicketOrderData, lang: "es" | "e
 
   // Tamaño normal (GS ! 0x00)
   chunks.push(Buffer.from([GS, 0x21, 0x00]));
-  chunks.push(Buffer.from("HOUSTON\n", "latin1"));
+  chunks.push(Buffer.from("BARINAS\n", "latin1"));
   chunks.push(Buffer.from("High Floral Design Boutique\n", "latin1"));
   chunks.push(Buffer.from("Barinas, Venezuela - Tel: 0414-1584360\n", "latin1"));
   chunks.push(Buffer.from("================================================\n", "latin1"));
@@ -243,7 +243,7 @@ export function buildStarLineModePayload(order: TicketOrderData, lang: "es" | "e
   // Centrar agradecimiento
   chunks.push(Buffer.from([ESC, 0x61, 0x01]));
   chunks.push(Buffer.from("www.lamegatiendadelcolchon.com\n", "latin1"));
-  chunks.push(Buffer.from("Flores que inspiran sonrisas\n", "latin1"));
+  chunks.push(Buffer.from("Colchones que inspiran sonrisas\n", "latin1"));
 
   // Alimentar 4 líneas para que salga después de la cuchilla
   chunks.push(Buffer.from("\n\n\n\n", "latin1"));

@@ -6,7 +6,7 @@ export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Nosotros & Blog Floral | La Mega Tienda del Colchón",
-  description: "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Arreglos florales de lujo, colchones ortopédicos y guías de cuidado de flores.",
+  description: "Conoce la historia de La Mega Tienda del Colchón en Barinas, Venezuela. Arreglos florales de lujo, colchones ortopédicos y guías de cuidado de colchones.",
   openGraph: {
     title: "Nosotros & Blog Floral | La Mega Tienda del Colchón",
     description: "Boutique floral de lujo en Barinas, Venezuela. Descubre nuestra historia y blog floral.",

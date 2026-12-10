@@ -327,7 +327,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     Barra de Anuncios Superior (Trust Bar)
                   </h3>
                   <p className="text-[11px] text-stone-500">
-                    La franja de arriba con "SAME DAY DELIVERY HOUSTON" y la llamada a la acción telefónica.
+                    La franja de arriba con "SAME DAY DELIVERY BARINAS" y la llamada a la acción telefónica.
                   </p>
                 </div>
 
@@ -495,7 +495,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                     Insignia de Producto (Badge / Bestseller)
                   </h3>
                   <p className="text-[11px] text-stone-500 mb-3">
-                    Etiquetas como "Bestseller Houston", "Popular", o "Nuevo".
+                    Etiquetas como "Bestseller Barinas", "Popular", o "Nuevo".
                   </p>
 
                   <div className="space-y-3">
@@ -538,7 +538,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
 
                 <ColorPickerRow
                   label="Texto General de Lectura (Cuerpo)"
-                  help="Descripciones de flores, párrafos y notas"
+                  help="Descripciones de colchones, párrafos y notas"
                   value={theme.bodyTextColor || "#4A5568"}
                   onChange={(val) => handleColorChange("bodyTextColor", val)}
                 />
@@ -646,7 +646,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               }}
             >
               <Truck size={12} />
-              <span>SAME DAY DELIVERY HOUSTON • 0414-1584360</span>
+              <span>SAME DAY DELIVERY BARINAS • 0414-1584360</span>
             </div>
 
             {/* Trust bar complementaria */}
@@ -666,7 +666,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
               <span className="hidden sm:inline">•</span>
               <span className="hidden sm:flex items-center gap-1">
                 <MapPin size={11} />
-                <span>HOUSTON METROPLEX</span>
+                <span>BARINAS METROPLEX</span>
               </span>
             </div>
 
@@ -734,7 +734,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                   className="text-xs sm:text-sm max-w-md mx-auto"
                   style={{ color: theme.bodyTextColor || "#4A5568" }}
                 >
-                  Elaborados artesanalmente en Houston con flores frescas importadas.
+                  Elaborados artesanalmente en Barinas con colchones frescas importadas.
                 </p>
               </div>
 
@@ -749,7 +749,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                 <div className="relative aspect-[4/3] bg-stone-100">
                   <img
                     src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=800&auto=format&fit=crop&q=80"
-                    alt="Ramo Buchón 100 Rosas"
+                    alt="Ramo Buchón 100 Colchones"
                     className="w-full h-full object-cover"
                   />
                   {/* Badge Bestseller / Insignia de Producto */}
@@ -760,7 +760,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                       color: theme.badgeText || theme.buttonSecondaryText || "#ffffff",
                     }}
                   >
-                    Bestseller Houston
+                    Bestseller Barinas
                   </span>
                   {/* Badge de Acento Dorado */}
                   <span
@@ -778,7 +778,7 @@ export function ThemeEditorClient({ initialTheme }: ThemeEditorClientProps) {
                         className="text-sm font-black font-serif"
                         style={{ color: theme.headingColor || "#8B09CD" }}
                       >
-                        Ramo Buchón 100 Rosas Rojas
+                        Colchón Ortopédico King Size
                       </h4>
                       <p
                         className="text-[11px]"

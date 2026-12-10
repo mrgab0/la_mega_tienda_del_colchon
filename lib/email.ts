@@ -101,7 +101,7 @@ export async function getCorporateEmailConfig(): Promise<CorporateEmailConfig> {
  */
 export function wrapInBonbonEmailTemplate({
   title = "La Mega Tienda del Colchón",
-  preheader = "Art Floral • Barinas, Venezuela",
+  preheader = "Descanso Ortopédico • Barinas, Venezuela",
   bodyHtml,
   ctaText,
   ctaUrl,
@@ -155,7 +155,7 @@ export function wrapInBonbonEmailTemplate({
                     La Mega Tienda del Colchón
                   </h1>
                   <p style="color: #E6C98B; margin: 4px 0 0 0; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; font-weight: bold;">
-                    Art Floral • Houston
+                    Descanso Ortopédico • Barinas
                   </p>
                 </td>
               </tr>

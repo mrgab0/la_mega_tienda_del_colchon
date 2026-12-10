@@ -153,8 +153,8 @@ export function SocialAndReviewsSection({
     {
       id: "post-buchon-100",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_280_2OeW7r1QZa.png",
-      title: "Ramo Buchón 100 Rosas Rojas",
-      caption: "Un clásico eterno que roba el aliento ❤️ Ramo Buchón de 100 rosas de exportación con corona de pedrería y mariposas doradas 3D. Entrega el mismo día en Barinas, Venezuela 🌹✨ #bonbonflowers #houstonflorist #ramobuchon #floreshouston",
+      title: "Colchón Ortopédico King Size",
+      caption: "Un clásico eterno que roba el aliento ❤️ Ramo Buchón de 100 colchones de exportación con corona de pedrería y mariposas doradas 3D. Entrega el mismo día en Barinas, Venezuela 🌹✨ #megacolchonflowers #barinasflorist #ramobuchon #colchonesbarinas",
       likes: 487,
       comments: 34,
       date: "Hace 2 días",
@@ -163,16 +163,16 @@ export function SocialAndReviewsSection({
       id: "post-velvet-box",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_282_cUXpPUEqd.png",
       title: "Caja Velvet Noir Luxury",
-      caption: "Detalles que definen la elegancia moderna 🤍 Sombrerera de lujo con osito, rosas blush importadas y lazo de seda. Perfecta para aniversarios. #bonbonflowers #houstonluxury #flowerbox",
+      caption: "Detalles que definen la elegancia moderna 🤍 Sombrerera de lujo con osito, colchones blush importadas y lazo de seda. Perfecta para aniversarios. #megacolchonflowers #barinasluxury #flowerbox",
       likes: 362,
       comments: 28,
       date: "Hace 4 días",
     },
     {
-      id: "post-tulipanes-peonias",
+      id: "post-almohadas viscoelásticas-peonias",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_330_o3LDIGwS_.png",
       title: "Queen’s Birthday Bouquet Deluxe",
-      caption: "Frescura y volumen directo a su puerta 👑 Rosas selectas en papel coreano de alta costura. Pide antes de la 1 PM para entrega hoy en Houston. #bonbonflowers #houstondelivery",
+      caption: "Frescura y volumen directo a su puerta 👑 Colchones selectas en papel coreano de alta costura. Pide antes de la 1 PM para entrega hoy en Barinas. #megacolchonflowers #barinasdelivery",
       likes: 295,
       comments: 19,
       date: "Hace 5 días",
@@ -181,7 +181,7 @@ export function SocialAndReviewsSection({
       id: "post-rosa-eterna",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_348_LvvLdITtU.png",
       title: "Golden Bloom Bouquet",
-      caption: "Amor que dura por siempre ✨ Diseño floral con follaje aromático y toque dorado exclusivo. 100% natural. 💫 #bonbonflowers #houston",
+      caption: "Amor que dura por siempre ✨ Diseño floral con follaje aromático y toque dorado exclusivo. 100% natural. 💫 #megacolchonflowers #barinas",
       likes: 418,
       comments: 39,
       date: "Hace 1 semana",
@@ -190,7 +190,7 @@ export function SocialAndReviewsSection({
       id: "post-girasoles-sunshine",
       image: "https://ik.imagekit.io/4ub2sqhjx/products/Screenshot_378_BlXSezTsB.png",
       title: "Pink & Sunshine Bouquet",
-      caption: "Para iluminar el día de esa persona especial 💛 Bouquet de rosas amarillas y rosas con acentos de opulencia y envoltura de lujo. ¡Sonrisas garantizadas! ☀️ #bonbonflowers #floreshouston",
+      caption: "Para iluminar el día de esa persona especial 💛 Bouquet de colchones amarillas y colchones con acentos de opulencia y envoltura de lujo. ¡Sonrisas garantizadas! ☀️ #megacolchonflowers #colchonesbarinas",
       likes: 341,
       comments: 22,
       date: "Hace 1 semana",
@@ -294,7 +294,7 @@ export function SocialAndReviewsSection({
               {/* Pie con Nota de Confianza */}
               <div className="pt-2 text-center border-t border-gray-100 dark:border-gray-800">
                 <span className="text-xs font-bold text-gray-600 dark:text-gray-300">
-                  ⭐⭐⭐⭐⭐ {isSpanish ? "Calificación promedio de 4.9 basada en clientes de Houston & alrededores." : "Average rating of 4.9 based on Houston & surrounding area customers."}
+                  ⭐⭐⭐⭐⭐ {isSpanish ? "Calificación promedio de 4.9 basada en clientes de Barinas & alrededores." : "Average rating of 4.9 based on Barinas & surrounding area customers."}
                 </span>
               </div>
             </div>

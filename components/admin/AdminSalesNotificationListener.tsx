@@ -153,9 +153,9 @@ export function AdminSalesNotificationListener() {
       }
     };
 
-    window.addEventListener("bonbon:pos-autoprint-toggled", handleAutoPrintToggle);
+    window.addEventListener("megacolchon:pos-autoprint-toggled", handleAutoPrintToggle);
     return () => {
-      window.removeEventListener("bonbon:pos-autoprint-toggled", handleAutoPrintToggle);
+      window.removeEventListener("megacolchon:pos-autoprint-toggled", handleAutoPrintToggle);
     };
   }, []);
 
@@ -373,7 +373,7 @@ export function AdminSalesNotificationListener() {
             // Notificar al Chatbot Sofía Co-Pilot para agregar la venta a su historial
             if (typeof window !== "undefined") {
               window.dispatchEvent(
-                new CustomEvent("bonbon:new-sale-chatbot-alert", { detail: order })
+                new CustomEvent("megacolchon:new-sale-chatbot-alert", { detail: order })
               );
             }
 

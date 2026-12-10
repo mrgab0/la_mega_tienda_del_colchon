@@ -227,7 +227,7 @@ export default function InventarioAdmin() {
                             <span className="font-bold text-[#1A1C1C] block">{product.name}</span>
                             <div className="flex items-center gap-2 flex-wrap">
                               {product.flowerCount ? (
-                                <span className="text-[11px] text-gray-400">{product.flowerCount} Rosas / {product.bouquetType || 'Arreglo'}</span>
+                                <span className="text-[11px] text-gray-400">{product.flowerCount} Colchones / {product.bouquetType || 'Arreglo'}</span>
                               ) : null}
                               {hasVariants && (
                                 <span className="inline-block bg-purple-50 text-purple-700 text-[10px] font-bold px-2 py-0.5 rounded-md border border-purple-200">

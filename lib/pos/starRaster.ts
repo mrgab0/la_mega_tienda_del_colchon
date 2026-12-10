@@ -193,7 +193,7 @@ export class StarRasterCanvas {
   }
 
   /**
-   * Dibuja una fila justificada con texto a la izquierda y derecha (ej. "Ramo de Rosas ..... $120.00").
+   * Dibuja una fila justificada con texto a la izquierda y derecha (ej. "Colchón Ortopédico ..... $120.00").
    */
   public drawTwoColumnRow(
     leftText: string,
@@ -272,7 +272,7 @@ export function buildStarRasterPayload(order: TicketOrderData, lang: "es" | "en"
   const isEs = lang === "es";
 
   // ENCABEZADO BOUTIQUE ULTRA-COMPACTO
-  y = canvas.drawCenteredText("LA MEGA TIENDA DEL COLCHÓN HOUSTON", y, { scaleX: 2, scaleY: 2, bold: true }) + 2;
+  y = canvas.drawCenteredText("LA MEGA TIENDA DEL COLCHÓN", y, { scaleX: 2, scaleY: 2, bold: true }) + 2;
   y = canvas.drawCenteredText("High Floral Design • Tel: 0414-1584360", y, { scaleX: 1, scaleY: 2 }) + 4;
 
   canvas.drawDoubleLine(y);

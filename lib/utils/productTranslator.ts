@@ -6,18 +6,18 @@
  */
 
 const EXACT_PHRASE_TRANSLATIONS: Record<string, string> = {
-  // Arreglos y Flores
-  "rosas rojas premium de exportación": "Premium export-grade red roses",
-  "rosas rojas de exportación": "Export-grade red roses",
-  "rosas rojas": "Red roses",
-  "rosas rosadas": "Pink roses",
-  "rosas blancas": "White roses",
-  "rosas amarillas": "Yellow roses",
+  // Arreglos y Colchones
+  "colchones ortopédicos premium de exportación": "Premium export-grade red roses",
+  "colchones ortopédicos de exportación": "Export-grade red roses",
+  "colchones ortopédicos": "Red roses",
+  "colchones rosadas": "Pink roses",
+  "colchones blancas": "White roses",
+  "colchones amarillas": "Yellow roses",
   "resortes pocket y espuma HD seleccionadas a mano": "Hand-selected Ecuadorian roses",
-  "flores 100% naturales de corte fresco": "100% natural fresh-cut flowers",
-  "flores 100% frescas de corte diario": "100% fresh flowers with daily cut",
+  "colchones 100% naturales de corte fresco": "100% natural fresh-cut flowers",
+  "colchones 100% frescas de corte diario": "100% fresh flowers with daily cut",
   "diseño exclusivo de alta costura": "Exclusive haute couture design",
-  "diseño exclusivo elaborado por floristas maestros": "Exclusive design handcrafted by master florists",
+  "diseño exclusivo elaborado por especialistas del descanso maestros": "Exclusive design handcrafted by master florists",
   "bouquets monumentales y cajas couture": "Monumental bouquets and couture boxes",
 
   // Empaques y Presentaciones
@@ -40,16 +40,16 @@ const EXACT_PHRASE_TRANSLATIONS: Record<string, string> = {
   "hidratación garantizada durante el traslado": "Guaranteed hydration during transit",
 
   // Logística y Entrega
-  "entrega el mismo día en houston y área metropolitana": "Same-day delivery in Houston and metropolitan area",
+  "entrega el mismo día en barinas y área metropolitana": "Same-day delivery in Barinas and metropolitan area",
   "entrega en vehículos climatizados con chofer de guante blanco": "Delivery in climate-controlled vehicles with white-glove driver",
   "confirmación fotográfica al momento de la entrega": "Photo confirmation upon delivery",
   "atención personalizada vía whatsapp": "Personalized support via WhatsApp",
 };
 
 const WORD_REPLACEMENTS: [RegExp, string][] = [
-  [/\b(\d+)\s+rosas\s+rojas\b/gi, "$1 Red Roses"],
-  [/\b(\d+)\s+rosas\s+frescas\b/gi, "$1 Fresh Roses"],
-  [/\b(\d+)\s+rosas\b/gi, "$1 Roses"],
+  [/\b(\d+)\s+colchones\s+rojas\b/gi, "$1 Red Roses"],
+  [/\b(\d+)\s+colchones\s+frescas\b/gi, "$1 Fresh Roses"],
+  [/\b(\d+)\s+colchones\b/gi, "$1 Roses"],
   [/\b(\d+)\s+tallos\b/gi, "$1 Stems"],
   [/\bmismo\s+d[ií]a\b/gi, "Same Day"],
   [/\bentrega\s+a\s+domicilio\b/gi, "Home Delivery"],
@@ -67,7 +67,7 @@ const FEATURE_LABEL_TRANSLATIONS: Record<string, string> = {
   "apertura": "Bloom Stage",
   "presentación": "Presentation",
   "presentacion": "Presentation",
-  "flores en total": "Total Flowers",
+  "colchones en total": "Total Flowers",
   "entrega": "Delivery",
   "garantía": "Guarantee",
   "garantia": "Guarantee",

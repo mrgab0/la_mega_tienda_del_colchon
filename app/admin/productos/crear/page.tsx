@@ -102,7 +102,7 @@ export default function CrearProductoPage() {
                 <input
                   name="category"
                   defaultValue={initialData?.category || ""}
-                  placeholder="Ej: Bestsellers, Ramos de Rosas, Cajas Deluxe"
+                  placeholder="Ej: Bestsellers, Colchones Ortopédicos, Cajas Deluxe"
                   className="p-3 border rounded-xl focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                   required
                 />
@@ -126,7 +126,7 @@ export default function CrearProductoPage() {
               <textarea
                 name="description"
                 defaultValue={initialData?.description || ""}
-                placeholder="Escribe una descripción detallada sobre las flores, el diseño y la presentación..."
+                placeholder="Escribe una descripción detallada sobre las colchones, el diseño y la presentación..."
                 className="p-3 border rounded-xl h-28 focus:outline-none focus:ring-2 focus:ring-[#A507FA]"
                 required
               />
@@ -206,7 +206,7 @@ export default function CrearProductoPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="flex flex-col gap-1.5">
-                <label className="text-xs font-bold text-gray-700">Cantidad de Rosas / Flores</label>
+                <label className="text-xs font-bold text-gray-700">Cantidad de Colchones / Colchones</label>
                 <input
                   name="flowerCount"
                   type="number"
@@ -235,7 +235,7 @@ export default function CrearProductoPage() {
             <FeatureListBuilder initialFeatures={initialData?.features || []} />
           </div>
 
-          {/* SECCIÓN: Configurador Floral (Colores, Tiers de Rosas) */}
+          {/* SECCIÓN: Configurador Floral (Colores, Tiers de Colchones) */}
           <ProductFloralConfigurator
             initialColors={initialData?.availableColors || []}
             initialStemTiers={initialData?.stemTiers || []}

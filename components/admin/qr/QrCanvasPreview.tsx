@@ -365,7 +365,7 @@ export function QrCanvasPreview({
     const offscreen = document.createElement("canvas");
     await renderQrToCanvas(offscreen, downloadRes);
 
-    const safeTitle = (title || "bonbon-qr")
+    const safeTitle = (title || "megacolchon-qr")
       .toLowerCase()
       .replace(/[^a-z0-9_-]/g, "-");
     const link = document.createElement("a");
@@ -406,7 +406,7 @@ export function QrCanvasPreview({
       const blob = new Blob([svgContent], { type: "image/svg+xml;charset=utf-8" });
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
-      const safeTitle = (title || "bonbon-qr")
+      const safeTitle = (title || "megacolchon-qr")
         .toLowerCase()
         .replace(/[^a-z0-9_-]/g, "-");
       link.download = `${safeTitle}.svg`;
