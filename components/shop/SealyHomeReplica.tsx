@@ -442,7 +442,7 @@ export function SealyHomeReplica({
                 <label className="relative flex-1 flex items-center">
                   <span className="sr-only">Correo electrónico</span>
                   <span aria-hidden="true" className="material-symbols-outlined absolute left-3 text-dark-on-surface-variant label-lg">mail</span>
-                  <input type="email" required placeholder="tu@correo.com" inputmode="email"
+                  <input type="email" required placeholder="tu@correo.com" inputMode="email"
                     className="w-full pl-10 pr-gutter-md py-3 rounded bg-dark-surface-container text-dark-on-surface placeholder-dark-outline border border-dark-outline-variant focus:border-dark-primary focus:ring-1 focus:ring-dark-primary font-body text-body-md" />
                 </label>
                 <button type="submit"
@@ -511,63 +511,6 @@ export function SealyHomeReplica({
           <CustomerBiometricModal isOpen={isBioModalOpen} onClose={() => setIsBioModalOpen(false)} />
         )}
       </main>
-
-      <script>
-        (function () {
-          var reveals = document.querySelectorAll('.reveal-section');
-          if ('IntersectionObserver' in window) {
-            var observer = new IntersectionObserver(function (entries) {
-              entries.forEach(function (entry) {
-                if (entry.isIntersecting) {
-                  entry.target.classList.remove('will-reveal');
-                  entry.target.classList.add('is-visible');
-                }
-              });
-            }, { threshold: 0.1 });
-            reveals.forEach(function (el) { observer.observe(el); });
-          }
-          var cart = [];
-          var drawer = document.getElementById('cart-drawer');
-          var badge = document.getElementById('cart-count-badge');
-          var itemsEl = document.getElementById('cart-items');
-          var totalEl = document.getElementById('cart-total');
-          function renderCart() {
-            badge.textContent = String(cart.length);
-            if (cart.length === 0) {
-              itemsEl.innerHTML = '<p class="font-body text-body-md text-dark-on-surface-variant">Aún no has agregado colchones a tu pedido.</p>';
-              totalEl.textContent = '$0.00';
-              return;
-            }
-            var sum = 0;
-            itemsEl.innerHTML = cart.map(function (item) {
-              sum += item.price;
-              return '<div class="flex items-center justify-between p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant"><span class="font-title label-lg text-dark-on-surface">' + item.name + '</span><span class="font-price text-label-lg text-dark-primary tabular-nums">$' + item.price + '.00</span></div>';
-            }).join('');
-            totalEl.textContent = '$' + sum + '.00';
-          }
-          document.querySelectorAll('.add-to-cart-btn').forEach(function (btn) {
-            btn.addEventListener('click', function () {
-              cart.push({ name: btn.getAttribute('data-product'), price: Number(btn.getAttribute('data-price')) });
-              renderCart();
-              drawer.classList.remove('hidden');
-            });
-          });
-          document.getElementById('open-cart-btn').addEventListener('click', function () { drawer.classList.remove('hidden'); });
-          document.getElementById('close-cart-btn').addEventListener('click', function () { drawer.classList.add('hidden'); });
-          document.getElementById('cart-backdrop').addEventListener('click', function () { drawer.classList.add('hidden'); });
-          var radioPlaying = false;
-          var radioBtn = document.getElementById('radio-toggle');
-          var radioLabel = document.getElementById('radio-label');
-          radioBtn.addEventListener('click', function () {
-            radioPlaying = !radioPlaying;
-            radioLabel.textContent = radioPlaying ? 'RADIO COLCHÓN • SONANDO' : 'RADIO COLCHÓN • EN VIVO';
-          });
-          document.getElementById('newsletter-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            document.getElementById('newsletter-feedback').classList.remove('hidden');
-          });
-        })();
-      </script>
     </div>
   );
 }

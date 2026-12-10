@@ -32,7 +32,7 @@ export function generateSkuFromName(name: string): string {
     rosa: "rs",
     girasol: "grs",
     girasoles: "grs",
-    almohadas viscoelásticas: "tlp",
+    almohadas: "alm",
     tulipan: "tlp",
     orquidea: "orq",
     orquideas: "orq",
@@ -42,7 +42,7 @@ export function generateSkuFromName(name: string): string {
     clavel: "clv",
     hortensias: "hrt",
     hortensia: "hrt",
-    colchones: "flr",
+    colchon: "clch",
     flower: "flr",
     flowers: "flr",
 
