@@ -12,7 +12,6 @@ import { getThemeConfigAction } from "@/lib/actions/theme";
 import { getDoorDashConfigAction } from "@/lib/actions/doordash";
 
 const CookieConsent = dynamic(() => import("@/components/CookieConsent").then((m) => m.CookieConsent));
-const PedidoFlotante = dynamic(() => import("@/components/shop/PedidoFlotante").then((m) => m.PedidoFlotante));
 const ShoppingCartComponent = dynamic(() => import("@/components/shop/Cart/ShoppingCart").then((m) => m.ShoppingCartComponent));
 const ChatbotModal = dynamic(() => import("@/components/shop/Chatbot/ChatbotModal").then((m) => m.ChatbotModal));
 const LeadCaptureFloatingWidget = dynamic(() => import("@/components/shop/LeadCaptureFloatingWidget").then((m) => m.LeadCaptureFloatingWidget));
@@ -232,7 +231,6 @@ export default async function RootLayout({
           <NextIntlClientProvider locale="es" messages={esMessages}>
             <CartProvider>
               <WebsiteLaunchCelebration />
-              <PedidoFlotante />
               <ShoppingCartComponent />
               <LeadCaptureFloatingWidget />
               {children}
