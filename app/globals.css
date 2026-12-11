@@ -104,26 +104,4 @@ h1, h2, h3, h4, h5, h6 {
   font-variant-numeric: tabular-nums;
 }
 
-/* Utility shims for tokens used in HTML */
-.bg-dark-surface { background-color: var(--dark-surface); }
-.bg-dark-surface-container-lowest { background-color: var(--dark-surface-container-lowest); }
-.bg-dark-surface-container-low { background-color: var(--dark-surface-container-low); }
-.bg-dark-surface-container { background-color: var(--dark-surface-container); }
-.bg-dark-surface-container-high { background-color: var(--dark-surface-container-high); }
-.bg-dark-surface-container-highest { background-color: var(--dark-surface-container-highest); }
-.bg-dark-primary { background-color: var(--dark-primary-container); }
-.bg-dark-secondary-container { background-color: var(--dark-secondary-container); }
 
-.text-dark-on-surface { color: var(--dark-on-surface); }
-.text-dark-on-surface-variant { color: var(--dark-on-surface-variant); }
-.text-dark-primary { color: var(--dark-primary); }
-.text-dark-on-primary { color: var(--dark-on-primary); }
-.text-dark-on-primary-container { color: var(--dark-on-primary-container); }
-.text-dark-on-secondary-container { color: var(--dark-on-secondary-container); }
-
-.border-dark-outline { border-color: var(--dark-outline); }
-.border-dark-outline-variant { border-color: var(--dark-outline-variant); }
-
-.font-display, .font-headline { font-family: "Playfair Display", serif; }
-.font-title, .font-label, .font-body { font-family: "Raleway", sans-serif; }
-.font-price { font-family: "Spline Sans Mono", monospace; }
