@@ -73,11 +73,9 @@ html {
 }
 
 body {
-  min-h-screen: 1024px;
   background-color: var(--dark-background);
   color: var(--dark-on-surface);
   font-family: "Raleway", sans-serif;
-  antialiased: true;
   font-feature-settings: normal;
 }
 
